@@ -10,10 +10,6 @@ used for our own purposes will start at 0 and then use negative numbers for new 
 -3 'crafter quest item'  # https://ffxivgillionaire.com/crafter-class-quest-items-guide
 ```
 
-- https://github.com/ff14-advanced-market-search/Aetheryte/blob/dev/api/data/vendor_item_info.json
-- https://github.com/ff14-advanced-market-search/Aetheryte/blob/dev/api/data/supply_provisioning.json
-- https://github.com/ff14-advanced-market-search/Aetheryte/blob/dev/api/data/crafter_quest_items.json
-
 # main category id list
 
 ```
