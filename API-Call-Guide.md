@@ -15,10 +15,10 @@ $ curl -s -X POST \
   "seller_id": "590362b2eb930741fc65059060033d10e6415743f6e677ec822ba6b2074bf8d4"
 }
 ```
-Using DNS record.
+Using DNS record. Note `https` must be used with https://api.saddlebagexchange.com
 ```
 $ curl -s -X POST \
-    http://api.saddlebagexchange.com/api/seller/ \
+    https://api.saddlebagexchange.com/api/seller/ \
     -H 'Accept: application/json' \
     -H 'Content-Type: application/json' \
     -d '{
