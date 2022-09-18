@@ -36,9 +36,10 @@ $ curl -s -X POST \
 
 You can also run this with postman instead of curl 
 
-<img width="678" alt="image" src="https://user-images.githubusercontent.com/17516896/183379484-37ca942a-98c1-4827-9bf8-2be571685fc1.png">
-<img width="621" alt="image" src="https://user-images.githubusercontent.com/17516896/184557827-df7b1d50-0c35-4511-91da-c958557ca48c.png">
-<img width="609" alt="image" src="https://user-images.githubusercontent.com/17516896/184557846-ec4f4190-f573-43ff-bf00-3ad9e825fe74.png">
+<img width="619" alt="image" src="https://user-images.githubusercontent.com/17516896/190919261-cb541bdc-70e3-4773-b2d5-94275bac3da0.png">
+
+<img width="611" alt="image" src="https://user-images.githubusercontent.com/17516896/190919290-312a9998-1951-451d-b031-f26e87fd94d1.png">
+
 
 # POST Content
 
@@ -52,13 +53,14 @@ You can also run this with postman instead of curl
     "min_desired_avg_ppu": 10000,
     "min_stack_size": 1,
     "hours_ago": 24,
-    "min_sales": 5,
+    "min_sales": 4,
     "hq": false,
     "home_server": "Famfrit",
-    "filters": 0,
+    "filters": [0],
     "region_wide": false,
     "include_vendor": false,
-    "show_out_stock": true
+    "show_out_stock": true,
+    "universalis_list_uid": ""
 }
 ```
 ### Seller Id
