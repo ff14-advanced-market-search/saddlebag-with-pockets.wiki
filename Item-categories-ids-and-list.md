@@ -208,3 +208,13 @@ used for our own purposes will start at 0 and then use negative numbers for new 
 82 Paintings
 90 Registrable Miscellany
 ```
+
+# Data Files:
+
+
+[data.zip](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/files/9740047/data.zip) contains:
+- item id to real name
+- item id to vendor item details
+- several item id collections
+- item id to item categories type and category names
+
