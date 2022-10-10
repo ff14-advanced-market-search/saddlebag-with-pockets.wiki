@@ -97,6 +97,7 @@ You can also run this with postman instead of curl
 {
     "item_id": 36109,
     "home_server": "Midgardsormr",
-    "days_range": [7,0]
+    "initial_days": 30,
+    "end_days": 0
 }
 ```
