@@ -76,8 +76,10 @@ You can also run this with postman instead of curl
 /api/undercut
 ```json
 {
-    "seller_id": "a7e7f232a4d1a6dfd350a4beaf217b771f9f07997a44d358411d504793e915d9",
-    "server": "Famfrit"
+    "seller_id": "8ece838e1a391f218c899f27ef83b5430b75caf425a428eee6432a68a170a7c7",
+    "server": "Famfrit",
+    "add_ids": [2],
+    "ignore_ids": [17585]
 }
 ```
 ### History
