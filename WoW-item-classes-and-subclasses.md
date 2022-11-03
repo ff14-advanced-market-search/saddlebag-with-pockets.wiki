@@ -43,5 +43,26 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
         "Tackle Box": 9,
         "Cooking Bag": 10
     },
-
+    "Weapon": {
+        "One-Handed Axes": 0,
+        "Two-Handed Axes": 1,
+        "Bows": 2,
+        "Guns": 3,
+        "One-Handed Maces": 4,
+        "Two-Handed Maces": 5,
+        "Polearms": 6,
+        "One-Handed Swords": 7,
+        "Two-Handed Swords": 8,
+        "Warglaives": 9,
+        "Staves": 10,
+        "Bear Claws": 11,
+        "CatClaws": 12,
+        "Fist Weapons": 13,
+        "Miscellaneous": 14,
+        "Daggers": 15,
+        "Thrown": 16,
+        "Crossbows": 18,
+        "Wands": 19,
+        "Fishing Poles": 20
+    },
 ```
