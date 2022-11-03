@@ -77,7 +77,7 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
         "Versatility": 8,
         "Other": 9,
         "Multiple Stats": 10,
-        "Artifact Relic": 11,
+        "Artifact Relic": 11
     },
     "Armor": {
         "Miscellaneous: Trinkets, Rings, Necks, Spellstones, Firestones, etc.": 0,
@@ -91,7 +91,7 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
         "Idols": 8,
         "Totems": 9,
         "Sigils": 10,
-        "Relic": 11,
+        "Relic": 11
     },
     "Tradegoods": {
         "Parts": 1,
@@ -104,7 +104,7 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
         "Elemental": 10,
         "Other": 11,
         "Enchanting": 12,
-        "Inscription": 16,
+        "Inscription": 16
     },
     "Item Enhancement": {
         "Head": 0,
@@ -147,7 +147,7 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
         "Holiday": 3,
         "Other": 4,
         "Mount": 5,
-        "Mount Equipment": 6,
+        "Mount Equipment": 6
     },
     "Glyph": {
         "Warrior": 1,
