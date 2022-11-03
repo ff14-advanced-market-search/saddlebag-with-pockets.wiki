@@ -65,4 +65,18 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
         "Wands": 19,
         "Fishing Poles": 20
     },
+    "Gem": {
+        "Intellect": 0,
+        "Agility": 1,
+        "Strength": 2,
+        "Stamina": 3,
+        "Spirit": 4,
+        "Critical Strike": 5,
+        "Mastery": 6,
+        "Haste": 7,
+        "Versatility": 8,
+        "Other": 9,
+        "Multiple Stats": 10,
+        "Artifact Relic": 11,
+    },
 ```
