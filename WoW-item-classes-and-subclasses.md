@@ -106,4 +106,74 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
         "Enchanting": 12,
         "Inscription": 16,
     },
+    "Item Enhancement": {
+        "Head": 0,
+        "Neck": 1,
+        "Shoulder": 2,
+        "Cloak": 3,
+        "Chest": 4,
+        "Wrist": 5,
+        "Hands": 6,
+        "Waist": 7,
+        "Legs": 8,
+        "Feet": 9,
+        "Finger": 10,
+        "One-Handed Weapon": 11,
+        "Two-Handed Weapon": 12,
+        "Shield/Off-hand": 13,
+        "Misc": 14
+    },
+    "Recipe": {
+        "Book": 0,
+        "Leatherworking": 1,
+        "Tailoring": 2,
+        "Engineering": 3,
+        "Blacksmithing": 4,
+        "Cooking": 5,
+        "Alchemy": 6,
+        "First Aid": 7,
+        "Enchanting": 8,
+        "Fishing": 9,
+        "Jewelcrafting": 10,
+        "Inscription": 11
+    },
+    "Quest Item": {
+        "Quest Item": 0
+    },
+    "Miscellaneous": {
+        "Junk": 0,
+        "Reagent": 1,
+        "Companion Pets": 2,
+        "Holiday": 3,
+        "Other": 4,
+        "Mount": 5,
+        "Mount Equipment": 6,
+    },
+    "Glyph": {
+        "Warrior": 1,
+        "Paladin": 2,
+        "Hunter": 3,
+        "Rogue": 4,
+        "Priest": 5,
+        "Death Knight": 6,
+        "Shaman": 7,
+        "Mage": 8,
+        "Warlock": 9,
+        "Monk": 10,
+        "Druid": 11,
+        "Demon Hunter": 12
+    },
+    "Battle Pet": {
+        "Humanoid": 0,
+        "Dragonkin": 1,
+        "Flying": 2,
+        "Undead": 3,
+        "Critter": 4,
+        "Magic": 5,
+        "Elemental": 6,
+        "Beast": 7,
+        "Aquatic": 8,
+        "Mechanical": 9
+    }
+}
 ```
