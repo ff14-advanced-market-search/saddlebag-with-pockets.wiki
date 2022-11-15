@@ -69,8 +69,9 @@ There are 5 fields in the data you send to the bot:
 
 * `"seller_id"`: This will automatically find items you are selling on any retainer for your character if the listings are in the lowest 10 listings. This is based off of the data that is in universalis. If you are not being updated then its possible universalis does not have the latest data. 
 * `"server"`: This is the server you are selling on.
-* `"add_ids"`: If for some reason the alerts are not finding an item based on your `seller_id` then finds the itesm item id and add this to the `add_ids` section of your data. For example `"add_ids": [4745, 33275],` this will add [Orange Juice](https://universalis.app/market/4745) and [Icebox](https://universalis.app/market/33275) to make sure it looks for your retainers in that auction.
-* `"ignore_ids"`: If you don't want to be alerted on an item add it in a comma separated list to `ignore_ids` similar to `add_ids`.  This can be useful if you are selling a HQ item and are undercut by NQ items and don't want to be alerted by those.
+* `"add_ids"`: If for some reason the alerts are not finding an item based on your `seller_id` then find the items specific `item_id` and add this to the `add_ids` section of your data. For example `"add_ids": [4745, 33275],` this will add [Orange Juice](https://universalis.app/market/4745) and [Icebox](https://universalis.app/market/33275) to make sure it looks for your retainers in that auction. This item_id will be at the end of the universalis URL. For example "Orange Juice" is 4745:
+<img width="439" alt="image" src="https://user-images.githubusercontent.com/17516896/202045382-148adec9-7655-421f-9493-151c33328620.png">
+* `"ignore_ids"`: If you don't want to be alerted on an item, then add it in a comma separated list to `ignore_ids` similar to `add_ids`.  This can be useful if you are selling a HQ item and are undercut by NQ items and don't want to be alerted by those.
 * `"hq_only"`: If you want to ignore all NQ items then change this from `false` to `true`. This is only recommended if you sell nothing but HQ items. 
 
 # Updating data and getting results in real time
