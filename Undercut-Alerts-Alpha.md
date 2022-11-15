@@ -71,11 +71,17 @@ There are 5 fields in the data you send to the bot:
 * `"server"`: This is the server you are selling on.
 * `"add_ids"`: If for some reason the alerts are not finding an item based on your `seller_id` then find the items specific `item_id` and add this to the `add_ids` section of your data. For example `"add_ids": [4745, 33275],` this will add [Orange Juice](https://universalis.app/market/4745) and [Icebox](https://universalis.app/market/33275) to make sure it looks for your retainers in that auction. This item_id will be at the end of the universalis URL. For example "Orange Juice" is 4745:
 <img width="439" alt="image" src="https://user-images.githubusercontent.com/17516896/202045382-148adec9-7655-421f-9493-151c33328620.png">
+
 * `"ignore_ids"`: If you don't want to be alerted on an item, then add it in a comma separated list to `ignore_ids` similar to `add_ids`.  This can be useful if you are selling a HQ item and are undercut by NQ items and don't want to be alerted by those.
 * `"hq_only"`: If you want to ignore all NQ items then change this from `false` to `true`. This is only recommended if you sell nothing but HQ items. 
 
 # Updating data and getting results in real time
 
-Install [Dalamud Plugins](https://github.com/goatcorp/Dalamud) and then look up the item on the marketboard in game to update universis data
+To update the data in real time follow these steps: 
+1. Install [Dalamud Plugins](https://github.com/goatcorp/Dalamud)
+2. Look up the item on the marketboard in game to update universis data. I recommend creating a favorites list of all items you are selling so you can spam click them.
+3. Once you see the listings on the marketboard then universalis will update.
+4. Check that universalis has your retainer and listing visible on the lowest 10 auctions.
+5. Our data will update shortly after that and you will get an alert if undercut.
 
 
