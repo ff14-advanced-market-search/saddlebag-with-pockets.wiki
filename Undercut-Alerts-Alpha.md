@@ -46,10 +46,34 @@ Go to any channel in our discord and type `/uc-register`
 
 <img width="352" alt="image" src="https://user-images.githubusercontent.com/17516896/202043223-4e6d8e41-ecf2-435c-96fd-59df4d8dedea.png">
 
-A text box will pop up, paste in the data we created in step 3 and hit save. 
+A text box will pop up, paste in the data we created in step 3 and hit `Submit`. 
 
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/17516896/202043112-f56df509-7f92-4f23-a913-7b8ce67db5c5.png">
 
+5. You will now be registered for undercuts and receive a message whenever you are undercut. We check 1 time per min to see if you are undercut so it should happen fast!
+
+# Additional Commands
+
+We have 3 undercut commands: 
+
+<img width="352" alt="image" src="https://user-images.githubusercontent.com/17516896/202043223-4e6d8e41-ecf2-435c-96fd-59df4d8dedea.png">
+
+* `/uc-register` adds you to undercut alerts
+* `/uc-unregister` stops alerts
+* `/uc-update` lets you update your alerts without stoping them
+
+# Additional Data
+
+There are 5 fields in the data you send to the bot:
+
+* `"seller_id"`: This will automatically find items you are selling on any retainer for your character if the listings are in the lowest 10 listings. This is based off of the data that is in universalis. If you are not being updated then its possible universalis does not have the latest data. 
+* `"server"`: This is the server you are selling on.
+* `"add_ids"`: If for some reason the alerts are not finding an item based on your `seller_id` then finds the itesm item id and add this to the `add_ids` section of your data. For example `"add_ids": [4745, 33275],` this will add [Orange Juice](https://universalis.app/market/4745) and [Icebox](https://universalis.app/market/33275) to make sure it looks for your retainers in that auction.
+* `"ignore_ids"`: If you don't want to be alerted on an item add it in a comma separated list to `ignore_ids` similar to `add_ids`.  This can be useful if you are selling a HQ item and are undercut by NQ items and don't want to be alerted by those.
+* `"hq_only"`: If you want to ignore all NQ items then change this from `false` to `true`. This is only recommended if you sell nothing but HQ items. 
+
+# Updating data and getting results in real time
+
+Install [Dalamud Plugins](https://github.com/goatcorp/Dalamud) and then look up the item on the marketboard in game to update universis data
 
 
-if for some reason its not finding it you can find the item id and then put it in the `add_ids` section: for example `"add_ids": [4745, 33275],` this will add orange juice and icebox to make sure it looks for those
