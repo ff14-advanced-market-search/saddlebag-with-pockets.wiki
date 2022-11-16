@@ -8,7 +8,7 @@ We are proud to introduce an absolutely game changing feature that will revoluti
 
 Quick Notes:
 
-- UC alerts will only automatically finds items based off of your seller_id if you are within the lowest 10 listings.
+- UC alerts will only automatically finds items based off of your seller_id if you are within the lowest 30 listings.
 - UC alerts rely on Universalis. Universalis only updates when an item a PC Player with [Dalamud Plugins](https://github.com/goatcorp/Dalamud) looks up an item on the market board. 
 - The bot may spam you when you are not undercut anymore because universalis has not updated. (This is why you we have `ignore_ids`)
 - UC alerts still early right now we may have some downtime while we work out the bugs
@@ -76,7 +76,7 @@ We have 3 undercut commands:
 
 There are 5 fields in the data you send to the bot:
 
-* `"seller_id"`: This will automatically find items you are selling on any retainer for your character if the listings are in the lowest 10 listings. This is based off of the data that is in universalis. If you are not being updated then its possible universalis does not have the latest data. 
+* `"seller_id"`: This will automatically find items you are selling on any retainer for your character if the listings are in the lowest 30 listings. This is based off of the data that is in universalis. If you are not being updated then its possible universalis does not have the latest data. 
 * `"server"`: This is the server you are selling on.
 * `"add_ids"`: If for some reason the alerts are not finding an item based on your `seller_id` then find the items specific `item_id` and add this to the `add_ids` section of your data. For example `"add_ids": [4745, 33275],` this will add [Orange Juice](https://universalis.app/market/4745) and [Icebox](https://universalis.app/market/33275) to make sure it looks for your retainers in that auction. This item_id will be at the end of the universalis URL. For example "Orange Juice" is 4745:
 <img width="439" alt="image" src="https://user-images.githubusercontent.com/17516896/202045382-148adec9-7655-421f-9493-151c33328620.png">
@@ -90,7 +90,7 @@ To update the data in real time follow these steps:
 1. Install [Dalamud Plugins](https://github.com/goatcorp/Dalamud)
 2. Look up the item on the marketboard in game to update universis data. I recommend creating a favorites list of all items you are selling so you can spam click them.
 3. Once you see the listings on the marketboard then universalis will update.
-4. Check that universalis has your retainer and listing visible on the lowest 10 auctions.
+4. Check that universalis has your retainer and listing visible on the bottom 30 auctions by lowest price.
 5. Our data will update shortly after that and you will get an alert if undercut.
 
 
