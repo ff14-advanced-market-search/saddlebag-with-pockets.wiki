@@ -8,18 +8,21 @@ We are proud to introduce an absolutely game changing feature that will revoluti
 
 Quick Notes:
 
-- only auto finds items if you are within the lowest 10 listings
-- only updates an item a pc player with [Dalamud Plugins](https://github.com/goatcorp/Dalamud) looks up the items on the market board, the bot may spam you when you are not undercut because universalis 
-- its still early right now we may have some downtime while we work out the bugs
+- UC alerts will only automatically finds items based off of your seller_id if you are within the lowest 10 listings.
+- UC alerts rely on Universalis. Universalis only updates when an item a PC Player with [Dalamud Plugins](https://github.com/goatcorp/Dalamud) looks up an item on the market board. 
+- The bot may spam you when you are not undercut anymore because universalis has not updated. (This is why you we have `ignore_ids`)
+- UC alerts still early right now we may have some downtime while we work out the bugs
 
 
 # Setup
 
 1. *To setup undercut alerts first become a [Patreon Subscriber](https://www.patreon.com/indopan/membership):*
 
-* Members can register 1 character
-* Fancy Members can register 3 characters
-* Elite Members can register 20 characters
+You can either sub to our patreon or ask `indopan#7191` in discord to give you a 1 month free trial.
+
+* `Members` can register 1 character
+* `Fancy Members` can register 3 characters
+* `Elite Members` can register 20 characters
 
 Once you have the `Patreon Supporter` rank in discord you are ready to enable undercut alerts. 
 
@@ -31,7 +34,7 @@ The result will look like this:
 
 <img width="661" alt="image" src="https://user-images.githubusercontent.com/17516896/202042644-80887864-778e-4043-9ccf-107b6f01c2b8.png">
 
-`c3775471238205356a7b3213fe022137d2ed346a2a56ba909b7e7cdd186b35a4` is the value we want.
+`c3775471238205356a7b3213fe0foobar346a2a56ba909b7e7cdd186b35a4` is the value we want.
 
 3. *Create the data for `/uc-register`:*
 
@@ -39,7 +42,7 @@ Add this seller_id to the following data along with your server name:
 
 ```
 {
-    "seller_id": "c3775471238205356a7b3213fe022137d2ed346a2a56ba909b7e7cdd186b35a4",
+    "seller_id": "c3775471238205356a7b3213fe0foobar346a2a56ba909b7e7cdd186b35a4",
     "server": "Famfrit",
     "add_ids": [],
     "ignore_ids": [],
