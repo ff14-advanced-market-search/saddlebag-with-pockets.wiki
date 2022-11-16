@@ -6,6 +6,12 @@ We are proud to introduce an absolutely game changing feature that will revoluti
 
 ![image](https://user-images.githubusercontent.com/17516896/202044919-c1cc811c-564e-46bf-8b8a-8879c1c15f5e.png)
 
+Quick Notes:
+
+- only auto finds items if you are within the lowest 10 listings
+- only updates an item a pc player with [Dalamud Plugins](https://github.com/goatcorp/Dalamud) looks up the items on the market board, the bot may spam you when you are not undercut because universalis 
+- its still early right now we may have some downtime while we work out the bugs
+
 
 # Setup
 
