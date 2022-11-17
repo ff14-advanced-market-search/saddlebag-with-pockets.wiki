@@ -39,7 +39,7 @@ The result will look like this:
 
 `c3775471238205356a7b3213fe0foobar346a2a56ba909b7e7cdd186b35a4` is the value we want.
 
-3. *Create the data for `/uc-register`:*
+3. *Create the data for `/register`:*
 
 Add this seller_id to the following data along with your server name:
 
@@ -55,7 +55,7 @@ Add this seller_id to the following data along with your server name:
 
 4. *Give the data to the discord bot:*
 
-Go to any channel in our discord and type `/uc-register`
+Go to any channel in our discord and type `/register`
 
 <img width="352" alt="image" src="https://user-images.githubusercontent.com/17516896/202043223-4e6d8e41-ecf2-435c-96fd-59df4d8dedea.png">
 
@@ -71,9 +71,9 @@ We have 3 undercut commands:
 
 <img width="352" alt="image" src="https://user-images.githubusercontent.com/17516896/202043223-4e6d8e41-ecf2-435c-96fd-59df4d8dedea.png">
 
-* `/uc-register` adds you to undercut alerts
-* `/uc-unregister` stops alerts
-* `/uc-update` lets you update your alerts without stoping them
+* `/register` adds you to undercut alerts
+* `/unregister` stops alerts
+* `/update` lets you update your alerts without stoping them
 
 # Additional Data
 
