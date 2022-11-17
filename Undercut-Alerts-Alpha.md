@@ -1,10 +1,13 @@
-# Undercut Alerts
+# Undercut Alerts and Discord Bot
 
 We are proud to introduce an absolutely game changing feature that will revolutionize FFXIV markets. 
 
 *Introducing undercut alerts!* A discord bot for Patrons that will message you whenever you are undercut.
 
 ![image](https://user-images.githubusercontent.com/17516896/202044919-c1cc811c-564e-46bf-8b8a-8879c1c15f5e.png)
+
+<img width="286" alt="image" src="https://user-images.githubusercontent.com/17516896/202331571-6a962640-ac96-439c-a23a-1b8081fc2843.png">
+
 
 Quick Notes:
 
