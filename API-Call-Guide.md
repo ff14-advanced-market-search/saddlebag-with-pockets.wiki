@@ -43,6 +43,8 @@ You can also run this with postman instead of curl
 
 # POST Content
 
+## FFXIV
+
 /api/scan
 
 ### Scan
@@ -73,7 +75,7 @@ You can also run this with postman instead of curl
 }
 ```
 ### Undercut
-/api/undercut
+http://api.saddlebagexchange.com/api/undercut
 ```json
 {
     "seller_id": "8ece838e1a391f218c899f27ef83b5430b75caf425a428eee6432a68a170a7c7",
@@ -82,6 +84,7 @@ You can also run this with postman instead of curl
     "ignore_ids": [17585]
 }
 ```
+
 ### History
 /api/history
 ```json
@@ -101,5 +104,65 @@ You can also run this with postman instead of curl
     "home_server": "Midgardsormr",
     "initial_days": 30,
     "end_days": 0
+}
+```
+
+## WoW
+
+## server to server trading
+http://api.saddlebagexchange.com/api/wow/scan
+
+```
+ {
+    "homeRealmId": 2074,
+    "newRealmId": 1080,
+    "min_historic_price": 10000,
+    "desired_roi": 1,
+    "sale_per_day": 0,
+
+    "itemQuality": -1,
+    "required_level": -1,
+    "item_class": 15,
+    "item_subclass": 5,
+    "ilvl": -1
+}
+```
+# commodity shortage
+http://api.saddlebagexchange.com/api/wow/commodity
+```
+{
+    "desired_avg_price": 20,
+    "desired_sales_per_day": 40,
+    "desired_price_increase": 50,
+    "desired_sell_price": 200,
+    "flip_risk_limit": 100,
+    "under_market_price_percent": 0,
+    "over_market_price_percent": 0,
+
+    "itemQuality": -1,
+    "item_class": -1,
+    "item_subclass": -1,
+    "region": "EU"
+}
+```
+#single shortage
+http://api.saddlebagexchange.com/api/wow/single
+
+```
+{
+    "homeRealmId": 3678,
+    "desired_avg_price": 20,
+    "desired_sales_per_day": 2,
+    "desired_price_increase": 100,
+    "desired_sell_price": 40,
+    "flip_risk_limit": 100,
+    "under_market_price_percent": 0,
+    "over_market_price_percent": 50,
+
+    "itemQuality": 1,
+    "required_level": -1,
+    "item_class": -1,
+    "item_subclass": -1,
+    "ilvl": -1
 }
 ```
