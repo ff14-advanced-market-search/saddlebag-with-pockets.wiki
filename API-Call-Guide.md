@@ -114,7 +114,7 @@ http://api.saddlebagexchange.com/api/listing
 
 http://api.saddlebagexchange.com/api/wow/scan
 
-```
+```json
  {
     "homeRealmId": 2074,
     "newRealmId": 1080,
@@ -134,7 +134,7 @@ http://api.saddlebagexchange.com/api/wow/scan
 
 http://api.saddlebagexchange.com/api/wow/commodity
 
-```
+```json
 {
     "desired_avg_price": 20,
     "desired_sales_per_day": 40,
@@ -155,7 +155,7 @@ http://api.saddlebagexchange.com/api/wow/commodity
 
 http://api.saddlebagexchange.com/api/wow/single
 
-```
+```json
 {
     "homeRealmId": 3678,
     "desired_avg_price": 20,
