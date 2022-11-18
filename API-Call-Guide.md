@@ -45,9 +45,10 @@ You can also run this with postman instead of curl
 
 ## FFXIV
 
-/api/scan
-
 ### Scan
+
+http://api.saddlebagexchange.com/api/scan
+
 ```json
 {
     "preferred_roi": 50, 
@@ -66,7 +67,7 @@ You can also run this with postman instead of curl
 }
 ```
 ### Seller Id
-/api/seller
+http://api.saddlebagexchange.com/api/seller
 ```json
 {
     "item_id": 4745,
@@ -86,7 +87,7 @@ http://api.saddlebagexchange.com/api/undercut
 ```
 
 ### History
-/api/history
+http://api.saddlebagexchange.com/api/history
 ```json
 {
     "item_id": 36109,
@@ -97,7 +98,7 @@ http://api.saddlebagexchange.com/api/undercut
 }
 ```
 ### Listing
-/api/listing
+http://api.saddlebagexchange.com/api/listing
 ```json
 {
     "item_id": 36109,
