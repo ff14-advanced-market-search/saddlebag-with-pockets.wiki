@@ -109,7 +109,8 @@ http://api.saddlebagexchange.com/api/undercut
 
 ## WoW
 
-## server to server trading
+### server to server trading
+
 http://api.saddlebagexchange.com/api/wow/scan
 
 ```
@@ -127,8 +128,11 @@ http://api.saddlebagexchange.com/api/wow/scan
     "ilvl": -1
 }
 ```
-# commodity shortage
+
+### commodity shortage
+
 http://api.saddlebagexchange.com/api/wow/commodity
+
 ```
 {
     "desired_avg_price": 20,
@@ -145,7 +149,9 @@ http://api.saddlebagexchange.com/api/wow/commodity
     "region": "EU"
 }
 ```
-#single shortage
+
+### single shortage
+
 http://api.saddlebagexchange.com/api/wow/single
 
 ```
