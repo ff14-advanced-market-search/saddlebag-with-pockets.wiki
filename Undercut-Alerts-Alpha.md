@@ -6,8 +6,13 @@ We are proud to introduce an absolutely game changing feature that will revoluti
 
 ![image](https://user-images.githubusercontent.com/17516896/202044919-c1cc811c-564e-46bf-8b8a-8879c1c15f5e.png)
 
-<img width="286" alt="image" src="https://user-images.githubusercontent.com/17516896/202331571-6a962640-ac96-439c-a23a-1b8081fc2843.png">
+<img width="516" alt="image" src="https://user-images.githubusercontent.com/17516896/202839409-cea24848-6f0c-483f-a217-283ece3b1107.png">
 
+# Bot Commands
+
+* `/register` adds you to undercut alerts
+* `/unregister` stops alerts
+* `/update` lets you update your alerts without stoping them
 
 Quick Notes:
 
@@ -57,23 +62,13 @@ Add this seller_id to the following data along with your server name:
 
 Go to any channel in our discord and type `/register`
 
-<img width="352" alt="image" src="https://user-images.githubusercontent.com/17516896/202043223-4e6d8e41-ecf2-435c-96fd-59df4d8dedea.png">
+<img width="516" alt="image" src="https://user-images.githubusercontent.com/17516896/202839386-d88ddd8a-a9f6-457f-a26e-8346b42c4775.png">
 
 A text box will pop up, paste in the data we created in step 3 and hit `Submit`. 
 
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/17516896/202043112-f56df509-7f92-4f23-a913-7b8ce67db5c5.png">
 
 5. You will now be registered for undercuts and receive a message whenever you are undercut. We check 1 time per min to see if you are undercut so it should happen fast!
-
-# Additional Commands
-
-We have 3 undercut commands: 
-
-<img width="352" alt="image" src="https://user-images.githubusercontent.com/17516896/202043223-4e6d8e41-ecf2-435c-96fd-59df4d8dedea.png">
-
-* `/register` adds you to undercut alerts
-* `/unregister` stops alerts
-* `/update` lets you update your alerts without stoping them
 
 # Additional Data
 
