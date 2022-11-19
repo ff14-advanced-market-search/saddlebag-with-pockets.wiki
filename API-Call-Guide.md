@@ -66,25 +66,6 @@ http://api.saddlebagexchange.com/api/scan
     "universalis_list_uid": ""
 }
 ```
-### Seller Id
-http://api.saddlebagexchange.com/api/seller
-```json
-{
-    "item_id": 4745,
-    "home_server": "Midgardsormr",
-    "retainer_name": "Kainin"
-}
-```
-### Undercut
-http://api.saddlebagexchange.com/api/undercut
-```json
-{
-    "seller_id": "8ece838e1a391f218c899f27ef83b5430b75caf425a428eee6432a68a170a7c7",
-    "server": "Famfrit",
-    "add_ids": [2],
-    "ignore_ids": [17585]
-}
-```
 
 ### History
 http://api.saddlebagexchange.com/api/history
