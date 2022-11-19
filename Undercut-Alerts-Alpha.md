@@ -12,7 +12,7 @@ We are proud to introduce an absolutely game changing feature that will revoluti
 
 * `/register` adds you to undercut alerts
 * `/unregister` stops alerts
-* `/update` lets you update your alerts without stoping them
+* `/update` lets you update your alerts json data without stopping them
 
 Quick Notes:
 
