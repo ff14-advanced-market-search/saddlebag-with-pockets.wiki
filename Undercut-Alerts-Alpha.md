@@ -58,6 +58,27 @@ Add this seller_id to the following data along with your server name:
 }
 ```
 
+If you want to run undercut checks for more than one character on any server, datacenter or region then just add both json blobs into the list:
+
+```
+[
+    {
+        "seller_id": "myfirstid",
+        "server": "Famfrit",
+        "add_ids": [],
+        "ignore_ids": [],
+        "hq_only": false
+    },
+    {
+        "seller_id": "mysecondid",
+        "server": "Moogle",
+        "add_ids": [],
+        "ignore_ids": [],
+        "hq_only": false
+    }
+]
+```
+
 4. *Give the data to the discord bot:*
 
 Go to any channel in our discord and type `/register`
