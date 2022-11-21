@@ -4,6 +4,8 @@ We are proud to introduce an absolutely game changing feature that will revoluti
 
 *Introducing undercut alerts!* A discord bot for Patrons that will message you whenever you are undercut.
 
+This is only available in our discord.  [Click here to join!](https://discord.gg/Pbp5xhmBJ7)
+
 ![image](https://user-images.githubusercontent.com/17516896/202044919-c1cc811c-564e-46bf-8b8a-8879c1c15f5e.png)
 
 <img width="516" alt="image" src="https://user-images.githubusercontent.com/17516896/202839409-cea24848-6f0c-483f-a217-283ece3b1107.png">
