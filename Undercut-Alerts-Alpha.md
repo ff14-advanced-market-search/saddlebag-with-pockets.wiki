@@ -54,7 +54,7 @@ Add this seller_id to the following data along with your server name:
 
 ```
 {
-    "seller_id": "c3775471238205356a7b3213fe0foobar346a2a56ba909b7e7cdd186b35a4",
+    "seller_id": "a9s7d8f6a987f6a8sd7fas7dfa0asdfadfoobar",
     "server": "Famfrit",
     "add_ids": [],
     "ignore_ids": [],
