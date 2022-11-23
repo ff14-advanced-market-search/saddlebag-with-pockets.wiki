@@ -38,23 +38,16 @@ You can either sub to our patreon or ask `indopan#7191` in discord to give you a
 
 Once you have the `Patreon Supporter` rank in discord you are ready to enable undercut alerts. 
 
-2. *Find your seller_id:*
-
-The easiest way to find your seller_id is to:
-
-A. use our legacy search: https://saddlebag.exchange/sellerid
-B. Use the discord bot `/seller` command: 
+2. *Generate your Undercut Json Data:* Use the discord bot `/seller` command with the name of a retainer, the server they are on and the item id of one item they are selling (for more info on how to find item ids look at the legacy site).  When you have your retainer name, server name and item id run `/seller`: 
 
 <img width="271" alt="image" src="https://user-images.githubusercontent.com/17516896/203456416-4f2c4df3-a002-453e-b0e1-222ac6eeeafb.png">
 
 <img width="437" alt="image" src="https://user-images.githubusercontent.com/17516896/203456200-e77145cc-2c09-4ffa-ba45-79bf5ba09870.png">
 
-This will give you the exact json blob you need for that character: 
+This will give you the exact json blob you need for that character. `a7e7f232a4d1a6dfd350a4beaf217b771f9f07997a44d358411d504793e915d9` would be the value linked to all of your retainers across all characters that entire server: 
 
 <img width="878" alt="image" src="https://user-images.githubusercontent.com/17516896/203456370-f6f13ff6-ca24-49e7-90e4-ec695cab8a5a.png">
 
-
-`a7e7f232a4d1a6dfd350a4beaf217b771f9f07997a44d358411d504793e915d9` would be the value linked to all of your retainers across all characters that entire server.
 
 3. *Create the data for `/register`:*
 
