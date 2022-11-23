@@ -62,7 +62,7 @@ Add this seller_id to the following data along with your server name:
 }
 ```
 
-If you want to run undercut checks for more than one character on any server, datacenter or region then just add both json blobs into the list:
+If you want to run undercut checks for more than one character on any server, datacenter or region then just add both json blobs into the list. Note that you will have one `seller_id` for all retainers in that entire server across all characters:
 
 ```
 [
