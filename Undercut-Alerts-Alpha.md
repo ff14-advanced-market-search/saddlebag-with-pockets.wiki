@@ -51,7 +51,7 @@ This will give you the exact json blob you need for that character. `a7e7f232a4d
 
 3. *Create the data for `/register`:*
 
-Add this seller_id to the following data along with your server name:
+If you just have one character then you can use the json as is for `/register`
 
 ```
 {
@@ -63,7 +63,7 @@ Add this seller_id to the following data along with your server name:
 }
 ```
 
-If you want to run undercut checks for more than one character on any server, datacenter or region then just add both json blobs into the list. Note that you will have one `seller_id` for all retainers in that entire server across all characters:
+If you want to run undercut checks for more than one character on any server, datacenter or region then run `/seller` for each server you sell on.  Then just add all of your json blobs into the list. Note that you will have one `seller_id` for all retainers across all characters in that entire server:
 
 ```
 [
