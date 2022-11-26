@@ -38,7 +38,7 @@ You can either sub to our patreon or ask `indopan#7191` in discord to give you a
 
 Once you have the `Patreon Supporter` rank in discord you are ready to enable undercut alerts. 
 
-2. *Generate your Undercut Json Data:* Use the discord bot `/seller` command with the name of a retainer, the server they are on and the item id of one item they are selling (for more info on how to find item ids look at the legacy site).  When you have your retainer name, server name and item id run `/seller`: 
+2. *Generate your Undercut Json Data:* Use the discord bot `/seller` command with the name of a retainer, the server they are on and the item id of one item they are selling ([for more info on how to find item ids read the wiki](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-find-the-item-id-of-any-item-in-FFXIV%3F)).  When you have your retainer name, server name and item id run `/seller`: 
 
 <img width="271" alt="image" src="https://user-images.githubusercontent.com/17516896/203456416-4f2c4df3-a002-453e-b0e1-222ac6eeeafb.png">
 
