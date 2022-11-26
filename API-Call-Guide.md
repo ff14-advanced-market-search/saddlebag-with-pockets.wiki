@@ -154,3 +154,45 @@ http://api.saddlebagexchange.com/api/wow/single
     "ilvl": -1
 }
 ```
+
+### itemnames
+
+http://api.saddlebagexchange.com/api/wow/itemnames
+
+```json
+{}
+```
+
+### wow undercut
+
+http://api.saddlebagexchange.com/api/wow/undercut
+
+
+```json
+{
+    "homeRealmId": 3678,
+    "region": "NA",
+    "user_auctions": [
+        {
+            "itemID": 1,
+            "price": 1
+        },
+        {
+            "itemID": 52181,
+            "price": 420
+        },
+        {
+            "itemID": 4500, 
+            "price": 97400
+        },
+        {
+            "itemID": 173242,
+            "price": 900000
+        },
+        {
+            "itemID": 189145,
+            "price": 22003000
+        }
+    ]
+}
+```
