@@ -34,6 +34,11 @@ Make sure to allow messages from non friends with the following discord privacy 
 
 ![image](https://user-images.githubusercontent.com/17516896/204146207-014cb33a-1919-478c-a06e-89ded05f8388.png)
 
+If you cancel the pop up from the discord bot slash commands you may see the following message appear infinitely.  Just ignore it and run the slash commands again then it will work. 
+
+<img width="324" alt="image" src="https://user-images.githubusercontent.com/17516896/204149214-6b9a94f3-6be8-4adb-a1bc-037ed732b45d.png">
+
+
 
 # Setup
 
