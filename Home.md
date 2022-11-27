@@ -3,5 +3,5 @@
 - [History API output examples](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/History-API-output-examples)
 - [Item categories ids and list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Item-categories-ids-and-list)
 - [Marketable Item Lists and Item names](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Marketable-Item-Lists-and-Item-names)
-- [Undercut Alerts Alpha](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts-Alpha)
+- [Undercut Alerts - Alpha Version](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version)
 - [WoW item classes and subclasses](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-item-classes-and-subclasses)
