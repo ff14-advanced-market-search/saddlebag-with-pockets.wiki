@@ -14,6 +14,7 @@ This is only available in our discord.  [Click here to join!](https://discord.gg
 
 # Bot Commands
 
+* `/seller` will create the undercut data you need to run the search, copy this data to your clipboard or a text file for future use
 * `/register` adds you to undercut alerts
 * `/unregister` stops alerts
 * `/update` lets you update your alerts json data without stopping them
