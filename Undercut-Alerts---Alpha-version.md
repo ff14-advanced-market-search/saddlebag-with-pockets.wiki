@@ -26,6 +26,14 @@ Quick Notes:
 - The bot may spam you when you are not undercut anymore because universalis has not updated. (This is why you we have `ignore_ids`)
 - UC alerts still early right now we may have some downtime while we work out the bugs
 
+# Direct Message warning
+
+Do not direct message the bot, only run the slash commands within any channel of the [Saddlebag Exchange](https://discord.gg/Pbp5xhmBJ7) discord server. The bot needs to verify your role before running. 
+
+Make sure to allow messages from non friends with the following discord privacy settings:
+
+![image](https://user-images.githubusercontent.com/17516896/204146207-014cb33a-1919-478c-a06e-89ded05f8388.png)
+
 
 # Setup
 
@@ -39,7 +47,7 @@ You can either sub to our patreon or ask `indopan#7191` in discord to give you a
 
 Once you have the `Patreon Supporter` rank in discord you are ready to enable undercut alerts. 
 
-2. *Generate your Undercut Json Data:* Use the discord bot `/seller` command with the name of a retainer, the server they are on and the item id of one item they are selling ([for more info on how to find item ids read the wiki](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-find-the-item-id-of-any-item-in-FFXIV%3F)).  When you have your retainer name, server name and item id run `/seller`: 
+2. *Generate your Undercut Json Data:* In any channel of the discord use the discord bot `/seller` command with the name of a retainer, the server they are on and the item id of one item they are selling ([for more info on how to find item ids read the wiki](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-find-the-item-id-of-any-item-in-FFXIV%3F)).  When you have your retainer name, server name and item id run `/seller`: 
 
 <img width="271" alt="image" src="https://user-images.githubusercontent.com/17516896/203456416-4f2c4df3-a002-453e-b0e1-222ac6eeeafb.png">
 
