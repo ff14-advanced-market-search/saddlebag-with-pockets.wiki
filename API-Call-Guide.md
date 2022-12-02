@@ -89,6 +89,20 @@ http://api.saddlebagexchange.com/api/listing
 }
 ```
 
+### export
+
+http://api.saddlebagexchange.com/api/export
+
+api post body
+
+```json
+  {
+    "home_server": "Famfrit", 
+    "export_servers": ["Lamia","Seraph"],
+    "item_ids": [33275,4745],
+    "hq_only": false
+  }
+```
 ## WoW
 
 ### server to server trading
