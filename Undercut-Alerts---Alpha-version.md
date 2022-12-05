@@ -54,16 +54,11 @@ You can either sub to our patreon or ask `indopan#7191` in discord to give you a
 
 Once you have the `Patreon Supporter` rank in discord you are ready to enable undercut alerts. 
 
-2. *Generate your Undercut Json Data:* In any channel of the discord use the discord bot `/seller` command with the name of a retainer, the server they are on and the item id of one item they are selling ([for more info on how to find item ids read the wiki](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-find-the-item-id-of-any-item-in-FFXIV%3F)).  When you have your retainer name, server name and item id run `/seller`: 
+2. *Generate your Undercut Json Data:* Go to our [undercut alert info generator](https://saddlebagexchange.com/undercut) and generate your undercut json data to find your unique seller id that links all of your retainers together.
 
-<img width="271" alt="image" src="https://user-images.githubusercontent.com/17516896/203456416-4f2c4df3-a002-453e-b0e1-222ac6eeeafb.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/17516896/205529339-b6112ef7-6fa1-4ec2-888b-8153f0dd0f81.png">
 
-<img width="437" alt="image" src="https://user-images.githubusercontent.com/17516896/203456200-e77145cc-2c09-4ffa-ba45-79bf5ba09870.png">
-
-This will give you the exact json blob you need for that character. `a7e7f232a4d1a6dfd350a4beaf217b771f9f07997a44d358411d504793e915d9` would be the value linked to all of your retainers across all characters that entire server: 
-
-<img width="878" alt="image" src="https://user-images.githubusercontent.com/17516896/203456370-f6f13ff6-ca24-49e7-90e4-ec695cab8a5a.png">
-
+<img width="1181" alt="image" src="https://user-images.githubusercontent.com/17516896/205529510-285afaed-03e0-44a8-9532-76f6dfd1e70c.png">
 
 3. *Create the data for `/register`:*
 
@@ -79,7 +74,7 @@ If you just have one character then you can use the json as is for `/register`
 }
 ```
 
-If you want to run undercut checks for more than one character on any server, datacenter or region then run `/seller` for each server you sell on.  Then just add all of your json blobs into the list. Note that you will have one `seller_id` for all retainers across all characters in that entire server:
+If you want to run undercut checks for more than one character on any server, datacenter or region use the [undercut alert info generator](https://saddlebagexchange.com/undercut) for each server you sell on.  Then just add all of your json blobs into the list. Note that you will have one `seller_id` for all retainers across all characters in that entire server:
 
 ```
 [
@@ -134,3 +129,14 @@ To update the data in real time follow these steps:
 5. Our data will update shortly after that and you will get an alert if undercut.
 
 
+# Alternative seller id finder:
+
+In any channel of the discord use the discord bot `/seller` command with the name of a retainer, the server they are on and the item id of one item they are selling ([for more info on how to find item ids read the wiki](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-find-the-item-id-of-any-item-in-FFXIV%3F)).  When you have your retainer name, server name and item id run `/seller`: 
+
+<img width="271" alt="image" src="https://user-images.githubusercontent.com/17516896/203456416-4f2c4df3-a002-453e-b0e1-222ac6eeeafb.png">
+
+<img width="437" alt="image" src="https://user-images.githubusercontent.com/17516896/203456200-e77145cc-2c09-4ffa-ba45-79bf5ba09870.png">
+
+This will give you the exact json blob you need for that character. `a7e7f232a4d1a6dfd350a4beaf217b771f9f07997a44d358411d504793e915d9` would be the value linked to all of your retainers across all characters that entire server: 
+
+<img width="878" alt="image" src="https://user-images.githubusercontent.com/17516896/203456370-f6f13ff6-ca24-49e7-90e4-ec695cab8a5a.png">
