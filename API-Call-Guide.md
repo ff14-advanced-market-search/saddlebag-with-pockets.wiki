@@ -210,3 +210,26 @@ http://api.saddlebagexchange.com/api/wow/undercut
     ]
 }
 ```
+
+### wow deshuffle
+
+http://api.saddlebagexchange.com/api/wow/deshuffle
+
+takes the following options for items to shuffle:
+- "Trailblazer's Scale Bracers"
+- "Surveyor's Cloth Bands"
+- "Explorer's Plate Bracers"
+- "Draconium Sword"
+- "Enchanted Writhebark Wand"
+
+```json
+{
+    "de_item_name": "Trailblazer's Scale Bracers",
+    "region": "NA",
+    "output_quantity": 1000,
+    "dust_per_craft": 1.7,
+    "shard_per_craft": 0.8,
+    "crystal_per_craft": 0.01
+}
+```
+
