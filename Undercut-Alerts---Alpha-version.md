@@ -2,7 +2,7 @@
 
 We are proud to introduce an absolutely game changing feature that will revolutionize FFXIV markets. 
 
-*Introducing undercut alerts!* A discord bot for Patrons that reads through [Universalis crowd sourced data](https://universalis.app/docs/index.html) for you and will message you whenever universalis says that you are undercut.  
+*Introducing undercut alerts!* A discord bot for Patrons that reads through [Universalis crowd sourced data](https://universalis.app/docs/index.html) and will message you whenever universalis says that you are undercut.  
 
 We are only using publicly available data, we are not relying on any in game data or services and **are TOS compliant**. 
 
