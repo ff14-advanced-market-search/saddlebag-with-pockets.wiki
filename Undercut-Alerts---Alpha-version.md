@@ -46,7 +46,7 @@ If you cancel the pop up from the discord bot slash commands you may see the fol
 
 1. *To setup undercut alerts first become a [Patreon Subscriber](https://www.patreon.com/indopan/membership):*
 
-You can either sub to our patreon or ask `indopan#7191` in discord to give you a 1 month free trial.
+You can either sub to our patreon or ask `indopan#7191` in discord to give you a 1 month free trial.  After 1 month you can either become a patreon or join the dev team to QA test new features.  We encourage you to become a patreon so we can help pay our server bills.
 
 * `Members` can register 1 character
 * `Fancy Members` can register 3 characters
