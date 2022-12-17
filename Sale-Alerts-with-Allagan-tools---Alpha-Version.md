@@ -17,4 +17,4 @@ WIP sale alerts
 
 ![image](https://user-images.githubusercontent.com/17516896/203461089-b3ef34e1-cdb8-4131-869f-73d68efd4cbb.png)
 
-5. WIP we will then take that file and either you can send it to the bot or website then we will watch over those items and tell you when we no longer find your seller id in the listings for those items.  Note that the `Location` and `Name` fields must be in there, they are the only two 
+5. WIP we will then take that file and either you can send it to the bot or website then we will watch over those items and tell you when we no longer find your seller id in the listings for those items.  Note that the `Location` and `Name` fields must be in there, they are the only two that are useful.
