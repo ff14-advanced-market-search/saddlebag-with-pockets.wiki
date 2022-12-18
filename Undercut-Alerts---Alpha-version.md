@@ -44,7 +44,7 @@ If you cancel the pop up from the discord bot slash commands you may see the fol
 
 # Setup
 
-1. *To setup undercut alerts first become a [Patreon Subscriber](https://www.patreon.com/indopan/membership):*
+1. *To setup undercut alerts first become a [Patreon Subscriber](https://www.patreon.com/indopan/membership) or ask to join our Dev/QA team as the feature is in early access and is not yet publicly available:*
 
 You can either sub to our patreon or ask `indopan#7191` in discord to give you a 1 month free trial.  After 1 month you can either become a patreon or join the dev team to QA test new features.  We encourage you to become a patreon so we can help pay our server bills.
 
