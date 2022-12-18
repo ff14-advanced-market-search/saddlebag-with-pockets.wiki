@@ -105,7 +105,7 @@ A text box will pop up, paste in the data we created in step 3 and hit `Submit`.
 
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/17516896/202043112-f56df509-7f92-4f23-a913-7b8ce67db5c5.png">
 
-5. You will now be registered for undercuts and receive a message whenever you are undercut. We check 1 time per min to see if you are undercut so it should happen fast!
+5. You will now be registered for undercuts and receive a message whenever you are undercut. We check ever 5 min min to see if you are undercut so it should happen fast!
 
 # Additional Data
 
