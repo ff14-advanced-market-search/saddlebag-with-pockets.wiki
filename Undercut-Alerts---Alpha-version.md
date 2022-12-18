@@ -52,7 +52,7 @@ You can either sub to our patreon or ask `indopan#7191` in discord to give you a
 * `Fancy Members` can register 3 characters
 * `Elite Members` can register 20 characters
 
-Once you have the `Patreon Supporter` rank in discord you are ready to enable undercut alerts. 
+Once you have the `Patreon Supporter` or `Team` rank in discord you are ready to enable undercut alerts. 
 
 2. *Generate your Undercut Json Data:* Go to our [undercut alert info generator](https://saddlebagexchange.com/undercut) and generate your undercut json data to find your unique seller id that links all of your retainers together.
 
