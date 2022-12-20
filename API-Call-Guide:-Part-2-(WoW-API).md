@@ -128,6 +128,8 @@ takes the following options for items to shuffle:
 }
 ```
 
+# TSM sale rate and historic price search
+
 http://localhost:5000/api/wow/itemstats
 
 ```json
@@ -146,6 +148,8 @@ http://localhost:5000/api/wow/itemstats
     "ilvl": -1
 }
 ```
+
+## price checker
 
 http://localhost:5000/api/wow/pricecheck
 
