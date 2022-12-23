@@ -130,7 +130,7 @@ takes the following options for items to shuffle:
 
 # TSM sale rate and historic price search
 
-http://localhost:5000/api/wow/itemstats
+http://api.saddlebagexchange.com/api/wow/itemstats
 
 ```json
  {
@@ -151,7 +151,7 @@ http://localhost:5000/api/wow/itemstats
 
 ## price checker
 
-http://localhost:5000/api/wow/pricecheck
+http://api.saddlebagexchange.com/api/wow/pricecheck
 
 ```json
 {
