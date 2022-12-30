@@ -1,14 +1,18 @@
+# Alert Example:
+
 <img width="537" alt="image" src="https://user-images.githubusercontent.com/17516896/209980120-ef220ee5-ba0b-4d7d-bab2-d9d341173b85.png">
 
-We now have price level alerting, our website helper page is wip.
+# Setup
 
-You select your home server and then as many price levels as you want. 
+1. Go to our price level alert generator https://saddlebagexchange.com/price-sniper
+2. Select the items you want to monitor along with:
+* The price you desire for the item
+* If you want the be alerted when the marketboard price is `above` that price on your home server or `below` that price region wide.
+* If you want to only be alerted on HQ versions or all version of the item.
 
-These levels will include: 
-* The item id
-* The desired price
-* If you want to be alerted if the price is `below` your desired price anywhere region wide or `above` that price on your home server alone.
-* If you want this item to be HQ only or not.
+<img width="710" alt="image" src="https://user-images.githubusercontent.com/17516896/210079936-5a6a6472-b2d6-400a-89c4-2f87258e9a6e.png">
+3. Click add to add this to your json data.
+4. When you are done copy your json data to your clipboard.  It may look like the following:
 
 ```
 {
@@ -26,6 +30,12 @@ These levels will include:
     ]
 }
 ```
-This data is then given to the discord bot with the `/ff price` commands same as the undercut alert.
+
+# Discord Bot Setup
+
+Once you have generated you alert data you can go to the discord and add this to our alert cycle with the following `/ff price` commands same as the undercut alert:
+- `/ff price-register` to start alerts
+- `/ff price-unregister` to stop the alerts
+- `/ff price-update` to update without stopping
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/17516896/209980419-8a5b3f48-21a9-4ada-99b2-9ef406dc6114.png">
