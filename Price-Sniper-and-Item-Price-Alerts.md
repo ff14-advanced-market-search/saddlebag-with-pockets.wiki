@@ -6,8 +6,9 @@
 
 1. Go to our price level alert generator https://saddlebagexchange.com/price-sniper
 2. Select the items you want to monitor along with:
-* The price you desire for the item
-* If you want the be alerted when the marketboard price is `above` that price on your home server or `below` that price region wide.
+* The price you desire for the item.
+* Select `above` to be alerted when the marketboard price is above your price price on your home server.
+* Or pick `below` to be alerted when the marketboard price is below your price region wide.
 * If you want to only be alerted on HQ versions or all version of the item.
 
 <img width="710" alt="image" src="https://user-images.githubusercontent.com/17516896/210079936-5a6a6472-b2d6-400a-89c4-2f87258e9a6e.png">
