@@ -42,3 +42,9 @@ Once you have generated you alert data you can go to the discord and add this to
 - `/ff price-update` to update without stopping
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/17516896/209980419-8a5b3f48-21a9-4ada-99b2-9ef406dc6114.png">
+
+# Notes
+
+This is still in the alpha phase so there will be some bugs.
+
+It does require the patreon rank which you can obtain [through our patreon](https://www.patreon.com/indopan), by joining the dev team to help us build the site or by requesting a 1 month free trial allowing you access to all discord bot alerting features.
