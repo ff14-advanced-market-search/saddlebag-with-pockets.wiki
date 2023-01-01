@@ -11,6 +11,7 @@
 * If you want to only be alerted on HQ versions or all version of the item.
 
 <img width="710" alt="image" src="https://user-images.githubusercontent.com/17516896/210079936-5a6a6472-b2d6-400a-89c4-2f87258e9a6e.png">
+
 3. Click add to add this to your json data.
 
 4. When you are done copy your json data to your clipboard.  It may look like the following:
