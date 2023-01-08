@@ -6,7 +6,6 @@
 - [Item categories ids and list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Item-categories-ids-and-list)
 - [Item Price Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Item-Price-Alerts)
 - [Marketable Item Lists and Item names](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Marketable-Item-Lists-and-Item-names)
-- [Price Sniper](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Price-Sniper)
 - [Sale Alerts with Allagan tools Alpha Version](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Sale-Alerts-with-Allagan-tools---Alpha-Version)
 - [Showcase screenshots](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Showcase-screenshots)
 - [Undercut Alerts Alpha version](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version)
