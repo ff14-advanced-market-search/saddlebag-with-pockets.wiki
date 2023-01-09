@@ -14,7 +14,8 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
     "Quest Item": 12,
     "Miscellaneous": 15,
     "Glyph": 16,
-    "Battle Pet": 17
+    "Battle Pet": 17,
+    "Profession": 19
 }
 ```
 
@@ -174,6 +175,22 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
         "Beast": 7,
         "Aquatic": 8,
         "Mechanical": 9
+    }, 
+    "Profession": {
+        "Blacksmithing": 0,
+        "Leatherworking": 1,
+        "Alchemy": 2,
+        "Herbalism": 3,
+        "Cooking": 4,
+        "Mining": 5,
+        "Tailoring": 6,
+        "Engineering": 7,
+        "Enchanting": 8,
+        "Fishing": 9,
+        "Skinning": 10,
+        "Jewelcrafting": 11,
+        "Inscription": 12,
+        "Archaeology": 13
     }
 }
 ```
