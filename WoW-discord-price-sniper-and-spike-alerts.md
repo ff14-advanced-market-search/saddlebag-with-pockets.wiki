@@ -1,0 +1,32 @@
+# WoW Dragonflight Price Sniper
+
+As one of our patreon tools we have price alerts for items:
+
+<img width="560" alt="image" src="https://user-images.githubusercontent.com/17516896/211570855-8d427d1c-33b5-4734-b79f-65a746bdf7dc.png">
+
+# Setup
+1. [Go to the bot data generator on our website.](https://saddlebagexchange.com/wow/price-alert) The default screen looks like this:
+
+<img width="989" alt="image" src="https://user-images.githubusercontent.com/17516896/211571241-49aa27c8-1eaf-4125-8e0c-d1be55725d94.png">
+
+2. Pick the items you want to monitor by name and pick a price.
+3. Pick if you want to be alerted when they go below a price or above a price. 
+
+<img width="738" alt="image" src="https://user-images.githubusercontent.com/17516896/211571777-58b3ac30-bc6c-4964-b7f0-0947e33c5585.png">
+
+4. Click add to add it to the json data below.
+5. Select your region and server name. 
+6. After that your json data will look like the following.  Click the copy button to copy the data to your clipboard.
+
+<img width="683" alt="image" src="https://user-images.githubusercontent.com/17516896/211573313-3e032adb-f0c4-4873-a008-19f721ae1efa.png">
+
+
+7. [Go to our discord](https://discord.gg/Pbp5xhmBJ7) and in any channel (or the bot-command channels if you are confused) run the `/wow price-register` command. **Type out the command and the bot will autocomplete**, don't paste the `/wow price-register` command in discord it wont pop up.
+
+<img width="456" alt="image" src="https://user-images.githubusercontent.com/17516896/211572821-8b269e6b-2964-488d-8a90-28392c471e26.png">
+
+8. This will cause a box to pop up.  Paste your json data from the website in here.
+
+<img width="433" alt="image" src="https://user-images.githubusercontent.com/17516896/211573203-67bde3d9-76c8-411d-b14d-fc6ed7c7488a.png">
+
+9. After the Blizzard data updates (around 30 min past the hour) you will receive alerts on anything above or below your set parameters.
