@@ -4,7 +4,6 @@
 - [History API output examples](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/History-API-output-examples)
 - [How to find the item id of any item in FFXIV?](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-find-the-item-id-of-any-item-in-FFXIV%3F)
 - [Item categories ids and list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Item-categories-ids-and-list)
-- [Item Price Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Item-Price-Alerts)
 - [Marketable Item Lists and Item names](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Marketable-Item-Lists-and-Item-names)
 - [Sale Alerts with Allagan tools Alpha Version](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Sale-Alerts-with-Allagan-tools---Alpha-Version)
 - [Showcase screenshots](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Showcase-screenshots)
