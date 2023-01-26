@@ -6,6 +6,10 @@ At the end of every url for every item on universalis there is a number, for exa
 
 # Option 2: item name list
 
+go here hit `control + f` and then search this json file for the item you want, there will be the item id next to the name https://raw.githubusercontent.com/ffxiv-teamcraft/ffxiv-teamcraft/master/apps/client/src/assets/data/items.json
+
+# Option 3: build an id_to_item.json file with python
+
 All item names are found here: https://raw.githubusercontent.com/ffxiv-teamcraft/ffxiv-teamcraft/master/apps/client/src/assets/data/items.json
 
 All marketable items are found here: https://universalis.app/api/marketable
