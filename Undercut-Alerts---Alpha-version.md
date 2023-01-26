@@ -15,9 +15,9 @@ This is only available in our discord.  [Click here to join!](https://discord.gg
 <img width="298" alt="image" src="https://user-images.githubusercontent.com/17516896/214951813-338cda2a-37d8-4fca-b9be-45830212e540.png">
 
 * `/seller` will create the undercut data you need to run the search, copy this data to your clipboard or a text file for future use
-* `/ff register` adds you to undercut alerts
-* `/ff unregister` stops alerts
-* `/ff update` lets you update your alerts json data without stopping them
+* `/ff undercut-register` adds you to undercut alerts
+* `/ff undercut-unregister` stops alerts
+* `/ff undercut-update` lets you update your alerts json data without stopping them
 
 Quick Notes:
 
@@ -97,7 +97,7 @@ If you want to run undercut checks for more than one character on any server, da
 
 4. *Give the data to the discord bot:*
 
-Go to any channel in our discord and type `/ff register`
+Go to any channel in our discord and type `/ff undercut-register`
 
 <img width="298" alt="image" src="https://user-images.githubusercontent.com/17516896/214951854-c80005b3-3495-4d77-8f9e-217a1584fd06.png">
 
