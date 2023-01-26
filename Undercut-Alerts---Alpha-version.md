@@ -10,9 +10,9 @@ This is only available in our discord.  [Click here to join!](https://discord.gg
 
 ![image](https://user-images.githubusercontent.com/17516896/202044919-c1cc811c-564e-46bf-8b8a-8879c1c15f5e.png)
 
-<img width="516" alt="image" src="https://user-images.githubusercontent.com/17516896/202839409-cea24848-6f0c-483f-a217-283ece3b1107.png">
-
 # Bot Commands
+
+<img width="298" alt="image" src="https://user-images.githubusercontent.com/17516896/214951813-338cda2a-37d8-4fca-b9be-45830212e540.png">
 
 * `/seller` will create the undercut data you need to run the search, copy this data to your clipboard or a text file for future use
 * `/ff register` adds you to undercut alerts
@@ -99,7 +99,7 @@ If you want to run undercut checks for more than one character on any server, da
 
 Go to any channel in our discord and type `/ff register`
 
-<img width="366" alt="image" src="https://user-images.githubusercontent.com/17516896/210189935-aa3ec8b6-1c87-4f42-b95a-f58f59248c7f.png">
+<img width="298" alt="image" src="https://user-images.githubusercontent.com/17516896/214951854-c80005b3-3495-4d77-8f9e-217a1584fd06.png">
 
 A text box will pop up, paste in the data we created in step 3 and hit `Submit`. 
 
