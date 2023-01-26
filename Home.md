@@ -7,8 +7,7 @@ Alert Wikis:
 FFXIV:
 - [FFXIV API Call Guide](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/API-Call-Guide)
 - [FFXIV Item categories ids and list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Item-categories-ids-and-list)
-- [FFXIV Getting item names](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Getting-item-names)
-- [FFXIV How to find the item id of any item in FFXIV?](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-find-the-item-id-of-any-item-in-FFXIV%3F)
+- [FFXIV How to find the item id of any item in FFXIV?](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Getting-item-names)
 - [FFXIV Showcase screenshots](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Showcase-screenshots)
 - [FFXIV Experimental Price Sniper](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Experimental-Price-Sniper)
 
