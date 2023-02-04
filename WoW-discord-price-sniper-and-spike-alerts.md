@@ -1,6 +1,6 @@
 # WoW Dragonflight Price Sniper
 
-As one of our patreon tools we have price alerts for items:
+To use our price alerts you either need to ask us for access in our discord or become a patreon.
 
 <img width="560" alt="image" src="https://user-images.githubusercontent.com/17516896/211570855-8d427d1c-33b5-4734-b79f-65a746bdf7dc.png">
 
