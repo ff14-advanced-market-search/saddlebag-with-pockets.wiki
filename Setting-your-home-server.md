@@ -58,5 +58,4 @@ ie. The site should appear as shown
 
 
 Click save under Site Configuration.
-
-![Screenshot 2023-02-06 232631](https://user-images.githubusercontent.com/124644331/217148296-1197f72c-1197-45ae-a43b-869d2f375bc0.png)
+![Screenshot 2023-02-06 234509](https://user-images.githubusercontent.com/124644331/217150620-b2c33020-a62d-454f-9327-8e50d90b4e56.png)
