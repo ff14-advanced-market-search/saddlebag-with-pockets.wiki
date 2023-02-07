@@ -9,9 +9,11 @@ Saddlebag Exchange provide unique features found only on our website for a [WoW 
 ## Learning when to craft or gather an item
 
 TLDR:
-* Craft or gather and sell at current prices when the price overview is bright green
-* Craft or gather and sell at a higher price when the quantity overview is bright green
-* Stay far away from items that are bright red in either the quantity or price overview
+* Big boxes with a big current market value are good items to craft/gather
+* Little boxes with a small current market value are bad items to craft/gather
+* You should craft or gather and sell at current prices when the price overview is bright green
+* You should craft or gather and sell at a higher price when the quantity overview is bright green
+* **You should stay far away from items that are bright red in either the quantity or price overview** they are probably unprofitable
 
 The simplest way to answer this is that you should sell items that are green in the price overview as they have increased in price and are likely profitable and are having a spike or increase with very high prices.
 
