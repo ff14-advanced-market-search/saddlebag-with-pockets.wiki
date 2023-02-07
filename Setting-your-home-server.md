@@ -51,7 +51,7 @@ Cont. from Home Server Configuration Step 1
 ## Website Theme
 
 1. Scroll to Theme and select dark mode
-![Screenshot 2023-02-06 233459](https://user-images.githubusercontent.com/124644331/217149560-d8c0d519-518d-4769-b6ac-f655fd38722c.png)
+![Screenshot 2023-02-06 233459](https://user-images.githubusercontent.com/124644331/217150063-551ce9f5-fdab-4ccc-9624-21d3268762a5.png)
 
 ie. The site should appear as shown
 ![Screenshot 2023-02-06 233531](https://user-images.githubusercontent.com/124644331/217149607-41d8767d-4394-4291-8ea1-5b61dcfe2b5b.png)
