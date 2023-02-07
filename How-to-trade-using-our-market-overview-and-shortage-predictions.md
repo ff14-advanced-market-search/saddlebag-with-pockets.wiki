@@ -24,4 +24,6 @@ The results page displays a table with information on the top 200 items by marke
 * We calculate current marketshare by the TSM sales per day value multiplied by the current minimum price of each item
 * We calculate historic marketshare by the TSM sales per day value multiplied by the TSM average price value
 
+These values are then used to create the boxes within our heatmap
 
+<img width="1232" alt="image" src="https://user-images.githubusercontent.com/17516896/217342343-8e4fe736-fb38-4ebb-9847-8abb2773901f.png">
