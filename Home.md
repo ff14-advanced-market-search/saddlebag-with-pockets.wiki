@@ -13,7 +13,7 @@
 ## Website Guides
 
 * [How to set your home server in FFXIV or WoW](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Setting-your-home-server)
-* 
+* [How to trade using our WoW Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-WoW-Market-Overview)
 
 ## Other Wiki's and Dev Stuff
 FFXIV:
