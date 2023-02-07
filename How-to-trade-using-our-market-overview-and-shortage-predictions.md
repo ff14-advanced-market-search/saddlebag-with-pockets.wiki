@@ -17,4 +17,11 @@ You begin by selecting what items you want to view.  The default options will fi
 
 <img width="666" alt="image" src="https://user-images.githubusercontent.com/17516896/217342269-83c8d326-579e-4eaf-a2ab-566c61283f69.png">
 
+The results page displays a table with information on the top 200 items by marketshare
+
+<img width="1155" alt="image" src="https://user-images.githubusercontent.com/17516896/217345801-81cb847f-9f80-4879-9fee-040fa4743c4f.png">
+
+* We calculate current marketshare by the TSM sales per day value multiplied by the current minimum price of each item
+* We calculate historic marketshare by the TSM sales per day value multiplied by the TSM average price value
+
 
