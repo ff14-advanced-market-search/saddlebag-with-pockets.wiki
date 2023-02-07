@@ -57,5 +57,5 @@ ie. The site should appear as shown
 ![Screenshot 2023-02-06 233531](https://user-images.githubusercontent.com/124644331/217149607-41d8767d-4394-4291-8ea1-5b61dcfe2b5b.png)
 
 
-Click save under Site Configuration.
+2. Click save under Site Configuration.
 ![Screenshot 2023-02-06 234509](https://user-images.githubusercontent.com/124644331/217150620-b2c33020-a62d-454f-9327-8e50d90b4e56.png)
