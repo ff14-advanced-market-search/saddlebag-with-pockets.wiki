@@ -4,6 +4,8 @@ Alert Wikis:
 - [WoW Discord Undercut Alerts](https://www.curseforge.com/wow/addons/saddlebag-exchange)
 - [WoW Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-discord-price-sniper-and-spike-alerts)
 
+
+## Other Wiki's and Dev Stuff
 FFXIV:
 - [FFXIV API Call Guide](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/API-Call-Guide)
 - [FFXIV Item categories ids and list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Item-categories-ids-and-list)
