@@ -1,4 +1,4 @@
-# How to trade using our market overview and shortage predictions
+# How to trade using our WoW Market Overview
 
 Saddlebag Exchange provide unique features found only on our website for a [WoW Market Overview](https://saddlebagexchange.com/wow/marketshare) and [WoW Commodity Shortage Predictions](https://saddlebagexchange.com/wow/shortage-predictor).
 
