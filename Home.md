@@ -1,8 +1,8 @@
 # Index
 
-* Alert Guides
-* Website Guides
-* Other Wiki's and Dev Stuff
+* [Alert Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#alert-guides)
+* [Website Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#website-guides)
+* [Other Wiki's and Dev Stuff](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#other-wikis-and-dev-stuff)
 
 ## Alert Guides:
 - [FFXIV Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version)
