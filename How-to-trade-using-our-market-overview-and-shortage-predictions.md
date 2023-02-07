@@ -46,6 +46,17 @@ Other item stats provided include:
 
 # How to make gold with market overview 
 
+## Learning when to craft or gather an item
+
+TLDR:
+* Craft or gather and sell at current prices when the price overview is bright green
+* Craft or gather and sell at a higher price when the quantity overview is bright green
+* Stay far away from items that are bright red in either the quantity or price overview
+
+The simplest way to answer this is that you should sell items that are green in the price overview as they have increased in price and are likely profitable and are having a spike or increase with very high prices.
+
+You can also use the quantity overview to find items that are low on quantity as those items may increase in price very soon when the quantity runs out causing a shortage. You can investigate this further with the [WoW Commodity Shortage Predictions](https://saddlebagexchange.com/wow/shortage-predictor) to see if the quantity is still declining and will likely lead to a massive spike in prices.
+
 ## Saving gold and profession knowledge points by avoiding small markets:
 
 The best way to use this is to get an idea on what is selling the best. When you are considering using your skill points to invest in unlocking a new craft you want to make sure the market is valuable. For example unlocking `Illusory Adornment: Order` takes 20 skill points for enchanters on a rarely used skill line. When looking at the market overview we can see that it is hardly if ever sold at all. Even the larger markets such as the `Illusory Adornment: Fire` is quite small only taking in around 60k revenue per day.
@@ -55,12 +66,6 @@ The best way to use this is to get an idea on what is selling the best. When you
 By comparison the `Enchant Bracer - Devotion of Speed` is worth millions of gold each day and investing skill points to unlock it will give you far more opportunities for profit.
 
 <img width="1247" alt="image" src="https://user-images.githubusercontent.com/17516896/217349988-30feae9c-b38d-439d-97aa-33f09961b205.png">
-
-## Learning when to craft or gather an item
-
-The simplest way to answer this is that you should sell items that are green in the price overview as they have increased in price and are likely profitable and are having a spike or increase with very high prices.
-
-You can also use the quantity overview to find items that are low on quantity as those items may increase in price very soon when the quantity runs out causing a shortage. You can investigate this further with the [WoW Commodity Shortage Predictions](https://saddlebagexchange.com/wow/shortage-predictor) to see if the quantity is still declining and will likely lead to a massive spike in prices.
 
 ## Learning what items are worth flipping and investing in
 
