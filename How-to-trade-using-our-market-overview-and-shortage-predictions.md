@@ -56,13 +56,13 @@ By comparison the `Enchant Bracer - Devotion of Speed` is worth millions of gold
 
 <img width="1247" alt="image" src="https://user-images.githubusercontent.com/17516896/217349988-30feae9c-b38d-439d-97aa-33f09961b205.png">
 
-# Learning when to craft or gather an item
+## Learning when to craft or gather an item
 
 The simplest way to answer this is that you should sell items that are green in the price overview as they have increased in price and are likely profitable and are having a spike or increase with very high prices.
 
 You can also use the quantity overview to find items that are low on quantity as those items may increase in price very soon when the quantity runs out causing a shortage. You can investigate this further with the [WoW Commodity Shortage Predictions](https://saddlebagexchange.com/wow/shortage-predictor) to see if the quantity is still declining and will likely lead to a massive spike in prices.
 
-# Learning what items are worth flipping and investing in
+## Learning what items are worth flipping and investing in
 
 When looking at non commodities which are only available on your realm and not on the region wide auction house. You should lower the default sale rate and increase average minimum prices as the most valuable items are usually very slow selling recipes, epic BOA items and possibly even mounts.
 
