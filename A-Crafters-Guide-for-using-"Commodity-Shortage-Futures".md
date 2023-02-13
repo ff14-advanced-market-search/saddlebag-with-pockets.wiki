@@ -18,7 +18,7 @@ The search is highly customizable so I recommend trying different values and fin
 
 ## Choosing a good market
 
-This is the most difficult part of the tool as it relies mostly on game knowledge.  You need to know your markets, know what people actually want to buy and know what sells reliably.  The `TSM Sales Per Hour` value can assist with that and I recommend also searching on wowhead.com to gain further insight into what an item is used for if you are unfamiliar with it.
+This is the most difficult part of the tool as it relies mostly on game knowledge.  You need to know your markets, know what people actually want to buy and know what sells reliably.  The `TSM Sales Per Hour` value can assist with that and I recommend also searching on [wowhead.com](wowhead.com) to gain further insight into what an item is used for if you are unfamiliar with it.
 
 ## Using Oribos Exchange
 
