@@ -83,7 +83,13 @@ A general rule is that if an items decline rate is 10 times the TSM sale rate it
 
 ## How to pick prices
 
-This is one of the most difficult questions with the simplest answer.  What is your item really worth, how much should you craft and how to price your stacks? This all comes from prior experience and game knowledge, but I can make the following recommendations:
+This is one of the most difficult issues to solve.
+
+* What is your item really worth? 
+* How much should you craft? 
+* How to price your stacks? 
+
+This all comes from prior experience and game knowledge, but I can make the following recommendations:
 
 * For crafters the idea is that you need a light touch. Less is more at a high price, as you get more profit with less items. Craft too many and not all of your items will sell.
 * Understand how much people are willing to pay and don't get too greedy. For a blue enchant it is not likely people will actually pay 10k or more for the item, but 500g to 2k is very reasonable and profitable when this usually costs around 100 to 150g to craft.
