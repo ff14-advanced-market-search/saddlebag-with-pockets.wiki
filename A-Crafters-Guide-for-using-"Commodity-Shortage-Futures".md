@@ -45,7 +45,7 @@ Well any experienced enchanter will tell you that people pay for combat stats.  
 
 By comparison `Enchant Weapon - Frozen Devotion` is the top selling epic enchant and for many classes/specs is BIS and required for raiding.
 
-# "Quantity Decline Rate" vs "TSM Sales Per Hour"
+## "Quantity Decline Rate" vs "TSM Sales Per Hour"
 
 We can also see a reflection of this information in the Saddlebag Exchange. The `TSM Sales Per Hour` for `Rider's Reassurance` is 0 meaning on average there is less than 1 sale per hour vs the more respectable 9 sales per hour on `Frozen Devotion`.
 
