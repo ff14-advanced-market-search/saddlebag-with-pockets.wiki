@@ -28,7 +28,7 @@ It can show you how high prices can go, what quantity levels caused price increa
 
 ## Example of a good and bad shortage based on game knowledge
 
-For two examples let's look at `Enchant Weapon - Frozen Devotion` and `Enchant Boots - Rider's Reassurance`
+For two examples let's look at `Enchant Weapon - Frozen Devotion --- Quality 3` and `Enchant Boots - Rider's Reassurance --- Quality 3`
 
 (Note that `Frozen Devotion` requires skill point investment, while `Rider's Reassurance` requires reputation)
 
@@ -60,17 +60,33 @@ We can also see a reflection of this information in the Saddlebag Exchange. The 
 - The number of items expiring
 - The time of day and day of the week
 
-So the `TSM Sale Rate` is often a bit inaccurate, but the `Quantity Decline Rate` might just be auctions expiring instead of auctions selling. A good measure of this is to see how wide the difference is. 
+So the `TSM Sale Rate` is often a bit inaccurate but provides a clear picture of direct sales.  The `Quantity Decline Rate` is very accurate, but it might just be auctions expiring instead of auctions selling. A good measure of this is to see how wide the difference is. 
 
+For `Mark of Sargha` we can see the quantity decline rate is below the sale rate, meaning this is very naturally headed to a real shortage and more items are being added to the market each hour, but the sales are exceeding the posting and expiration rate:
+
+<img width="782" alt="image" src="https://user-images.githubusercontent.com/17516896/218572971-7bb8bb41-cec6-45b8-b7d9-1482c9ace07b.png">
+
+<img width="698" alt="image" src="https://user-images.githubusercontent.com/17516896/218573154-6c63335c-cd04-4680-b309-649f1247d5e1.png">
+
+
+Alternatively when we look at the `Forceful Nozdorite --- Quality 3` We see over 60% of the market swinging up and down, this is likely due to one player with over 1000 of these manipulating the price and letting their auctions expire. 
+
+<img width="799" alt="image" src="https://user-images.githubusercontent.com/17516896/218572743-6ecbdfeb-a721-45b6-a120-b3e3705ee34a.png">
+
+<img width="712" alt="image" src="https://user-images.githubusercontent.com/17516896/218573657-5198ef4f-1bc6-41c3-b813-88cc49c7f46d.png">
+
+
+A general rule is that if an items decline rate is 10 times the TSM sale rate its probably a shortage caused by market manipulation than a naturally occuring shortage.
 
 
 ## How to pick prices
 
+This is one of the most difficult questions with the simplest answer.  What is your item really worth, how much should you craft and how to price your stacks? This all comes from prior experience and game knowledge, but I can make the following recommendations:
 
-For crafters the idea is that you need a light touch. Let's say the "Enchant Bracer - Devotion of Speed" is about to sell out, don't make 1000 of them, but I would maybe make 50 and put little stacks of 5 or 10 at random prices up to the largest block at a really high price.
+* For crafters the idea is that you need a light touch. Less is more at a high price, as you get more profit with less items. Craft too many and not all of your items will sell.
+* Don't post at a single price! Average out your profits by posting small stacks at many different prices. Small stacks at many different prices will sell far better than large stacks at a single price and will allow prices to go further up to capture even higher prices.  The higher prices may not sell, but the lower ones will average out your profits to be much higher then they would otherwise be normally.
+* Fill market gaps! Let's look at this snapshot of `Enchant Ring - Devotion of Haste` and we can see gaps in prices between 151 to 189 and 189 to 250g and none above 250g! Posting small stacks at different prices between these will make your items more likely to sell.
+<img width="957" alt="image" src="https://user-images.githubusercontent.com/17516896/218575941-34cee051-0017-414b-88ac-9f5db7a9e885.png">
+* Understand how much people are willing to pay and don't get too greedy. For that blue enchant it is not likely people will actually pay 10k or more for the item, but 500g to 2k is very reasonable and profitable when this usually costs around 100 to 150g to craft.
 
-For example if there's 500 sitting at 800g that probably won't sell (unless it's a tuesday) but if you put up your stacks between 200g to 799g then those will likely sell.
 
-But that's a post and forget strategy. If you use this tool actively and go check out items ingame after they are found by the search then you might find that they have already been flipped before the API scan caught it!
-
-In those short windows you can make millions of gold in less than an hour. This past week it caught several blue enchants that went to over 1000g as the servers were coming online after the reset. The tool works exceedingly well after a maintenance windows / resets in times when there is a lot of purchasing, lots of items expiring and very few people crafting.
