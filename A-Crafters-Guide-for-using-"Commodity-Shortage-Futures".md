@@ -86,9 +86,10 @@ A general rule is that if an items decline rate is 10 times the TSM sale rate it
 This is one of the most difficult questions with the simplest answer.  What is your item really worth, how much should you craft and how to price your stacks? This all comes from prior experience and game knowledge, but I can make the following recommendations:
 
 * For crafters the idea is that you need a light touch. Less is more at a high price, as you get more profit with less items. Craft too many and not all of your items will sell.
+* Understand how much people are willing to pay and don't get too greedy. For that blue enchant it is not likely people will actually pay 10k or more for the item, but 500g to 2k is very reasonable and profitable when this usually costs around 100 to 150g to craft.
 * Don't post at a single price! Average out your profits by posting small stacks at many different prices. Small stacks at many different prices will sell far better than large stacks at a single price and will allow prices to go further up to capture even higher prices.  The higher prices may not sell, but the lower ones will average out your profits to be much higher then they would otherwise be normally.
 * Fill market gaps! Let's look at this snapshot of `Enchant Ring - Devotion of Haste` and we can see gaps in prices between 151 to 189 and 189 to 250g and none above 250g! Posting small stacks at different prices between these will make your items more likely to sell.
 <img width="957" alt="image" src="https://user-images.githubusercontent.com/17516896/218575941-34cee051-0017-414b-88ac-9f5db7a9e885.png">
-* Understand how much people are willing to pay and don't get too greedy. For that blue enchant it is not likely people will actually pay 10k or more for the item, but 500g to 2k is very reasonable and profitable when this usually costs around 100 to 150g to craft.
+
 
 
