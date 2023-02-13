@@ -60,7 +60,7 @@ We can also see a reflection of this information in the Saddlebag Exchange. The 
 - The number of items expiring
 - The time of day and day of the week
 - Players canceling auctions and deciding not to repost their items
-- Players canceling auctions and being prevented from reposting for any number of reasons (group finder queue's, real life interruptions, getting banned, internet outages, server downtimes, etc)
+- Players canceling auctions and being prevented from reposting for any number of reasons (forgetting about items in your inventory, group finder queue's, real life interruptions, temporary or permanent bans, internet outages, server downtimes, etc)
 
 So the `TSM Sale Rate` is often a bit inaccurate but provides a clear picture of direct sales.  The `Quantity Decline Rate` is very accurate, but it might just be auctions expiring instead of auctions selling. A good measure of this is to see how wide the difference is. 
 
