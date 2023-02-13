@@ -39,18 +39,28 @@ Lets first compare both oribos exchange charts:
 
 You can see both are very low in quantity compared to the average quantity over time and are at quantity levels that had caused price increased in the past two weeks of data displayed. It is likely both would increase in price, but which item should you choose to craft if you have the ability to craft both? 
 
-Well any experienced enchanter will tell you that people pay for combat stats.  Full stat enchants are often required for raiding.  A raider on a budget will often choose to forgo the extra out of combat stats if it saves them some gold.  Especially when the quality 2 version exists at a much lower price:
+Well any experienced enchanter will tell you that people pay for combat stats.  Full stat enchants are often required for raiding.  A raider on a budget will often choose to forgo the extra out of combat stats if it saves them some gold.  Especially when the quality 2 version exists at a much lower price with close to the same amount out of combat stats:
 
 <img width="657" alt="image" src="https://user-images.githubusercontent.com/17516896/218559516-5622ab9b-564a-47ba-997f-1d43aaf354a9.png">
 
 By comparison `Enchant Weapon - Frozen Devotion` is the top selling epic enchant and for many classes/specs is BIS and required for raiding.
 
-We can also see a reflection of this information in the Saddlebag Exchange
+# "Quantity Decline Rate" vs "TSM Sales Per Hour"
+
+We can also see a reflection of this information in the Saddlebag Exchange. The `TSM Sales Per Hour` for `Rider's Reassurance` is 0 meaning on average there is less than 1 sale per hour vs the more respectable 9 sales per hour on `Frozen Devotion`.
 
 <img width="1236" alt="image" src="https://user-images.githubusercontent.com/17516896/218558076-e855ffd3-3c68-4286-8a69-cbb64ca196c8.png">
 <img width="1231" alt="image" src="https://user-images.githubusercontent.com/17516896/218558330-636fa9f5-c708-4df2-b722-eed17163c7d3.png">
 
+* **TSM Sales Per Hour**: This comes from the TSM regional sales api data and measures the average sales per hour based on data from TSM users. This is the best sale rate available, but it does often have flaws. It relies on TSM users over the past 2 weeks. If very few sellers in a small market are actively using TSM the sale rate may be far lower than reality.  Take it with a grain of salt and use it more of a guideline than a rule.
 
+* **Quantity Decline Rate**: Alternatively we create this value by measuring the changes in quantity over the past 6 hours. While this is accurate, it is the result of many factors: 
+- The number of items selling
+- The number of new items being crafted/gathered and posted
+- The number of items expiring
+- The time of day and day of the week
+
+So the `TSM Sale Rate` is often a bit inaccurate, but the `Quantity Decline Rate` might just be auctions expiring instead of auctions selling. A good measure of this is to see how wide the difference is. 
 
 
 
