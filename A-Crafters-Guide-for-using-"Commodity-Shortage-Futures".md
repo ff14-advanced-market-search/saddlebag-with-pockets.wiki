@@ -59,10 +59,12 @@ We can also see a reflection of this information in the Saddlebag Exchange. The 
 - The number of new items being crafted/gathered and posted
 - The number of items expiring
 - The time of day and day of the week
+- Players canceling auctions and deciding not to repost their items
+- Players canceling auctions and being prevented from reposting for any number of reasons (group finder queue's, real life interruptions, getting banned, internet outages, server downtimes, etc)
 
 So the `TSM Sale Rate` is often a bit inaccurate but provides a clear picture of direct sales.  The `Quantity Decline Rate` is very accurate, but it might just be auctions expiring instead of auctions selling. A good measure of this is to see how wide the difference is. 
 
-For `Mark of Sargha` we can see the quantity decline rate is below the sale rate, meaning this is very naturally headed to a real shortage and more items are being added to the market each hour, but the sales are exceeding the posting and expiration rate:
+For `Mark of Sargha` we can see the quantity decline rate is below the sale rate, meaning this is very naturally headed to a real shortage and more items are being added to the market each hour, but the cancellations, sales and expirations are exceeding the posting rate:
 
 <img width="782" alt="image" src="https://user-images.githubusercontent.com/17516896/218572971-7bb8bb41-cec6-45b8-b7d9-1482c9ace07b.png">
 
