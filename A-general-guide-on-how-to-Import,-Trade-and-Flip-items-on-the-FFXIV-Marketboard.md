@@ -10,7 +10,7 @@ The number 1 rule of trading is that you need to undercut and always have the lo
 
 It is a risk and an investment to purchase any item and resell it.  If you can't sell then you will lose gil.
 
-Prices naturally go down over time.  The only way to profit on a trade is to sell as fast as possible before prices go back down.  Only by constantly undercutting and always being the lowest priced item in your auctions can you make a profit.
+Prices naturally go down over time.  The only way to profit on a trade is to sell as fast as possible before prices go back down.  Only by undercutting any new listings and always being the lowest priced item in your auctions can you make a profit.
 
 If you don't undercut the price may drop so low that it will cause you to lose gil when trading, even if you can sell the items you buy.  This is the risk in server to server trading, but it is not difficult to stay on top of this with some simple tools.
 
