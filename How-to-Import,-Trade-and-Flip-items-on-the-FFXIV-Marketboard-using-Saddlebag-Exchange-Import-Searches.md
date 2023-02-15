@@ -74,8 +74,17 @@ Going through the columns we have:
 * `Lowest Price Last Update Time` and `Home Server Info Last Updated At`: These are the last time universalis received data from its crowdsourcing for each data set.  If this date is really old then you may want to go search on the marketboard to help universalis update its data.
 
 
-
-
-
-
 ## Advanced Search Options
+
+If you click the `Advanced Search Options` you will see more options for your search.
+
+<img width="943" alt="image" src="https://user-images.githubusercontent.com/17516896/219104245-2fb9e9ca-bf85-45b4-8e85-9c9e7635a66d.png">
+
+* `Minimum Stack Size` will filter out stacks in low amounts if you want to only buy in bulk.
+* `Enable HQ only` if you only want to see HQ items
+* `Region Wide Search` to search all servers in your region, unchecking this will only show trading options within your datacenter.
+* `Include Out of Stock` if unchecked will not show out of stock items
+* `Include Vendor Prices` will compare vendor prices to the `Lowest Price Server` value in results and show the vendor price if the vendor is the cheapest place to buy an item.  This will not be shown if `Enable HQ only` is selected.
+* `Filters` will let you filter by item category.  You will find all main and sub categories that you find on the marketboard and you can get [the full explanation of these values on our wiki page about this subject](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Item-categories-ids-and-list).  We also have 3 custom categories we created for `Items sold by vendors` and also items used for various quests like `Supply and Provisioning` Quests and `Crafter Quest Items`.
+
+<img width="324" alt="image" src="https://user-images.githubusercontent.com/17516896/219104465-699eb0e7-b85f-49e2-96a8-912938837ab9.png">
