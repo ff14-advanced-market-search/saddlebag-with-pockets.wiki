@@ -18,9 +18,15 @@ For this flip I could travel to the `Hyperion` server, purchase the `Greatwood P
 
 This is a very good trade with over a 75% return on investment (ROI).  However we could do better and gain more gil for less cost and risk!
 
-## YOU NEED TO UNDERCUT!
+## You need to undercut if you want to trade!
 
-Do not simply post an item and expect it to sell.  Other players can always undercut you and steal your sales.  You must stay on top of undercutters and make sure you are **ALWAYS** the lowest priced listing on your home server.  If not the price may drop so low that it will cause you to lose gil when trading.  This is the risk in server to server trading, but it is not difficult to stay on top of this.
+The number 1 rule of trading is that you need to undercut and always have the lowest price in whatever you are selling.
+
+It is a risk and an investment to purchase any item and resell it.  If you cant sell then you will loose gil.
+
+Prices naturally go down over time.  The only way to profit on a trade is to sell as fast as possible before prices go back down.  Only by constantly undercutting and always being the lowest priced item in your auctions can you make a profit.
+
+If not the price may drop so low that it will cause you to lose gil when trading.  This is the risk in server to server trading, but it is not difficult to stay on top of this.
 
 You should use [Penny Pincher](https://github.com/tesu/PennyPincher) to help make it easier to update your retainers price.
 
