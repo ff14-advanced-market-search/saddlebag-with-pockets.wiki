@@ -12,7 +12,7 @@ It is a risk and an investment to purchase any item and resell it.  If you can't
 
 Prices naturally go down over time.  The only way to profit on a trade is to sell as fast as possible before prices go back down.  Only by undercutting any new listings and always being the lowest priced item in your auctions can you make a profit.
 
-If you don't undercut the price may drop so low that it will cause you to lose gil when trading, even if you can sell the items you buy.  This is the risk in server to server trading, but it is not difficult to stay on top of this with some simple tools.
+If you don't undercut, then the price may drop so low that it will cause you to lose gil when trading, even if you can sell the items you buy.  This is the risk in server to server trading, but it is not difficult to stay on top of this with some simple tools.
 
 You should use [Penny Pincher](https://github.com/tesu/PennyPincher) to help make it easier to update your retainers price and repost 1 gil below the competition.
 
