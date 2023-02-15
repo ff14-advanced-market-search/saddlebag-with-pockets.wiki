@@ -2,7 +2,7 @@
 
 One of the easiest methods to making gil in FFXIV does not require questing, does not require professions and can be done as early as level 20! You can Import, Trade and Flip items on the FFXIV Marketboard!
 
-In FFXIV you can travel to other servers in your data center or even now any server in your entire region to purchase items off of other marketboards.  You can then sell this on the marketboard of your home server for a profit.  For various reasons such as convenience or lack of knowledge most players will not travel to other servers for their purchases and will instead only buy from their local servers marketboard.  This lets you profit from buying low on other servers to sell high on your own.
+In FFXIV you can travel to other servers in your data center via the Aetheryte or to any server in your entire region using datacenter travel to purchase items off of other marketboards.  You can then sell these items on the marketboard of your home server for a profit.  For various reasons such as convenience or lack of knowledge most players will not travel to other servers for their purchases and will instead only buy from their local servers marketboard.  This lets you profit from buying low on other servers to sell high on your own.
 
 ## Basic import trade example:
 
