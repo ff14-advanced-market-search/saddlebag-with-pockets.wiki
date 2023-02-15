@@ -26,5 +26,9 @@ We take many statistics into account, the main values we look for in each search
 * Average Sale Price: Calculated directly from the `Average Price Per Unit`
 * Potential Profit: Calculated by taking your home servers current lowest price minus the price of the lowest listing available on other servers. This is then filtered out using the ROI percent (i.e. `Return on Investment`) and the `Minimum Profit Amount`.
 
+There are many advanced options that are described in this section of our guide:
+
 ## Results
 
+
+## Advanced Search Options
