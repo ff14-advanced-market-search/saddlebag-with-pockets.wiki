@@ -4,7 +4,7 @@ One of the easiest methods to making gil in FFXIV does not require questing, doe
 
 In FFXIV you can travel to other servers in your data center via the Aetheryte or travel to any server in your entire region using datacenter travel to purchase items off of other marketboards.  You can then sell these items on the marketboard of your home server for a profit.  For various reasons such as convenience or lack of knowledge most players will not travel to other servers for their purchases and will instead only buy from their local servers marketboard.  This lets you profit from buying low on other servers to sell high on your own.
 
-## You need to Undercut if you want to trade!
+## You need to undercut if you want to trade!
 
 The number 1 rule of trading is that you need to undercut and always have the lowest price in whatever you are selling.
 
