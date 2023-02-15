@@ -14,7 +14,7 @@ It is also currently available for only 52,500 gil on another server in my datac
 
 <img width="1233" alt="image" src="https://user-images.githubusercontent.com/17516896/219057666-2f198d30-bd55-4016-a39c-e1bc7b97ab2f.png">
 
-For this flip I could travel to the `Hyperion` server, purchase the `Greatwood Planter` for 52,500 and then sell for 262,496 to net 209996 gil revenue which after taxes and costs comes to 199,500 gil profit after taxes (note the universalis listing prices includes the buyer taxes).
+For this flip I could travel to the `Hyperion` server, purchase the `Greatwood Planter` for 52,500 and then sell for 262,496 to net 209996 gil revenue which after taxes and costs comes to about 199,500 gil profit (note the universalis listing prices includes the buyer taxes).
 
 This is a very good trade with over a 75% return on investment (ROI).  However we could do better and gain more gil for less cost and risk!
 
