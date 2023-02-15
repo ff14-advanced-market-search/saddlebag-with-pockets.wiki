@@ -76,3 +76,5 @@ This is why Saddlebag Exchange was founded!  You can find the list of all our tr
 
 Using the historical sales data we calculate accurate average sale prices and sale rates.  This lets you know how much items actually sell for and how often they are selling to help you find the best items to trade!  We then also take many, many other metrics into account and provide detailed lists, filters and links with all the information you need to master the marketboard!
 
+If you are not using Saddlebag Exchange to trade you are seriously limiting yourself! [You can view a full guide on how to use our website here in this second guide for importing, trading and flipping.](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard-using-Saddlebag-Exchange-Import-Searches)
+
