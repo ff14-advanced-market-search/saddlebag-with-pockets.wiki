@@ -51,11 +51,33 @@ You would want to use this most of all to pick a price for selling your item.
 
 * If you are dealing with an out of stock item and can sell for any price generally you want to pick the highest number that appears on this graph.
 
+## Region Wide Stack Size History
+
+This helps you figure out whats the best stack size to use when selling if you are selling a commodity. We can see this item either sells in very small stacks of 1 to 3 or large stacks of 99:
+
+<img width="671" alt="image" src="https://user-images.githubusercontent.com/17516896/219139341-3d941f49-baf0-4e45-b970-3521ba99a2d0.png">
+
+This isn't very useful for items that only sell in stacks of 1:
+<img width="683" alt="image" src="https://user-images.githubusercontent.com/17516896/219139179-82aa3d76-09b2-47c4-9cdd-b08342c4f2f2.png">
+
+
 ## Home Server Sales over time
 
 This shows the sales on your home server over time, so you can determine the best time of day and day of the week to sell.  It also shows you if there is some downtime between sales and some spikes when buying pressure is the highest!
 
 <img width="662" alt="image" src="https://user-images.githubusercontent.com/17516896/219138914-e235ef3c-3843-400b-b2c6-e7cd9bf0ec1f.png">
+
+## Region Wide Suspicious Sales
+
+Sometimes you will see random items sell for hundreds of millions of gil! This doesn't mean you have a real chance of selling for that price and we filter these out of all our statistics. 
+
+These values are false sales used by players to launder gil between their accounts and servers and get around the 1 million gil limit on hand to hand gil trading, which is why they almost always happen on Mannequins for reduced sale taxes. A player will use one account to post an item for several million and then use the other account to buy the item.  This lets players transfer massive amounts of gil between servers when making new alts and expanding to new servers. 
+
+Generally these should be ignored and we display this data to tell you these are outlier sales and should not be considered when selling an item.
+
+<img width="668" alt="image" src="https://user-images.githubusercontent.com/17516896/219139673-a8d44803-7aa9-492d-9ede-bdc9e08c210f.png">
+
+
 
 
 
