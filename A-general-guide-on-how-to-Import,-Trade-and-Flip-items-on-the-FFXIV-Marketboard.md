@@ -40,7 +40,7 @@ If we look at the `Bronze Skillet` we can see that none are currently listed on 
 
 <img width="1236" alt="image" src="https://user-images.githubusercontent.com/17516896/219059612-79a3003a-2470-4673-b8de-a6980adbcf83.png">
 
-You can see that there are many options available for this a high quality version can be found on my datacenter for 4,200 gil and a low quality can be found for only 105 gil!
+You can see that there are many options available for buying this item. A high quality version can be found on my datacenter for 4,200 gil and a low quality can be found for only 105 gil!
 
 <img width="1216" alt="image" src="https://user-images.githubusercontent.com/17516896/219061501-56f4cf66-9513-45f4-a817-742fdd316a21.png">
 
