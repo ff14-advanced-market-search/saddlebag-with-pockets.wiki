@@ -44,7 +44,7 @@ You could try and sell for 900 million gil if you really wanted to and still tec
 
 ## All Non Consumables and Non Trade Goods can sell for 70k!
 
-A general rule of thumb is that if you are unsure what to price an item for 70k is your go to price.  It is a very small amount of gil for most players, but selling many items for 70k with very high profit margins.  
+A general rule of thumb is that if you are unsure what to price an item for 70k is your go to price.  It is a very small amount of gil for most players, but selling many items for 70k with very high profit margins will earn you millions of gil.  
 
 * If trading the HQ version buying for 4,200 and selling for 70k you can earn over 62k profit and an ROI of 89%.  
 * If trading the NQ version buying for only 104g and selling for 70k you can earn over 66k and almost a 94% profit for almost no risk at all!!!
