@@ -18,6 +18,14 @@ For this flip I could travel to the `Hyperion` server, purchase the `Greatwood P
 
 This is a very good trade with over a 75% return on investment (ROI).  However we could do better and gain more gil for less cost and risk!
 
+## YOU NEED TO UNDERCUT!
+
+Do not simply post an item and expect it to sell.  Other players can always undercut you and steal your sales.  You must stay on top of undercutters and make sure you are **ALWAYS** the lowest priced listing on your home server.  If not the price may drop so low that it will cause you to lose gil when trading.  This is the risk in server to server trading, but it is not difficult to stay on top of this.
+
+You should use [Penny Pincher](https://github.com/tesu/PennyPincher) to help make it easier to update your retainers price.
+
+The most powerful tool to help you stay on top of your listings is the [Saddlebag Exchange Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version).  These major quality of life alerts will send you a discord message whenever universalis finds that you have been undercut and makes it easy to know when you have to go to your retainers and update your listing prices.
+
 ## Out of Stock Trade Example
 
 In FFXIV the limit of 40 auctions available to characters (without purchasing additional retainers for $2 each) means that there will be many market gaps with items that can be sold on the market board, but no one is selling them.
