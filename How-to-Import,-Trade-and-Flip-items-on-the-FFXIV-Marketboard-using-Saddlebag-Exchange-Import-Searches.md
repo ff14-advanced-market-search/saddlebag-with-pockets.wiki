@@ -10,7 +10,7 @@ This is the difficult part of trading items or crafting in general and this is w
 
 1. Pick a search from the list at: https://saddlebagexchange.com/queries
 2. Hit search and bookmark a search if you like it.
-3. Look at items on the results table. Use the `Item Data` link to figure out if the item is a good one to sell and find out just how much gil you can realistically earn from trading it!
+3. Look at items on the results table. Use the [Item Data](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade) link to figure out if the item is a good one to sell and find out just how much gil you can realistically earn from trading it!
 4. Decide on some items you want to trade. 
 5. Go in game search for the price on your home server to make sure the website is accurate.
 6. Travel to the server with the lowest prices and buy your items.
@@ -59,7 +59,7 @@ After hitting search you will be given a big table with lots of information. You
 Going through the columns we have: 
 
 * `Item Name`: Showing the english name for an item
-* `Item Data`: This essentially tells you if this is a good item to trade! If you are considering trading an item clicking on this link is the very first thing you should do. It links to the Saddlebag exchange searches on that single items `'Listings Comparison and Competition Metrics'` and `'Item History Statistics and Graphs'`.  These two searches provide a more detailed overview of the statics on an item, to help you learn what price you can sell this for, what time of day you can sell it, what stack size to use when selling commodities and much, more!
+* `Item Data`: This essentially tells you if this is a good item to trade! If you are considering trading an item clicking on this link is the very first thing you should do. It links to the Saddlebag exchange searches on that single items [`'Listings Comparison and Competition Metrics'` and `'Item History Statistics and Graphs'`](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade).  These two searches provide a more detailed overview of the statics on an item, to help you learn what price you can sell this for, what time of day you can sell it, what stack size to use when selling commodities and much, more!
 * `Universalis Link`: This will show you the universalis page for an item if you prefer to view it on universalis.  Saddlebag Exchange uses data from Universais and Universalis gets its data from players using [Dalamud Plugins](https://goatcorp.github.io/DalamudPlugins/plugins.html) who crowdsource the data. If the prices of anything in the search results are off then you simply need to search for the item in game while having `Dalamud Plugins` installed and running. This will update universalis and then update Saddlebag Exchange to prevent the item from showing the incorrect value.
 * `NPC Vendor Info`: If an item is sold by a vendor in game this will show you the `Eorzea Database` page with all details on where to find the vendor and what price they sell the item at.  If an item is not sold by a vendor then this column will be empty.
 * `Lowest Price Server`: This shows you where to find the lowest priced item on which server and datacenter. It will say `Sold by Vendor - None` if the cheapest way to get an item is directly from an NPC vendor.
