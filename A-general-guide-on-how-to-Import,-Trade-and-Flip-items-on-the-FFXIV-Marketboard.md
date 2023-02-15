@@ -68,7 +68,7 @@ The best vendors of all is are the various [Housing Merchant](https://na.finalfa
 
 # Trading with Saddlebag Exchange Import Searches
 
-The difficult part of trading is finding out what items to trade.  The `Demand` heart next to some items can show an item does sell, but it is not a good metric to use. This just comes from how many people add the item to their favorites list and does not reflect the actual sales performance of an item.
+The difficult part of trading is finding out what items to trade.  The `Demand` heart can help show you potential items to consider, but it is not a good metric to use. This icon appears next to items people add the item to their favorites list and does not reflect the actual sales performance of an item.
 
 Trading is a numbers game and you need raw statistics not a mysterious icon unrelated to actual sales in order to trade properly. 
 
