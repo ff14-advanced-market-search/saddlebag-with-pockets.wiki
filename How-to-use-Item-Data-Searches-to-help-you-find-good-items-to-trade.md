@@ -19,6 +19,43 @@ This is a simple overview of the competition that exists on your server for any 
  
 # Item History Statistics and Graphs
 
-This gives you a total overview
+This gives you a total overview of how an item sells with many, many statistics, charts, tables and graphs.
+
+## Price and Sales 
+
+At the top we cover the Median and Average Region wide price, the total sold in 2 weeks, the average quantity sold per day (if it sells in stacks of more than 1) and the number of times it is actually purchased each day.
+
+Item only selling stacks of 1:
+
+<img width="665" alt="image" src="https://user-images.githubusercontent.com/17516896/219136999-3fae0383-5035-43d7-9d25-e05ee1427e70.png">
+
+Item that sells in bulk:
+<img width="691" alt="image" src="https://user-images.githubusercontent.com/17516896/219137662-ea4f0e18-2a84-48cc-b27e-49b7a916f5ed.png">
+
+## Sale Price Distribution
+
+This shows you a distribution of all sales and what prices they sold at.  
+
+* For this item we can see it has sold for below 75k and as high as 1.05 million!
+* Typically it is selling between 450k to 750k.
+
+You would want to use this most of all to pick a price for selling your item.  
+
+
+<img width="670" alt="image" src="https://user-images.githubusercontent.com/17516896/219137063-82ef8ed9-2c64-44a0-bf7a-4f850c37a19e.png">
+
+* If you wanted to sell this you may get as high as 1 million, but thats unlikely. If all listings on your server are at 10 million then its not worth it to post that high as no one is realistically going to buy it for that much.
+* We do see that it can easily sell as high as 750k so if its selling for 315k on another server and listed at 660k on your home server that is a good trade that is likely to sell! 
+
+<img width="973" alt="image" src="https://user-images.githubusercontent.com/17516896/219138424-bdc4f151-f292-4e9b-8162-2f6ec7b2849e.png">
+
+* If you are dealing with an out of stock item and can sell for any price generally you want to pick the highest number that appears on this graph.
+
+## Home Server Sales over time
+
+This shows the sales on your home server over time, so you can determine the best time of day and day of the week to sell.  It also shows you if there is some downtime between sales and some spikes when buying pressure is the highest!
+
+<img width="662" alt="image" src="https://user-images.githubusercontent.com/17516896/219138914-e235ef3c-3843-400b-b2c6-e7cd9bf0ec1f.png">
+
 
 
