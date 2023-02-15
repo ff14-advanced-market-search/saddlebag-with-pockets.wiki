@@ -11,7 +11,7 @@ Link: https://saddlebagexchange.com/queries
 ## TLDR
 
 1. Pick a search from the list at: https://saddlebagexchange.com/queries
-2. Hit search and bookmark a search if you like it.
+2. Hit search and bookmark a search if you want to change the default values into a custom search.
 3. Look at items on the results table. Use the [Item Data](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade) link to figure out if the item is a good one to sell and find out just how much gil you can realistically earn from trading it!
 4. Decide on some items you want to trade. 
 5. Go in game search for the price on your home server to make sure the website is accurate.
