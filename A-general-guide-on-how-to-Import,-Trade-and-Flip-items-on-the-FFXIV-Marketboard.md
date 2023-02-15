@@ -4,6 +4,20 @@ One of the easiest methods to making gil in FFXIV does not require questing, doe
 
 In FFXIV you can travel to other servers in your data center via the Aetheryte or to any server in your entire region using datacenter travel to purchase items off of other marketboards.  You can then sell these items on the marketboard of your home server for a profit.  For various reasons such as convenience or lack of knowledge most players will not travel to other servers for their purchases and will instead only buy from their local servers marketboard.  This lets you profit from buying low on other servers to sell high on your own.
 
+## You need to Undercut if you want to trade!
+
+The number 1 rule of trading is that you need to undercut and always have the lowest price in whatever you are selling.
+
+It is a risk and an investment to purchase any item and resell it.  If you can't sell then you will lose gil.
+
+Prices naturally go down over time.  The only way to profit on a trade is to sell as fast as possible before prices go back down.  Only by constantly undercutting and always being the lowest priced item in your auctions can you make a profit.
+
+If you don't undercut the price may drop so low that it will cause you to lose gil when trading, even if you can sell the items you buy.  This is the risk in server to server trading, but it is not difficult to stay on top of this with some simple tools.
+
+You should use [Penny Pincher](https://github.com/tesu/PennyPincher) to help make it easier to update your retainers price and repost 1 gil below the competition.
+
+The most powerful tool to help fight undercutters is the [Saddlebag Exchange Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version).  These major quality of life alerts will send you a discord message whenever universalis finds that you have been undercut and makes it easy to know when you have to go to your retainers and update your listing prices.
+
 ## Basic Import Trade Example:
 
 We can see this `Greatwood Planter` is listed for 262,496 gil on my home server of Famfrit and selling consistently at that price:
@@ -17,20 +31,6 @@ It is also currently available for only 52,500 gil on another server in my datac
 For this flip I could travel to the `Hyperion` server, purchase the `Greatwood Planter` for 52,500 and then sell for 262,496 to net 209996 gil revenue which after taxes and costs comes to about 199,500 gil profit (note the universalis listing prices includes the buyer taxes).
 
 This is a very good trade with over a 75% return on investment (ROI).  However we could do better and gain more gil for less cost and risk!
-
-## You need to undercut if you want to trade!
-
-The number 1 rule of trading is that you need to undercut and always have the lowest price in whatever you are selling.
-
-It is a risk and an investment to purchase any item and resell it.  If you cant sell then you will loose gil.
-
-Prices naturally go down over time.  The only way to profit on a trade is to sell as fast as possible before prices go back down.  Only by constantly undercutting and always being the lowest priced item in your auctions can you make a profit.
-
-If not the price may drop so low that it will cause you to lose gil when trading.  This is the risk in server to server trading, but it is not difficult to stay on top of this.
-
-You should use [Penny Pincher](https://github.com/tesu/PennyPincher) to help make it easier to update your retainers price.
-
-The most powerful tool to help fight undercutters is the [Saddlebag Exchange Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version).  These major quality of life alerts will send you a discord message whenever universalis finds that you have been undercut and makes it easy to know when you have to go to your retainers and update your listing prices.
 
 ## Out of Stock Trade Example
 
