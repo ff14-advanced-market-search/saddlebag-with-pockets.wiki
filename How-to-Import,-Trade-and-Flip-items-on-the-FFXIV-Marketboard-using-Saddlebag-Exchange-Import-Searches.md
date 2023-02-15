@@ -4,7 +4,9 @@ Let's say you want to earn gil by flipping vendor items or trading items server 
 
 **What items should you actually buy and sell?**
 
-This is the difficult part of trading items or crafting in general and this is why Saddlebag Exchange was founded! You can find the list of all our trading searches here which are crafted using our main search to display different items to fit any trading need: https://saddlebagexchange.com/queries
+This is the difficult part of trading items or crafting in general and this is why Saddlebag Exchange was founded! You can find the list of all our trading searches here which all use the same search function to display different items based on the inputs you give it.  Through our various premade searches and your own experimentation the Saddlebag Exchange Import Search is designed to fit any and every trading need!
+
+Link: https://saddlebagexchange.com/queries
 
 ## TLDR
 
