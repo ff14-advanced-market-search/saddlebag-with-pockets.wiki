@@ -4,7 +4,7 @@ One of the easiest methods to making gil in FFXIV does not require questing, doe
 
 In FFXIV you can travel to other servers in your data center via the Aetheryte or to any server in your entire region using datacenter travel to purchase items off of other marketboards.  You can then sell these items on the marketboard of your home server for a profit.  For various reasons such as convenience or lack of knowledge most players will not travel to other servers for their purchases and will instead only buy from their local servers marketboard.  This lets you profit from buying low on other servers to sell high on your own.
 
-## Basic import trade example:
+## Basic Import Trade Example:
 
 We can see this `Greatwood Planter` is listed for 262,496 gil on my home server of Famfrit and selling consistently at that price:
 
@@ -18,7 +18,7 @@ For this flip I could travel to the `Hyperion` server, purchase the `Greatwood P
 
 This is a very good trade with over a 75% return on investment (ROI).  However we could do better and gain more gil for less cost and risk!
 
-## Out of stock trade example
+## Out of Stock Trade Example
 
 In FFXIV the limit of 40 auctions available to characters (without purchasing additional retainers for $2 each) means that there will be many market gaps with items that can be sold on the market board, but no one is selling them.
 
@@ -34,7 +34,7 @@ In the example with the `Greatwood Planter` we could not sell for more than 262,
 
 You could try and sell for 900 million gil if you really wanted to and still technically have a chance to sell it.  However this is very unrealistic.  You want to consider the buying power of players and how much they will pay for the convenience of buying from the marketboard instead of crafting it or finding the item themselves in game.
 
-## All Non Consumables can sell for 70k!
+## All Non Consumables and Non Trade Goods can sell for 70k!
 
 A general rule of thumb is that if you are unsure what to price an item for 70k is your go to price.  It is a very small amount of gil for most players, but selling many items for 70k with very high profit margins.  
 
@@ -68,4 +68,11 @@ The best vendors of all is are the various [Housing Merchant](https://na.finalfa
 
 # Trading with Saddlebag Exchange Import Searches
 
-The difficult part of trading is finding out 
+The difficult part of trading is finding out what items to trade.  The `Demand` heart next to some items can show an item does sell, but it is not a good metric to use. This just comes from how many people add the item to their favorites list and does not reflect the actual sales performance of an item.
+
+Trading is a numbers game and you need raw statistics not a mysterious icon unrelated to actual sales in order to trade properly. 
+
+This is why Saddlebag Exchange was founded!  You can find the list of all our trading searches here: https://saddlebagexchange.com/queries
+
+Using the historical sales data we calculate accurate average sale prices and sale rates.  This lets you know how much items actually sell for and how often they are selling to help you find the best items to trade!  We then also take many, many other metrics into account and provide detailed lists, filters and links with all the information you need to master the marketboard!
+
