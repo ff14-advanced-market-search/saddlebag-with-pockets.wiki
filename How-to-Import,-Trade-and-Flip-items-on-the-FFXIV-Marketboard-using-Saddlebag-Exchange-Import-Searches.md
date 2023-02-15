@@ -10,7 +10,7 @@ This is the difficult part of trading items or crafting in general and this is w
 
 1. Pick a search from the list at: https://saddlebagexchange.com/queries
 2. Hit search and bookmark a search if you like it.
-3. Look at items on the list and use the `Item Data` link to figure out if the item is a good one to sell and find out just how much gil you can realistically earn from trading it!
+3. Look at items on the results table. Use the `Item Data` link to figure out if the item is a good one to sell and find out just how much gil you can realistically earn from trading it!
 4. Decide on some items you want to trade. 
 5. Go in game search for the price on your home server to make sure the website is accurate.
 6. Travel to the server with the lowest prices and buy your items.
