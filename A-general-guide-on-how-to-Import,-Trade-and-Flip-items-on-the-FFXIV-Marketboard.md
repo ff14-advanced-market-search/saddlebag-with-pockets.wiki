@@ -53,7 +53,7 @@ In FFXIV the vendors are sometimes difficult to find, their menus can be difficu
 
 This is what the marketboard provides instead allowing for you to profit.  You provide the convenience of selling an item without the hassle of dealing with vendors.  
 
-[The bronze skillet we talked about can be purchased from the vendor Syneyhil 246 gil](https://na.finalfantasyxiv.com/lodestone/playguide/db/item/928a9b10d1d).  Instead of buying it off another server you could just go buy it from a vendor to sell for 70k. 
+[The bronze skillet we talked about can be purchased from the vendor Syneyhil 246 gil](https://na.finalfantasyxiv.com/lodestone/playguide/db/item/928a9b10d1d).  Instead of buying it off another server you could just go buy it from a vendor to sell for 70k. Often but not always vendor prices will be far cheaper than marketboard prices.
 
 # Best Vendors for Flipping
 
