@@ -32,7 +32,7 @@ You can change the search with any numbers you like to find a search that fits y
 
 ## How to read Search Results
 
-After hitting search you will be given a big table with lots of information. You can rearrange the table by dragging columns and you can :
+After hitting search you will be given a big table with lots of information. You can rearrange the table by dragging columns and you can sort each column by clicking on it:
 
 <img width="1439" alt="image" src="https://user-images.githubusercontent.com/17516896/219082790-ac5d59d9-edd5-47f1-a59f-34cc0fbe809d.png">
 
@@ -40,21 +40,20 @@ Going through the columns we have:
 
 * 'Item Name': Showing the english name for an item
 * `Item Data`: This essentially tells you if this is a good item to trade! If you are considering trading an item clicking on this link is the very first thing you should do. It links to the Saddlebag exchange searches on that single items `'Listings Comparison and Competition Metrics'` and `'Item History Statistics and Graphs'`.  These two searches provide a more detailed overview of the statics on an item, to help you learn what price you can sell this for, what time of day you can sell it, what stack size to use when selling commodities and much, more!
-* 'Universalis Link': This will show you the universalis page for an item if you prefer to view it on universalis.
+* 'Universalis Link': This will show you the universalis page for an item if you prefer to view it on universalis.  Saddlebag Exchange uses data from Universais and Universalis gets its data from players using [Dalamud Plugins](https://goatcorp.github.io/DalamudPlugins/plugins.html) who crowdsource the data. If the prices of anything in the search results are off then you simply need to search for the item in game while having `Dalamud Plugins` installed and running. This will update universalis and then update Saddlebag Exchange to prevent the item from showing the incorrect value.
 * 'NPC Vendor Info': If an item is sold by a vendor in game this will show you the `Eorzea Database` page with all details on where to find the vendor and what price they sell the item at.  If an item is not sold by a vendor then this column will be empty.
+* 'Lowest Price Server': This shows you where to find the lowest priced item on which server and datacenter. It will say `Sold by Vendor - None` if the cheapest way to get an item is directly from an NPC vendor.
+* 'Home Server Price': The current lowest listing price on your server.
+* 'Lowest Price Per Unit': The lowest price from the `'Lowest Price Server'`
+* 'Profit Amount': The amount of profit you can gain from trading if you by at the lowest price found and sell at the current price on your home server. If an item is not listed on your home server the profit amount will appear at the top and have an `∞` symbol instead of a number.
+* 'Sale Rates': This is the sales per hour when looking at the last 40 sales.  For example a sale rate of `0.25` sales per hour means 6 sales per day on your home server and one sale on average happening once every 4 hours.
+* 'Average Price Per Unit': The average sale price on your home server when looking at the last 40 sales.
+* 'Return on Investment': This is the `'Profit Amount'` minus all costs (taxes and purchase price) divided by the total amount of gil earned from a sale at your servers current lowest listing price in a percentage.
+* 'Profit Percentage': A less useful number this is the `'Profit Amount'` divided by `'Lowest Price Per Unit'` in a percentage.
+* 'Lowest Price Stack Size': If the item sells in stacks of more than 1 then this will tell you the size of the stack at the lowest price (sometimes you want quantity over price and don't want to waste time traveling for a stack of 1 lumber).
+* 'Lowest Price Last Update Time' and 'Home Server Info Last Updated At': These are the last time universalis received data from its crowdsourcing for each data set.  If this date is really old then you may want to go search on the marketboard to help universalis update its data.
 
-* 'Average Price Per Unit': 
-* 'Home Server Price': 
-* 'Home Server Info Last Updated At': 
-* 'Lowest Price Per Unit': 
-* 'Profit Amount': 
-* 'Profit Percentage': 
 
-* 'Sale Rates': 
-* 'Lowest Price Server': 
-* 'Lowest Price Stack Size': 
-* 'Lowest Price Last Update Time': 
-* 'Return on Investment': 
 
 
 
