@@ -32,6 +32,8 @@ Link: https://saddlebagexchange.com/queries
 
 If you have not used Saddlebag Exchange before you may have traded using the Demand heart icon that appears next to some items.
 
+<img width="352" alt="Screen Shot 2023-02-15 at 2 41 56 PM" src="https://user-images.githubusercontent.com/17516896/219135813-47befc56-998c-4f4b-99db-38db2b93bdf8.png">
+
 **This is not a good metric to use!** This icon appears next to items people add the item to their favorites list and does not reflect the actual sales performance of an item.
 
 Trading is a numbers game and you need raw statistics not a mysterious icon unrelated to actual sales in order to trade properly.
