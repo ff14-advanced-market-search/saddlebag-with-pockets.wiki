@@ -6,6 +6,26 @@ Let's say you want to earn gil by flipping vendor items or trading items server 
 
 This is the difficult part of trading items or crafting in general and this is why Saddlebag Exchange was founded! You can find the list of all our trading searches here which are crafted using our main search to display different items to fit any trading need: https://saddlebagexchange.com/queries
 
+## TLDR
+
+1. Pick a search from the list at: https://saddlebagexchange.com/queries
+2. Hit search.
+3. Look at items on the list and use the `Item Data` link to figure out if the item is a good one to sell and find out just how much gil you can earn from trading it!
+4. Decide on some items you want to trade. 
+5. Go in game search for the price on your home server to make sure the website is accurate.
+6. Travel to the server with the lowest prices and buy your items.
+7. Go to your retainers and post it on your home servers marketboard.
+8. Undercut until it sells.
+9. $$$ Profit $$$
+10. Go back to 1 and repeat.
+
+## Starter Search Recommendations:
+
+* [Beginner Out of Stock Search](https://saddlebagexchange.com/queries/full-scan?hours=99&salesAmount=2&ROI=99&minimumProfitAmount=100&pricePerUnit=100&filters=1,2,3,4,7&hQChecked=true&outOfStockChecked=true) finds really cheap high quality gear that isn't listed on your market board letting you sell anything that it finds for 70k or more!
+* [Low Quality Out of Stock Search](https://saddlebagexchange.com/queries/full-scan?salesAmount=2&hours=99&ROI=99&minimumProfitAmount=100&pricePerUnit=100&filters=7,54&includeVendorChecked=true&outOfStockChecked=true) similar to the Beginner Search but it mostly finds furniture and compares marketboard prices to vendor prices.
+* [Olivias Furnishing Items Medium Sell](https://saddlebagexchange.com/queries/full-scan?hours=168&salesAmount=2&ROI=25&minimumStackSize=1&minimumProfitAmount=75000&pricePerUnit=30000&filters=56,65,66,67,68,69,70,71,72,81,82&hQChecked=false&includeVendorChecked=true&outOfStockChecked=true&regionWideChecked=true) and [Olivias Consumable Collectables Medium Sell](https://saddlebagexchange.com/queries/full-scan?hours=168&salesAmount=2&ROI=25&minimumStackSize=1&minimumProfitAmount=75000&pricePerUnit=30000&filters=75,80,90&hQChecked=false&includeVendorChecked=true&outOfStockChecked=true&regionWideChecked=true) these are medium investment options that may require a few thousand gil to start with, but have amazing results!
+* [Watch UhhOlivias tutorial on Saddlebag Exchange for more info](https://www.youtube.com/watch?v=IOrntvSEdyw)
+
 ## DO NOT USE THE DEMAND HEART ICON!
 
 If you have not used Saddlebag Exchange before you may have traded using the Demand heart icon that appears next to some items.
