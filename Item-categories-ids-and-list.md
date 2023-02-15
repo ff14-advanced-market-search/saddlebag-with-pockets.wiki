@@ -1,5 +1,3 @@
-To update and/or generate the category id files use this script: https://github.com/ff14-advanced-market-search/Aetheryte/blob/dev/categories.py
-
 # our custom category ints
 
 used for our own purposes will start at 0 and then use negative numbers for new categories we create
