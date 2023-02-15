@@ -24,7 +24,7 @@ Do not simply post an item and expect it to sell.  Other players can always unde
 
 You should use [Penny Pincher](https://github.com/tesu/PennyPincher) to help make it easier to update your retainers price.
 
-The most powerful tool to help you stay on top of your listings is the [Saddlebag Exchange Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version).  These major quality of life alerts will send you a discord message whenever universalis finds that you have been undercut and makes it easy to know when you have to go to your retainers and update your listing prices.
+The most powerful tool to help fight undercutters is the [Saddlebag Exchange Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version).  These major quality of life alerts will send you a discord message whenever universalis finds that you have been undercut and makes it easy to know when you have to go to your retainers and update your listing prices.
 
 ## Out of Stock Trade Example
 
