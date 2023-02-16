@@ -1,6 +1,8 @@
 # How to Import, Trade and Flip items on the FFXIV Marketboard
 
-One of the easiest methods to making gil in FFXIV could make millions with as little as 5 minutes of game time, does not require questing, does not require professions and can be done as early as level 20 when you gain access to retainers! You can Import, Trade and Flip items on the FFXIV Marketboard!
+One of the easiest methods to making gil in FFXIV does not require questing, does not require professions, could earn you millions each day with as little as 5 minutes of game time and can be done as early as level 20 when you gain access to retainers! 
+
+You can Import, Trade and Flip items on the FFXIV Marketboard!
 
 In FFXIV you can travel to other servers in your data center via the Aetheryte or travel to any server in your entire region using datacenter travel to purchase items off of other marketboards.  You can then sell these items on the marketboard of your home server for a profit.  For various reasons such as convenience or lack of knowledge most players will not travel to other servers for their purchases and will instead only buy from their local servers marketboard.  This lets you profit from buying low on other servers to sell high on your own.
 
