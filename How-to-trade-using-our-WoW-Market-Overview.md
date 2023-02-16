@@ -78,7 +78,7 @@ Other item stats provided include:
 ***
 
 * **Percent Changed:** The current price divided by the TSM average
-* **Market State:** Depending on *Percent Changed* this will change the color of each box.  `Spiking` is over 60% change, `Increasing` is 15% to -15% change, `decreasing` is -15% to -60%, and `crashing` is under -60% change.
+* **Market State:** Depending on *Percent Changed* this will change the color of each box.  `Spiking` (bright green) is over 60% change, `Increasing` (dark green) 60% to 15%, `Stable` (yellow) is 15% to -15% change, `decreasing` (dark red) is -15% to -60%, and `crashing` (bright red) is under -60% change.
 * **Sales Per Day:** The soldPerDay value from the TSM API
 * **Minimum Price:** The current minimum price at the last blizzard auction house API update
 * **Historic Price:** The average-price value from the TSM API
