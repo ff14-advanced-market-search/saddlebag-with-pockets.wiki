@@ -16,9 +16,8 @@ If you don't undercut, then the price may drop so low that it will cause you to 
 
 However it is not difficult to stay on top of this and undercut effectively with some simple tools.
 
-You should use [Penny Pincher](https://github.com/tesu/PennyPincher) to help make it easier to update your retainers price and repost 1 gil below the competition.
-
-The most powerful tool to help fight undercutters is the [Saddlebag Exchange Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version).  These major quality of life alerts will send you a discord message whenever universalis finds that you have been undercut and makes it easy to know when you have to go to your retainers and update your listing prices.
+1. You should use [Penny Pincher Plugin](https://github.com/tesu/PennyPincher) to help make it easier to update your retainers price and repost 1 gil below the competition.  This will make updating the price of your listings easier, but it is optional.
+2. A mandatory tool for seriously trading is the [Saddlebag Exchange Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version).  These major quality of life alerts will send you a discord message whenever universalis finds that you have been undercut and makes it easy to know when you have to go to your retainers and update your listing prices.
 
 ## Basic Import Trade Example:
 
