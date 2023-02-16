@@ -21,6 +21,8 @@ However it is not difficult to stay on top of this and undercut effectively with
 
 ## Basic Import Trade Example:
 
+To start trading let's take a basic example of buying low and selling high.
+
 We can see this `Greatwood Planter` is listed for 262,496 gil on my home server of Famfrit and selling consistently at that price:
 
 <img width="1248" alt="image" src="https://user-images.githubusercontent.com/17516896/219057394-946dc5fc-a2fd-4b49-b161-fe6ce171115c.png">
