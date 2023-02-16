@@ -10,11 +10,9 @@ In FFXIV you can travel to other servers in your data center via the Aetheryte o
 
 The number 1 rule of trading is that you need to undercut and always have the lowest price in whatever you are selling.
 
-It is a risk and an investment to purchase any item and resell it.  If you can't sell then you will lose gil.
+It is a risk and an investment to purchase any item and resell it.  If you can't sell then you will lose gil. It's no different than the risk in crafting when you invest in raw materials to create and sell a finished product.
 
-Prices naturally go down over time.  The only way to profit on a trade is to sell as fast as possible before prices go back down.  Only by undercutting any new listings and always being the lowest priced item in your auctions can you make a profit.
-
-If you don't undercut, then the price may drop so low that it will cause you to lose gil when trading, even if you can sell the items you buy.  This is the risk in server to server trading. Its no different than the risk in crafting when you invest in raw materials to create and sell a finished product.
+Prices naturally go down over time.  The only way to profit on a trade is to sell as fast as possible before prices go back down.  Only by undercutting any new listings to always being the lowest priced item in your auctions can you sell your items and make a profit. If you don't undercut, then the price may drop so low that it will cause you to lose gil when trading.
 
 However it is not difficult to stay on top of this and undercut effectively with some simple tools.
 
