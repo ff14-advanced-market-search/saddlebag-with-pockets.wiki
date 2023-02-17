@@ -95,7 +95,7 @@ The tricky part of trading is in figuring out what to trade. The 'Demand' heart 
 
 ****Trading is a numbers game and you need raw statistics, not a mysterious icon unrelated to actual sales in order to trade properly.****
 
-This is why [Saddlebag Exchange](https://saddlebagexchange.com/queries) was founded! You can find the list of all our trading searches here: https://saddlebagexchange.com/queries
+This is why [Saddlebag Exchange](https://saddlebagexchange.com/queries) was founded!
 
 Using the historical sales data we calculate accurate average sale prices and sale rates.  This lets you know how much items ****actually**** sell for and how ****often**** they are selling to help you find the best items to trade!  We then also take many other metrics into account and provide detailed lists, filters, and links with all the information you need to master the market board!
 
