@@ -12,10 +12,9 @@ The number 1 rule of trading is that you need to undercut and always have the lo
 
 ``Undercut: offer goods or services at a lower price than (a competitor)``
 
-Naturally, it is a risk and an investment to purchase any item and resell it.  If you can't sell then you will lose gil. It's no different than the risk in crafting when you invest in raw materials to create and sell a finished product.
+Naturally, it is a risk and an investment to purchase any item and resell it.  If you can't sell, then you will lose gil. It's no different from the risk in crafting when you invest in raw materials to create and sell a finished product.
 
-
-The only way to profit on a trade is to lock in a sale before the prices go down (over time). Only by undercutting any new listings in your auctions will you be able to sell and make a profit. If you don't undercut, the price may drop so low that it will cause you to lose ****gil**** in the process.
+The only way to profit on a trade is to lock in a sale before the prices go down (which happens naturally over time). You can sell and make a profit by undercutting any new listings in your auctions. If you don't undercut, the price may drop so low that it will cause you to lose gil in the process.
 
 However, it is not difficult to stay on top of this and undercut effectively with some simple tools.
 
