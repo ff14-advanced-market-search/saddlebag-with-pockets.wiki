@@ -1,10 +1,10 @@
 # How to Import, Trade, and Flip items on the FFXIV Market Board
 
-Importing, Trading and Flipping items on the FFXIV Market Board is by far one of the easiest methods to making ****gil**** in FFXIV __without requiring questing or professions__ allowing you to earn millions each day within 5 minutes of game time AND can be done as early as level 20 when you gain access to retainers.
+Importing, Trading and Flipping items on the FFXIV Market Board is by far one of the easiest methods to making ****gil**** in FFXIV __without requiring questing or professions__ allowing you to earn millions each day within 5 minutes of game time AND can be done as early as ****level 20 when you gain access to retainers.****
 
 FFXIV features a way to travel servers in your data center via the Aetheryte OR travel to any server in your entire region utilizing 'data center travel.' This allows you to purchase items off other market boards and sell items on the market board of your home server for a profit. 
 
-``TIP: For various reasons such as convenience or a lack of knowledge, most players will not travel to other servers for purchases. This inhibits players to instead only buying from their local servers' market board. The usage in this allows you to profit from buying low on other servers players would not access to sell high on your own.``
+``TIP: For various reasons such as convenience or a lack of knowledge, most players will not travel to other servers for purchases. This inhibits players to instead only buying from their local servers' market board. The advantage in this allows you to profit from buying low on other servers players would not access to sell high on your own.``
 
 ## Undercutting is a necessity for trade!
 
@@ -14,14 +14,13 @@ The number 1 rule of trading is that you need to undercut and always have the lo
 
 Naturally, it is a risk and an investment to purchase any item and resell it.  If you can't sell then you will lose gil. It's no different than the risk in crafting when you invest in raw materials to create and sell a finished product.
 
-In due time prices go down creating the circumstance in that 
 
-Over time prices go down. The only way to profit on a trade is to lock in a sale before the prices go down. Only by undercutting any new listings in your auctions will you be able to sell and make a profit. If you don't undercut, the price may drop so low that it will cause you to lose ****gil**** in the process.
+The only way to profit on a trade is to lock in a sale before the prices go down (over time). Only by undercutting any new listings in your auctions will you be able to sell and make a profit. If you don't undercut, the price may drop so low that it will cause you to lose ****gil**** in the process.
 
 However, it is not difficult to stay on top of this and undercut effectively with some simple tools.
 
 1. You should use the [Penny Pincher Plugin](https://github.com/tesu/PennyPincher) to help make it easier to update your retainer's price and repost 1 gil below the competition.  This will make updating the price(s) of your listings easier, but it is optional.
-2. A tool that will seriously improve your trading is the [Saddlebag Exchange Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version). These alerts are a major quality of life improvement! You will receive discord messages whenever universalis finds that you have been undercut. This makes it much more feasible to know when you must update your listing prices in your retainers. (These messages also aid you in no longer needing to pull your retainers off the market board to know when they've been undercut.) If you are someone who has dozens of retainers [Saddlebag Exchange Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version). are a must-have to keeping updated on every single auction individually and knowing when they have been undercut when not being used.
+2. A tool that will seriously improve your trading is the [Saddlebag Exchange Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version). These alerts are a major quality of life improvement! You will receive discord messages whenever universalis finds that you have been undercut. This makes it much more feasible to know when you must update your listing prices in your retainers. These messages also aid you in no longer needing to pull your retainers off the market board to know when they've been undercut. If you are someone who has dozens of retainers [Saddlebag Exchange Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version) is a must-have to keeping updated on every single auction individually and knowing when they have been undercut when not being used.
 
 ## Basic Import Trade Example:
 
@@ -72,7 +71,7 @@ You also must consider:
 
 Selling vendor items is also another strategy to gain profit. Vendors can only sell NQ versions of items, but for many reasons, players will still purchase vendor items from the market board.
 
-In FFXIV the vendors are sometimes difficult to find, their menus can be difficult to navigate, and most annoying of all the items are often unsorted. The vendor items are listed in alphabetical order... from the Japanese alphabet. This means in English and all non-japanese game versions you experience greater difficulty looking through vendors to find the exact item, even if you know who exactly to buy it from.
+In FFXIV the vendors are sometimes difficult to find, their menus can be difficult to navigate, and most annoying of all the items are often unsorted. The vendor items are also listed in alphabetical order... from the Japanese alphabet. This means in English and all non-japanese game versions you experience greater difficulty looking through vendors to find the exact item, even if you know who exactly to buy it from.
 
 ****The market board does not have this increase in difficulty, allowing you to profit and make players' live a bit easier without the hassle of dealing with vendors.****
 
