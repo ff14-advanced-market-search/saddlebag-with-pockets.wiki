@@ -1,10 +1,10 @@
 # How to Import, Trade, and Flip items on the FFXIV Market Board
 
-Importing, Trading and Flipping items on the FFXIV Market Board is by far one of the easiest methods to making ****gil**** in FFXIV __without requiring questing or professions__ allowing you to earn millions each day within 5 minutes of game time AND can be done as early as ****level 20 when you gain access to retainers.****
+Importing, Trading, and Flipping items on the FFXIV Market Board is by far one of the easiest methods to making ****gil**** in FFXIV __without requiring questing or professions__ allowing you to earn millions each day within 5 minutes of game time AND can be done as early as ****level 20 when you gain access to retainers.****
 
 FFXIV features a way to travel servers in your data center via the Aetheryte OR travel to any server in your entire region utilizing 'data center travel.' This allows you to purchase items off other market boards and sell items on the market board of your home server for a profit. 
 
-``TIP: For various reasons such as convenience or a lack of knowledge, most players will not travel to other servers for purchases. This inhibits players to instead only buying from their local servers' market board. The advantage in this allows you to profit from buying low on other servers players would not access to sell high on your own.``
+``TIP: For various reasons such as convenience or a lack of knowledge, most players will not travel to other servers for purchases. This inhibits players to instead only buying from their local servers' market board. This advantage allows you to profit from buying low on other servers players would not have access to sell high on your own.``
 
 ## Undercutting is a necessity for trade!
 
@@ -19,7 +19,7 @@ The only way to profit on a trade is to lock in a sale before the prices go down
 
 However, it is not difficult to stay on top of this and undercut effectively with some simple tools.
 
-1. You should use the [Penny Pincher Plugin](https://github.com/tesu/PennyPincher) to help make it easier to update your retainer's price and repost 1 gil below the competition.  This will make updating the price(s) of your listings easier, but it is optional.
+1. You should use the [Penny Pincher Plugin](https://github.com/tesu/PennyPincher) to help make it easier to update your retainer's price and repost 1 gil below the competition. This will make updating your listings’ prices easier, but it is optional.
 2. A tool that will seriously improve your trading is the [Saddlebag Exchange Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version). These alerts are a major quality of life improvement! You will receive discord messages whenever universalis finds that you have been undercut. This makes it much more feasible to know when you must update your listing prices in your retainers. These messages also aid you in no longer needing to pull your retainers off the market board to know when they've been undercut. If you are someone who has dozens of retainers [Saddlebag Exchange Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version) is a must-have to keeping updated on every single auction individually and knowing when they have been undercut when not being used.
 
 ## Basic Import Trade Example:
