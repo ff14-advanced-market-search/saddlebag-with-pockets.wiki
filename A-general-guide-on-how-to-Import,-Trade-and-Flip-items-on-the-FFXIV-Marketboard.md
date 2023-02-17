@@ -1,10 +1,10 @@
 # How to Import, Trade, and Flip items on the FFXIV Market Board
 
-Importing, Trading, and Flipping items on the FFXIV Market Board is by far one of the easiest methods to making ****gil**** in FFXIV __without requiring questing or professions__ allowing you to earn millions each day within 5 minutes of game time AND can be done as early as ****level 20 when you gain access to retainers.****
+Importing, Trading, and Flipping items on the FFXIV Market Board is by far one of the easiest methods to making ****gil**** in FFXIV __without requiring questing or professions__. You earn millions each day from as few as 5 minutes of game time spent trading AND can be done as early as ****level 20 when you gain access to retainers!****
 
-FFXIV features a way to travel servers in your data center via the Aetheryte OR travel to any server in your entire region utilizing 'data center travel.' This allows you to purchase items off other market boards and sell items on the market board of your home server for a profit. 
+FFXIV server to server travel allows you to visit any server in your region and purchase items off other servers' market boards.  You can then sell those items on the market board of your home server for a profit. 
 
-``TIP: For various reasons such as convenience or a lack of knowledge, most players will not travel to other servers for purchases. This inhibits players to instead only buying from their local servers' market board. This advantage allows you to profit from buying low on other servers players would not have access to sell high on your own.``
+``TIP: For various reasons such as convenience or a lack of knowledge, most players will not travel to other servers for purchases. This advantage allows you to profit from buying low on other servers to sell high on your own..``
 
 ## Undercutting is a necessity for trade!
 
