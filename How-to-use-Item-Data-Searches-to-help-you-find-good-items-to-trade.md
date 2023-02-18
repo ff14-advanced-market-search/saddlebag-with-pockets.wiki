@@ -30,6 +30,7 @@ Item only selling stacks of 1:
 <img width="665" alt="image" src="https://user-images.githubusercontent.com/17516896/219136999-3fae0383-5035-43d7-9d25-e05ee1427e70.png">
 
 Item that sells in bulk:
+
 <img width="691" alt="image" src="https://user-images.githubusercontent.com/17516896/219137662-ea4f0e18-2a84-48cc-b27e-49b7a916f5ed.png">
 
 ## Sale Price Distribution
