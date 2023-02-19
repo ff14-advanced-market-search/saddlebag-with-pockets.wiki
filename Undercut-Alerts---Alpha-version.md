@@ -15,12 +15,12 @@ This is only available in our discord.  [Click here to join!](https://discord.gg
 <img width="298" alt="image" src="https://user-images.githubusercontent.com/17516896/214951813-338cda2a-37d8-4fca-b9be-45830212e540.png">
 
 ## To Start Alerts
-Run `/ff undercut-register` which adds you to undercut alerts
+Type `/ff undercut-register` in any discord channel which adds you to undercut alerts
 
 ## To Stop Alerts
-Run `/ff undercut-unregister` stops alerts
+Type `/ff undercut-unregister` which stops alerts and removes you from alerting
 
-Quick Notes:
+## Quick Notes:
 
 - UC alerts will only automatically finds items based off of your seller_id if you are within the lowest 30 listings.
 - UC alerts rely on Universalis. Universalis only updates when an item a PC Player with [Dalamud Plugins](https://github.com/goatcorp/Dalamud) looks up an item on the market board. 
