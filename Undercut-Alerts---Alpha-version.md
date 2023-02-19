@@ -14,10 +14,11 @@ This is only available in our discord.  [Click here to join!](https://discord.gg
 
 <img width="298" alt="image" src="https://user-images.githubusercontent.com/17516896/214951813-338cda2a-37d8-4fca-b9be-45830212e540.png">
 
-* `/seller` will create the undercut data you need to run the search, copy this data to your clipboard or a text file for future use
-* `/ff undercut-register` adds you to undercut alerts
-* `/ff undercut-unregister` stops alerts
-* `/ff undercut-update` lets you update your alerts json data without stopping them
+## To Start Alerts
+Run `/ff undercut-register` which adds you to undercut alerts
+
+## To Stop Alerts
+Run `/ff undercut-unregister` stops alerts
 
 Quick Notes:
 
