@@ -55,7 +55,10 @@ You can see that there are many options available to buy this item if we go beyo
 In the example with the Greatwood Planter, we could not sell for more than 262,496 gil because there were other listings preventing sales at higher prices. However, with the Bronze Skillet, there are no other listings at all. Meaning we could try to sell a Bronze Skillet for any price we want! 
 
 You could try and sell for 900 million gil if you really, really wanted to and still technically have a chance to sell it. However, this is very unrealistic. You should consider the buying power of players and how much they will pay for the convenience of buying basic stuff from the Market Board instead of crafting it or finding the item themselves in-game.
-All Non-Consumables and Non-Trade Goods Can Sell for 70k!
+
+
+## All Non-Consumables and Non-Trade Goods Can Sell for 70k!
+
 A general rule of thumb is that, if you’re ever unsure what to price an item for, 70k is your go-to number. It’s a very small amount of gil for most players, but selling many items for 70k with very high-profit margins will earn you millions of gil in short order
 
 * If trading the HQ (high quality) version of an item: buying for 4,200 and selling for 70k you can earn over 62k profit and an ROI of 89 percent.  
