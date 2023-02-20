@@ -63,7 +63,9 @@ A general rule of thumb is that, if you’re ever unsure what to price an item f
 
 * If trading the HQ (high quality) version of an item: buying for 4,200 and selling for 70k you can earn over 62k profit and an ROI of 89 percent.  
 * If trading the NQ (normal quality) version: buying for only 104 gil and selling for 70k, you can earn over 66k and almost a 94 percent profit for almost no risk at all!
+
 You must also consider:
+
 * High quality will sell better than low quality when an HQ version exists in ready supply.
 * Items with only low quality — like furniture, minions, and miscellaneous items — do not have this issue and are easier to trade.
 * Selling on a mannequin removes the sales tax.
