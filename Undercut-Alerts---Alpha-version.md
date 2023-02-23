@@ -61,9 +61,9 @@ Once you have the `Patreon Supporter` or `Team` rank in discord you are ready to
 
 <img width="1181" alt="image" src="https://user-images.githubusercontent.com/17516896/205529510-285afaed-03e0-44a8-9532-76f6dfd1e70c.png">
 
-3. *Create the data for `/register`:*
+3. *Create the data for `/ff undercut-register`:*
 
-If you just have one character then you can use the json as is for `/register`
+If you just have one character then you can use the json as is for `/ff undercut-register`
 
 ```
 {
