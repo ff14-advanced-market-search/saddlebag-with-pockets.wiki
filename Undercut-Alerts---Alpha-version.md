@@ -1,13 +1,9 @@
-# Undercut Alerts and Discord Bot
+# Introducing Undercut Alerts and Discord Bot
 
-We are proud to introduce an absolutely game changing feature that will revolutionize FFXIV markets. 
+A discord bot that will revolutionize FFXIV markets! The bot reads through [Universalis crowd sourced data](https://universalis.app/docs/index.html) and will message you whenever universalis says that you are undercut.  
 
-*Introducing undercut alerts!* A discord bot that reads through [Universalis crowd sourced data](https://universalis.app/docs/index.html) and will message you whenever universalis says that you are undercut.  
-
-We are only using publicly available data, we are not relying on any in game data or services and **are TOS compliant**. 
-
-This is only available in our discord.  [Click here to join!](https://discord.gg/Pbp5xhmBJ7)
-
+``We are only using publicly available data. We are ****not**** relying on any in-game data services which **are TOS compliant**. ``
+ 
 ![image](https://user-images.githubusercontent.com/17516896/202044919-c1cc811c-564e-46bf-8b8a-8879c1c15f5e.png)
 
 # Bot Commands
@@ -15,39 +11,24 @@ This is only available in our discord.  [Click here to join!](https://discord.gg
 <img width="298" alt="image" src="https://user-images.githubusercontent.com/17516896/214951813-338cda2a-37d8-4fca-b9be-45830212e540.png">
 
 ## To Start Alerts
-Type `/ff undercut-register` in any discord channel which adds you to undercut alerts
+Type `/ff undercut-register` in any discord channel which to add yourself to undercut alerts
 
 ## To Stop Alerts
-Type `/ff undercut-unregister` which stops alerts and removes you from alerting
+Type `/ff undercut-unregister` to stop alerts and remove you from future alerts.
 
 ## Quick Notes:
 
-- UC alerts will only automatically finds items based off of your seller_id if you are within the lowest 30 listings.
+- UC alerts will only automatically find items based on your seller_id if you are within the lowest 30 listings.
 - UC alerts rely on Universalis. Universalis only updates when an item a PC Player with [Dalamud Plugins](https://github.com/goatcorp/Dalamud) looks up an item on the market board. 
 - The bot may spam you when you are not undercut anymore because universalis has not updated. (This is why you we have `ignore_ids`)
-- UC alerts still early right now we may have some downtime while we work out the bugs
 
-# Direct Message warning
-
-Do not direct message the bot, only run the slash commands within any channel of the [Saddlebag Exchange](https://discord.gg/Pbp5xhmBJ7) discord server. The bot needs to verify your role before running. 
-
-Make sure to allow messages from non friends with the following discord privacy settings:
-
-![image](https://user-images.githubusercontent.com/17516896/204146207-014cb33a-1919-478c-a06e-89ded05f8388.png)
-
-# Sending Command error
-
-If you cancel the pop up from the discord bot slash commands you may see the following message appear infinitely.  Just ignore it and run the slash commands again then it will work. 
-
-<img width="324" alt="image" src="https://user-images.githubusercontent.com/17516896/204149214-6b9a94f3-6be8-4adb-a1bc-037ed732b45d.png">
-
-
+``UC alerts are still early right now we may have some downtime while we work out the bugs``
 
 # Setup
 
 1. *To setup undercut alerts first become a [Patreon Subscriber](https://www.patreon.com/indopan/membership) or ask to join our Dev/QA team as the feature is in early access and is not yet publicly available:*
 
-You can either sub to our patreon or ask `indopan#7191` in discord to give you a 1 month free trial.  After 1 month you can either become a patreon, join the Dev team to QA test new features or become a full Dev and help us build the website.  We encourage you to become a patreon so we can help pay our server bills.
+You can either sub to our Patreon or ask `indopan#7191` in discord to give you a 1-month free trial.  After 1 month you can either become a Patreon, join the Dev team to QA test new features, or become a full Dev and help us build the website.  We encourage you to become a Patreon so we can help pay our server bills.
 
 * `Members` can register 1 character
 * `Fancy Members` can register 3 characters
@@ -75,7 +56,7 @@ If you just have one character then you can use the json as is for `/ff undercut
 }
 ```
 
-If you want to run undercut checks for more than one character on any server, datacenter or region use the [undercut alert info generator](https://saddlebagexchange.com/undercut) for each server you sell on.  Then just add all of your json blobs into the list. Note that you will have one `seller_id` for all retainers across all characters in that entire server:
+If you want to run undercut checks for more than one character on any server, data center or region use the [undercut alert info generator](https://saddlebagexchange.com/undercut) for each server you sell on. After just add all of your json blobs into the list. Note that you will have one `seller_id` for all retainers across all characters in that entire server:
 
 ```
 [
@@ -96,17 +77,17 @@ If you want to run undercut checks for more than one character on any server, da
 ]
 ```
 
-4. *Give the data to the discord bot:*
+4. *Giving data to the discord bot:*
 
 Go to any channel in our discord and type `/ff undercut-register`
 
 <img width="298" alt="image" src="https://user-images.githubusercontent.com/17516896/214951854-c80005b3-3495-4d77-8f9e-217a1584fd06.png">
 
-A text box will pop up, paste in the data we created in step 3 and hit `Submit`. 
+A text box will pop up, paste in the data we created in ****step 3**** and hit `Submit`. 
 
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/17516896/202043112-f56df509-7f92-4f23-a913-7b8ce67db5c5.png">
 
-5. You will now be registered for undercuts and receive a message whenever you are undercut. We check every 5 min min to see if you are undercut so it should happen fast!
+5. You will now be registered for undercuts and receive a message whenever you are undercut. The data is checked every 5 minutes to see if you are being undercut.
 
 # Additional Data
 
@@ -117,22 +98,22 @@ There are 5 fields in the data you send to the bot:
 * `"add_ids"`: If for some reason the alerts are not finding an item based on your `seller_id` then find the items specific `item_id` and add this to the `add_ids` section of your data. For example `"add_ids": [4745, 33275],` this will add [Orange Juice](https://universalis.app/market/4745) and [Icebox](https://universalis.app/market/33275) to make sure it looks for your retainers in that auction. This item_id will be at the end of the universalis URL. For example "Orange Juice" is 4745:
 <img width="439" alt="image" src="https://user-images.githubusercontent.com/17516896/202045382-148adec9-7655-421f-9493-151c33328620.png">
 
-* `"ignore_ids"`: If you don't want to be alerted on an item, then add it in a comma separated list to `ignore_ids` similar to `add_ids`.  This can be useful if you are selling a HQ item and are undercut by NQ items and don't want to be alerted by those.
+* `"ignore_ids"`: If you don't want to be alerted on an item, then add it in a comma-separated list to `ignore_ids` similar to `add_ids`.  This can be useful if you are selling an HQ item and are undercut by NQ items and don't want to be alerted by those.
 * `"hq_only"`: If you want to ignore all NQ items then change this from `false` to `true`. This is only recommended if you sell nothing but HQ items. 
 
-# Updating data and getting results in real time
+# Updating data and getting results in real-time
 
-To update the data in real time follow these steps: 
+To update the data in real-time follow these steps: 
 1. Install [Dalamud Plugins](https://github.com/goatcorp/Dalamud)
-2. Look up the item on the marketboard in game to update universis data. I recommend creating a favorites list of all items you are selling so you can spam click them.
-3. Once you see the listings on the marketboard then universalis will update.
-4. Check that universalis has your retainer and listing visible on the bottom 30 auctions by lowest price.
+2. Look up the item on the market board in-game to update universis data. I recommend creating a favorites list of all items you are selling so you can spam-click them.
+3. Once you see the listings on the market board then universalis will update.
+4. Check that universalis has your retainer and listing visible on the bottom 30 auctions by the lowest price.
 5. Our data will update shortly after that and you will get an alert if undercut.
 
 
 # Alternative seller id finder:
 
-In any channel of the discord use the discord bot `/seller` command with the name of a retainer, the server they are on and the item id of one item they are selling ([for more info on how to find item ids read the wiki](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-find-the-item-id-of-any-item-in-FFXIV%3F)).  When you have your retainer name, server name and item id run `/seller`: 
+In any channel of the discord using the discord bot `/seller` command with the name of a retainer, the server they are on and the item id of one item they are selling ([for more info on how to find item ids read the wiki](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-find-the-item-id-of-any-item-in-FFXIV%3F)).  When you have your retainer name, server name and item id run `/seller`: 
 
 <img width="271" alt="image" src="https://user-images.githubusercontent.com/17516896/203456416-4f2c4df3-a002-453e-b0e1-222ac6eeeafb.png">
 
@@ -141,3 +122,18 @@ In any channel of the discord use the discord bot `/seller` command with the nam
 This will give you the exact json blob you need for that character. `a7e7f232a4d1a6dfd350a4beaf217b771f9f07997a44d358411d504793e915d9` would be the value linked to all of your retainers across all characters that entire server: 
 
 <img width="878" alt="image" src="https://user-images.githubusercontent.com/17516896/203456370-f6f13ff6-ca24-49e7-90e4-ec695cab8a5a.png">
+
+# Following Error Messages
+## Direct Message Warning
+
+Do not direct message the bot, only run the slash commands within any channel of the [Saddlebag Exchange](https://discord.gg/Pbp5xhmBJ7) discord server. 
+****The bot needs to verify your role before running and your discord must allow messages from non-friends to continue verification.****
+
+### To allow messages from non-friends with the following discord privacy settings:
+![image](https://user-images.githubusercontent.com/17516896/204146207-014cb33a-1919-478c-a06e-89ded05f8388.png)``
+
+## Sending Command error
+
+If you cancel the pop-up from the discord bot slash commands you may see the following message appear infinitely. Ignore it and run the slash commands again then it will work. 
+
+<img width="324" alt="image" src="https://user-images.githubusercontent.com/17516896/204149214-6b9a94f3-6be8-4adb-a1bc-037ed732b45d.png">
