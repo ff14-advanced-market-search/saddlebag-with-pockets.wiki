@@ -2,6 +2,8 @@
 
 To use our price alerts you either need to ask us for access in our discord or become a patreon.
 
+You can gain access automatically by running the `/free-trial` command anywhere in the discord.  Right now for a limited time only price alerts are 100% free forever to any WoW players who join the discord.  You just need to ask us for `wow early adoption free forever access`, if you dont want to be social thats fine just join patreon and help us pay our sever bills!
+
 <img width="560" alt="image" src="https://user-images.githubusercontent.com/17516896/211570855-8d427d1c-33b5-4734-b79f-65a746bdf7dc.png">
 
 # Setup
