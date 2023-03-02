@@ -8,7 +8,12 @@ Undercut alerts and the Universalis data source is crowd sourced not a perfect s
 
 3. You can help universalis update and saddlebag update to improve your undercut alerts if you install [Dalamud Plugins](https://goatcorp.github.io/DalamudPlugins/plugins.html) manually search for individual items on the FFXIV Marketboard to update Universalis yourself!
 
-4. If you cannot or do not want to update the data in your game manually you can ignore the false positive items with the "Filter out these items" button on the alert generator:
+4. If you want to just ignore any data that is too old you can add `ignore_data_after_hours` into your json data.  Just add a value for how old you want the data to be at a maximum.  The example below ignores all data when the last update was over 24 hours ago.
+
+<img width="322" alt="image" src="https://user-images.githubusercontent.com/17516896/222303467-fc7809ff-e797-40b6-9dbc-c947d9e1a217.png">
+
+
+5. If you cannot or do not want to update the data in your game manually you can ignore the false positive items with the "Filter out these items" button on the alert generator:
 
 <img width="1028" alt="image" src="https://user-images.githubusercontent.com/17516896/221423050-ece8fcbf-40b1-4ca7-9212-d538dd9f23d2.png">
 
