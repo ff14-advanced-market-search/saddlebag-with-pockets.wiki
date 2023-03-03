@@ -5,7 +5,7 @@ Undercut alerts and the Universalis data source is crowd sourced not a perfect s
 
 1. If you are not undercut on these items click the universalis link and verify their data is correct. If Universalis is correct and Saddlebag is incorrect please mention this in the #bug-reporting channel.
 
-## Check the last uploaded time on Universalis
+## Check the last updated time on Universalis
 
 2. We get our data from universalis, saddlebag is a search function that only searches the data on Universalis. It is common for Universalis to be out of date, as Universalis is crowdsourced and they only update their market data when players with [Dalamud Plugins](https://goatcorp.github.io/DalamudPlugins/plugins.html) manually search for individual items on the FFXIV Marketboard. If no one with plugins has searched the Marketboard recently then this will be shown on the universalis page to tell how out of date their data is:
 
