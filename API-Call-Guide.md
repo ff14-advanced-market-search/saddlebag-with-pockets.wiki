@@ -104,8 +104,9 @@ api post body
   }
 ```
 
+### price check
 
-http://localhost:5000/api/pricecheck
+http://api.saddlebagexchange.com/api/pricecheck
 
 ```json
 {
@@ -121,5 +122,19 @@ http://localhost:5000/api/pricecheck
         {"itemID": 2, "price": 1000, "desired_state": "below", "hq": false},
         {"itemID": 30406, "price": 1000, "desired_state": "below", "hq": false}
     ]
+}
+```
+
+### ffxiv market share
+
+http://api.saddlebagexchange.com/api/ffxivmarketshare/
+
+```json
+{
+    "server": "Famfrit",
+    "time_period": 24,
+    "sales_amount": 2,
+    "average_price": 10000,
+    "filters": [0]
 }
 ```
