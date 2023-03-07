@@ -1,5 +1,11 @@
 Undercut alerts and the Universalis data source is crowd sourced not a perfect system.  If you are frustrated that undercut alerts are giving false positives either alerting you on items already sold or alerts are not showing all items you are undercut on, then see if the following is true:
 
+1. Compare Saddlebag data to Universalis
+2. Check the last updated time on Universalis
+3. Install Dalamud Plugins manually search for items to update Universalis
+4. Have UC alerts ignore data thats too old
+5. Have UC alerts ignore specific items
+
 
 ## Compare Saddlebag data to Universalis
 
