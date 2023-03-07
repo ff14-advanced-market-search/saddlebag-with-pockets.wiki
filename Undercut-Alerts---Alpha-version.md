@@ -2,7 +2,7 @@
 
 A discord bot that will revolutionize FFXIV markets! The bot reads through [Universalis crowd sourced data](https://universalis.app/docs/index.html) and will message you whenever universalis says that you are undercut.  
 
-``We are only using publicly available data. We are ****not**** relying on any in-game data services which **are TOS compliant**. ``
+`We are only using publicly available data. We are **NOT** relying on any in-game data services and these alerts are **TOS compliant**.`
  
 ![image](https://user-images.githubusercontent.com/17516896/202044919-c1cc811c-564e-46bf-8b8a-8879c1c15f5e.png)
 
