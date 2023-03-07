@@ -1,3 +1,11 @@
+# Price Discount Sniper and Price Spike Alerts
+
+A discord bot that will alert you when prices are low on items you want to buy or when prices are high on items you want to sell! The bot reads through [Universalis crowd sourced data](https://universalis.app/docs/index.html) and will message you whenever universalis says that you are undercut.  
+
+These alerts require the `Patreon Supporter` rank.  Either join our [patreon](https://www.patreon.com/indopan) or run the `/free-trial` to get a one month free trial of our advanced patreon features.
+
+``We are only using publicly available data. We are ****not**** relying on any in-game data services which **are TOS compliant**.``
+
 # Alert Example:
 
 <img width="537" alt="image" src="https://user-images.githubusercontent.com/17516896/209980120-ef220ee5-ba0b-4d7d-bab2-d9d341173b85.png">
