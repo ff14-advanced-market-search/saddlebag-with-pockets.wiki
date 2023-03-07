@@ -4,7 +4,7 @@ A discord bot that will alert you when prices are low on items you want to buy o
 
 These alerts require the `Patreon Supporter` rank.  Either join our [patreon](https://www.patreon.com/indopan) or run the `/free-trial` to get a one month free trial of our advanced patreon features.
 
-``We are only using publicly available data. We are ****not**** relying on any in-game data services which **are TOS compliant**.``
+We are only using publicly available data. We are ****not**** relying on any in-game data services which **are TOS compliant**.
 
 # Alert Example:
 
