@@ -94,7 +94,7 @@ A text box will pop up, paste in the data we created in ****step 3**** and hit `
 
 # Additional Data
 
-There are 5 fields in the data you send to the bot:
+There are 6 fields in the data you send to the bot:
 
 * `"seller_id"`: This will automatically find items you are selling on any retainer for your character if the listings are in the lowest 30 listings. This is based off of the data that is in universalis. If you are not being updated then its possible universalis does not have the latest data. 
 * `"server"`: This is the server you are selling on.
@@ -102,6 +102,7 @@ There are 5 fields in the data you send to the bot:
 <img width="439" alt="image" src="https://user-images.githubusercontent.com/17516896/202045382-148adec9-7655-421f-9493-151c33328620.png">
 
 * `"ignore_ids"`: If you don't want to be alerted on an item, then add it in a comma-separated list to `ignore_ids` similar to `add_ids`.  This can be useful if you are selling an HQ item and are undercut by NQ items and don't want to be alerted by those.
+* `"ignore_data_after_hours"`: Ignores data that is too old.  The default value is 720 hours (i.e 30 days) where all items will be ignored when the data was last updated on universalis over 30 days ago. The minimum value is 1 and will only alert on the absolute latest data.
 * `"hq_only"`: If you want to ignore all NQ items then change this from `false` to `true`. This is only recommended if you sell nothing but HQ items. 
 
 # Updating data and getting results in real-time
