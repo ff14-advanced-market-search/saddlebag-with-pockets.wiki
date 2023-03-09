@@ -2,7 +2,7 @@
 
 A discord bot that will alert you when prices are low on items you want to buy or when prices are high on items you want to sell! The bot reads through [Universalis crowd sourced data](https://universalis.app/docs/index.html) and will message you whenever universalis says that you are undercut.  
 
-These alerts require the `Patreon Supporter` rank.  Either join our [patreon](https://www.patreon.com/indopan) or run the `/free-trial` to get a one month free trial of our advanced patreon features.
+These alerts require a free trial or the `Patreon Supporter` rank.  Either join our [patreon](https://www.patreon.com/indopan) or just join the discord and run the `/free-trial` command to get a one month free trial of our advanced patreon features.
 
 `We are only using publicly available data. We are **NOT** relying on any in-game data services and these alerts are **TOS compliant**.`
 
