@@ -1,0 +1,60 @@
+1. [Install Docker](https://docs.docker.com/engine/install/) used to run the sniper
+
+2. Go to https://develop.battle.net/access/clients and create a client, get the blizzard oauth client and secret ids
+
+3. Setup a discord channel with a webhook url for sending the alert messages
+
+4. Download [the docker image](https://hub.docker.com/repository/docker/cohenaj194/mega-alerts/general)
+
+```
+docker pull cohenaj194/mega-alerts
+
+5. Make a json object with the item ids and prices that you want to snipe for with the item id as the key and the price in gold you want to snipe under as the value.  For example the following looks for [item id 194641 (which is the elemental lariat)](https://oribos.exchange/#us-thrall/194641) for under 500k and another item for under 40k.
+
+```
+{"194641": 500000, "159840":40000}
+```
+
+You can find that id at the end of the oribos exchange link for the item https://oribos.exchange/#us-thrall/194641 or if you look it up on wowhead the url also has the item id https://www.wowhead.com/item=194641/design-elemental-lariat
+
+6. If you only want to run the alerts on specific realms then make a json list of all the realm names and put it in a string:
+```
+'["Thrall", "Silvermoon"]'
+```
+
+7. Run the docker container (go to 8. if you are running it with docker desktop) with the following env vars:
+
+If you want to snipe across all realms then do not add the `HOME_REALMS` env var:
+```
+docker run -dit \
+    --name wow-test \
+    --env WEBHOOK_URL=$WEBHOOK_URL \
+    --env WOW_CLIENT_ID=$WOW_CLIENT_ID \
+    --env WOW_CLIENT_SECRET=$WOW_CLIENT_SECRET \
+    --env DATA_SET=MEGA \
+    --env MEGA_PASSCODE=MEGA \
+    --env WOW_REGION=EU \
+    --env DESIRED_ITEMS='{"194641": 500000, "159840":40000}' \
+    cohenaj194/mega-alerts
+```
+If you want to snipe only on specific realms then add the `HOME_REALMS` env var in as a string:
+
+```
+docker run -dit \
+    --name wow-test \
+    --env WEBHOOK_URL=$WEBHOOK_URL \
+    --env WOW_CLIENT_ID=$WOW_CLIENT_ID \
+    --env WOW_CLIENT_SECRET=$WOW_CLIENT_SECRET \
+    --env DATA_SET=MEGA \
+    --env MEGA_PASSCODE=MEGA \
+    --env WOW_REGION=EU \
+    --env DESIRED_ITEMS='{"194641": 500000, "159840":40000}' \
+    --env HOME_REALMS='["Thrall", "Silvermoon"]' \
+    cohenaj194/mega-alerts
+```
+
+Note that 
+
+7. In docker desktop download the image and run it 
+
+<img width="1297" alt="image" src="https://user-images.githubusercontent.com/17516896/224506498-d385e177-4fd0-41fc-ae80-78e77b2e0c7b.png">
