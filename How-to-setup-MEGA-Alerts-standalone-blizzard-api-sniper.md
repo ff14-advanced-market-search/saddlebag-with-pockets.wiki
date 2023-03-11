@@ -1,3 +1,8 @@
+# Alert Example
+<img width="601" alt="image" src="https://user-images.githubusercontent.com/17516896/224507162-53513e8a-69ab-41e2-a5d5-ea4e51a9fc89.png">
+
+# Setup
+
 1. [Install Docker](https://docs.docker.com/engine/install/) used to run the sniper
 
 2. Go to https://develop.battle.net/access/clients and create a client, get the blizzard oauth client and secret ids
