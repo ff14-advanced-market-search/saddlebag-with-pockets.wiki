@@ -17,8 +17,8 @@ docker pull cohenaj194/mega-alerts
 
 5. Make a json object with the item ids and prices that you want to snipe for!
 
-* The item ids for items you want to snip are as the keys
-* and the price in gold you want to snipe under as the value.  
+* The item ids for items you want to snipe are as the keys
+* and set the price in gold for each item as the value
 
 For example the following looks for [item id 194641 (which is the elemental lariat)](https://oribos.exchange/#us-thrall/194641) for under 500k and another item for under 40k.
 
