@@ -64,7 +64,9 @@ docker run -dit \
     cohenaj194/mega-alerts
 ```
 
-Note that 
+Note on the env vars:
+* for `WOW_REGION` you must choose `EU` or `NA`
+* `DATA_SET` and `MEGA_PASSCODE` always just need `MEGA` in as the value
 
 8. In docker desktop download the image and run it 
 
