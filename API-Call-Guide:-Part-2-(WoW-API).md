@@ -166,3 +166,18 @@ http://api.saddlebagexchange.com/api/wow/pricecheck
     ]
 }
 ```
+
+## legacymarket
+
+http://api.saddlebagexchange.com/api/wow/legacymarket
+ 
+```
+{
+    "homeRealmId": 3678,
+    "desired_avg_price": 1000000,
+    "desired_sales_per_day": 1,
+    "item_class": -1,
+    "item_subclass": -1,
+    "sort_by": "currentMarketValue"
+}
+```
