@@ -67,12 +67,15 @@ This is most useful when using the `Sort Results by` option for the [Highest Pri
 
 ![image](https://user-images.githubusercontent.com/17516896/225385163-50774980-edfb-43d3-b702-e818064225bf.png)
 
-Purchase amount shows you which items had the most individual sales (i.e. most people clicking buy on them)
+Purchase amount shows you which items had the most individual sales (i.e. most people clicking buy on them) (top selling Materia often appear here)
 
 ![image](https://user-images.githubusercontent.com/17516896/225391244-03873838-3bb6-4676-bef2-471519e76b5b.png)
 
+Quantity sold shows the items sold the most bulk in the largest stacks (crystals appear here when you set a low price as they sell in stacks of 9999)
 
+![image](https://user-images.githubusercontent.com/17516896/225391952-c11a99ec-62a8-4c60-8fac-13b804ee89e5.png)
 
+The other tabs will show the top median/average prices but you can get the same info from the statistics table below
 
 ## Using the statistics table
 
