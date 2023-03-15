@@ -67,6 +67,11 @@ This is most useful when using the `Sort Results by` option for the [Highest Pri
 
 ![image](https://user-images.githubusercontent.com/17516896/225385163-50774980-edfb-43d3-b702-e818064225bf.png)
 
+Purchase amount shows you which items had the most individual sales (i.e. most people clicking buy on them)
+
+![image](https://user-images.githubusercontent.com/17516896/225391244-03873838-3bb6-4676-bef2-471519e76b5b.png)
+
+
 
 
 ## Using the statistics table
