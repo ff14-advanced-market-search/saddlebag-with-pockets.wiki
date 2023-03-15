@@ -12,7 +12,7 @@ The simplest way to earn gil with this is that you should sell items that are gr
 
 **If its blue it means they are extremely profitable to sell as none are listed on your marketboard and you can sell for any price you want to.**
 
-First Pick a search: The weekly overview, price percent increase or fast selling searches are good places to start.
+First Pick a search: The weekly overview, price percent increase or fast selling searches are good places to start. You can make your own search by changing the numbers, but we have created searches with defaults you can use too under the [main page for the market overviews.](https://saddlebagexchange.com/ffxiv/marketshare/queries)
 
 Then here is how you read the chart:
 
@@ -29,8 +29,21 @@ The market overview has several options which point out the *best* selling item 
 
 ![image](https://user-images.githubusercontent.com/17516896/225358969-1b234617-eac9-4887-a446-6fc87d715d45.png)
 
+* The `Sales Amount` divided by the `Time Period` gives you the sales per hour or sale rate (i.e. how fast an item sells)
+* `Time Period` is how much time you want to search over you can search from 1 to 168 hours (24 hours is one day, 168 hours is one week)
+* The `Sales Amount` is how many sales you want to find in that time period, you can pick from 1 to a max of 40 sales (we only store 40 sales in our db, for finding data on any items selling 40 or more sales we make api calls to universalis)
+* As the most sales you can pick is 40 if you want faster selling items then pick a lower `Time Period` to find faster sale rates
+* `Average Price` will find items that sell on average for that price or higher, the lowest amount of gil you can search for is 10 gil
+* The Item Filters will let you filter to show specific categories of items or multiple categories at once, make sure to unselect the `All` checkbox if you want to search for specific categories
 
+The `Sort Results By` is most important as it will change the results you see. To make sure our chart loads well we only pick the top 200 items sorted by the value of the field you pick in the `Sort Results By` option:
 
+* Market Value: Simplest metric to use, it shows you what items earned the most gil.
+* Percent Changed: The best search to use for gil making, it highlights what is out of stock or has increased in price.  These are great opportunities to trade when buying from other servers to sell on your own.
+* Purchase Amount: This shows you the fastest selling items (this is commonly the best items that sell in stacks of 1 or small stacks, but they are also the easiest to sell fast)
+* Quantity Sold: This shows the items that sell the highest stacks the fastest (this is commonly fast selling items that sell in stacks of 99 for common commodities or 9999 for crystals)
+* Average Price: This shows the items which on average sell for the most gil, however some very big sales can offset this.
+* Median: This shows which items sell for the most gil on a regular basis and its more consistant than the average price.
 
 
 
