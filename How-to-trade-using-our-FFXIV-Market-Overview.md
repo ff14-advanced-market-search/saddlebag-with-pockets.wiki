@@ -38,12 +38,12 @@ The market overview has several options which point out the *best* selling item 
 
 The `Sort Results By` is most important as it will change the results you see. To make sure our chart loads well we only pick the top 200 items sorted by the value of the field you pick in the `Sort Results By` option:
 
-* Market Value: Simplest metric to use, it shows you what items earned the most gil.
-* Percent Changed: The best search to use for gil making, it highlights what is out of stock or has increased in price.  These are great opportunities to trade when buying from other servers to sell on your own.
-* Purchase Amount: This shows you the fastest selling items (this is commonly the best items that sell in stacks of 1 or small stacks, but they are also the easiest to sell fast)
-* Quantity Sold: This shows the items that sell the highest stacks the fastest (this is commonly fast selling items that sell in stacks of 99 for common commodities or 9999 for crystals)
-* Average Price: This shows the items which on average sell for the most gil, however some very big sales can offset this.
-* Median: This shows which items sell for the most gil on a regular basis and its more consistent than the average price.
+* **Market Value:** Simplest metric to use, shows you what items earned the most gil. It does this by adding together all the sales revenue from all items that match your search inputs and then picking the 200 top earners.
+* **Percent Changed:** The best search to use for gil making, it highlights what is out of stock or has increased in price.  These are great opportunities to trade when buying from other servers to sell on your own.
+* **Purchase Amount: **This shows you the fastest selling items (this is commonly the best items that sell in stacks of 1 or small stacks, but they are also the easiest to sell fast)
+* **Quantity Sold:** This shows the items that sell the highest stacks the fastest (this is commonly fast selling items that sell in stacks of 99 for common commodities or 9999 for crystals)
+* **Average Price:** This shows the items which on average sell for the most gil, however some very big sales can offset this.
+* **Median:** This shows which items sell for the most gil on a regular basis and its more consistent than the average price.
 
 ## Using the heatmap tabs
 
