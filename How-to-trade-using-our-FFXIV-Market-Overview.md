@@ -12,7 +12,9 @@ The simplest way to earn gil with this is that you should sell items that are gr
 
 **If its blue it means they are extremely profitable to sell as none are listed on your marketboard and you can sell for any price you want to.**
 
-Pick a search, the weekly overview, price percent increase or fast selling searches are good places to start:
+First Pick a search: The weekly overview, price percent increase or fast selling searches are good places to start.
+
+Then here is how you read the chart:
 
 * ✅ Big boxes with a big current market value are good items to buy/resell, craft or gather (they earn lots of gil)
 * ❌ Little boxes with a small current market value are bad items to buy/resell, craft or gather (they dont earn much gil)
