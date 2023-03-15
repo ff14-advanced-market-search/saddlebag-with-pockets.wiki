@@ -20,6 +20,7 @@ FFIXV:
 * [A general FFXIV guide on how to Import, Trade and Flip items on the FFXIV Marketboard](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-general-guide-on-how-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard)
 * [How to Import, Trade and Flip items on the FFXIV Marketboard using Saddlebag Exchange Import Searches](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard-using-Saddlebag-Exchange-Import-Searches)
 * [How to use FFXIV Item Data Price overviews](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade)
+* [How to trade using our FFXIV Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-FFXIV-Market-Overview)
 
 WoW: 
 * [How to trade using our WoW Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-WoW-Market-Overview)
