@@ -63,7 +63,7 @@ Price percent increase is best for seeing which items are the best to trade, it 
 
 ![image](https://user-images.githubusercontent.com/17516896/225384652-169a6ea1-c586-4a70-b9f8-87b3289c0165.png)
 
-This is most useful when using the `Sort by` option https://saddlebagexchange.com/ffxiv/marketshare?timePeriod=168&salesAmount=3&averagePrice=10000&filters=0&sortBy=percentChange
+This is most useful when using the `Sort Results by` option for the [Highest Price Percent Increases Weekly](https://saddlebagexchange.com/ffxiv/marketshare?timePeriod=168&salesAmount=3&averagePrice=10000&filters=0&sortBy=percentChange), which shows dozens of high value out of stock items or items at such a high price they might as well be out of stock.
 
 ![image](https://user-images.githubusercontent.com/17516896/225385163-50774980-edfb-43d3-b702-e818064225bf.png)
 
