@@ -71,7 +71,9 @@ This is most useful when using the `Sort Results by` option for the [Highest Pri
 
 ## Using the statistics table
 
-The table below the heat map has columns that can be sorted and contains all the data on items and helpful links such as:
+![image](https://user-images.githubusercontent.com/17516896/225390829-18d70faa-4348-480a-9bd7-ef692052cb02.png)
+
+The table below the heat map has columns that can be sorted (by clicking on the columns) and contains all the data on items with helpful links such as:
 
 * Item Name: Name of the item
 * Market Value: The amount of gil earned in the time period selected
