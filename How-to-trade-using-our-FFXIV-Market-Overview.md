@@ -1,6 +1,6 @@
 # How to trade using our FFXIV Market Overview
 
-Our Market overview will show you the best items to sell on the marketboard from a number of different categories! It can show you the items that earned the most gil, the items increasing in price the most, the fastest selling items, the items with the most purchases, the items with the highest quantity sold, the highest average/median/minimum prices and more!
+Our [Market overview](https://saddlebagexchange.com/ffxiv/marketshare/queries) will show you the best items to sell on the marketboard from a number of different categories! It can show you the items that earned the most gil, the items increasing in price the most, the fastest selling items, the items with the most purchases, the items with the highest quantity sold, the highest average/median/minimum prices and more!
 
 ![image](https://user-images.githubusercontent.com/17516896/225352949-d52f8a1e-fd08-4f51-aa1a-8df282bb38e4.png)
 
