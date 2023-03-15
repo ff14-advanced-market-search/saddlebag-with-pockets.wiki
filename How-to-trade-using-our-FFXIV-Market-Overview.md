@@ -8,7 +8,9 @@ Our Market overview will show you the best items to sell on the marketboard from
 
 ## TLDR:
 
-The simplest way to earn gil with this is that you should sell items that are green or blue in the price overview as they have increased in price or are out of stock. This means they are either profitable to buy on other servers to sell on your own or craft/gather. If its blue it means they are extremely profitable as none are listed on your marketboard and you can sell for any price you want to.
+The simplest way to earn gil with this is that you should sell items that are green or blue in the price overview as they have increased in price or are out of stock. This means they are either profitable to buy on other servers to sell on your own or craft/gather. 
+
+**If its blue it means they are extremely profitable to sell as none are listed on your marketboard and you can sell for any price you want to.**
 
 Pick a search, the weekly overview, price percent increase or fast selling searches are good places to start:
 
