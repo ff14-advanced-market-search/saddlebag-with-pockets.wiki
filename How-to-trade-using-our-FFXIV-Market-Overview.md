@@ -60,5 +60,19 @@ The colors are assigned by current min price vs the average price:
 
 ## Using the statistics table
 
+The table below the heat map has columns that can be sorted and contains all the data on items and helpful links such as:
+
+* Item Name: Name of the item
+* Market Value: The amount of gil earned in the time period selected
+* Percent Changed: The change in price vs the average price
+* Market State: See chart above
+* Average Price: Average price in the time selected
+* Median: Median price in the time selected
+* Minimum Price: Current minimum price
+* Purchase Amount: Amount of sales (i.e. individual purchases when users click buy on an item)
+* Quantity Sold: Quantity sold (only important for items sold in stacks of more than 1)
+* Item data: A link to all our charts and stats that help you decide if an item is a good one to sell
+* Universalis Link: A link to see the item on universalis
+* NPC Vendor: A link to the vendor info if the item is sold by a vendor in game
 
 
