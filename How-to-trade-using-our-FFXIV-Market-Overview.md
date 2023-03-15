@@ -45,6 +45,19 @@ The `Sort Results By` is most important as it will change the results you see. T
 
 ## Using the heatmap tabs
 
+Clicking the different tabs on top of the heat map will show you different stats with boxes colored by price percent increase.
+
+The colors are assigned by current min price vs the average price:
+* Blue for out of stock
+* Bright green for `spiking prices` over a 66% price increase
+* Dark green for `increasing prices` 15% to 66% increase
+* Yellow for `stable prices` around -15% to 15%
+* Dark red for `decreasing prices` -15% to -66%
+* Bright red for `crashing prices` under -66%
+
+![image](https://user-images.githubusercontent.com/17516896/225380594-5702336d-ab0a-4e73-ba41-652b09df21e3.png)
+
+
 ## Using the statistics table
 
 
