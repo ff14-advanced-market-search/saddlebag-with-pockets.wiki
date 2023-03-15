@@ -43,6 +43,25 @@ The `Sort Results By` is most important as it will change the results you see. T
 * **Average Price:** This shows the items which on average sell for the most gil, however some very big sales can offset this.
 * **Median:** This shows which items sell for the most gil on a regular basis and its more consistent than the average price.
 
+## Using the statistics table
+
+![image](https://user-images.githubusercontent.com/17516896/225390829-18d70faa-4348-480a-9bd7-ef692052cb02.png)
+
+The table below the heat map has columns that can be sorted (by clicking on the columns) and contains all the data on items with helpful links such as:
+
+* Item Name: Name of the item
+* Market Value: The amount of gil earned in the time period selected
+* Percent Changed: The change in price vs the average price
+* Market State: [See the info on this from the heatmap section](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-FFXIV-Market-Overview#using-the-heatmap-tabs)
+* Average Price: Average price in the time selected
+* Median: Median price in the time selected
+* Minimum Price: Current minimum price
+* Purchase Amount: Amount of sales (i.e. individual purchases when users click buy on an item)
+* Quantity Sold: Quantity sold (only important for items sold in stacks of more than 1)
+* Item data: A link to all our charts and stats that help you decide if an item is a good one to sell
+* Universalis Link: A link to see the item on universalis
+* NPC Vendor: A link to the vendor info if the item is sold by a vendor in game
+
 ## Using the heatmap tabs
 
 Clicking the different tabs on top of the heat map will show you different stats with boxes colored by price percent increase.
@@ -77,23 +96,6 @@ Quantity sold shows the items sold the most bulk in the largest stacks (crystals
 
 The other tabs will show the top median/average prices but you can get the same info from the statistics table below
 
-## Using the statistics table
 
-![image](https://user-images.githubusercontent.com/17516896/225390829-18d70faa-4348-480a-9bd7-ef692052cb02.png)
-
-The table below the heat map has columns that can be sorted (by clicking on the columns) and contains all the data on items with helpful links such as:
-
-* Item Name: Name of the item
-* Market Value: The amount of gil earned in the time period selected
-* Percent Changed: The change in price vs the average price
-* Market State: [See chart above](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-FFXIV-Market-Overview#using-the-heatmap-tabs)
-* Average Price: Average price in the time selected
-* Median: Median price in the time selected
-* Minimum Price: Current minimum price
-* Purchase Amount: Amount of sales (i.e. individual purchases when users click buy on an item)
-* Quantity Sold: Quantity sold (only important for items sold in stacks of more than 1)
-* Item data: A link to all our charts and stats that help you decide if an item is a good one to sell
-* Universalis Link: A link to see the item on universalis
-* NPC Vendor: A link to the vendor info if the item is sold by a vendor in game
 
 
