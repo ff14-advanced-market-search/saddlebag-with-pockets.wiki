@@ -16,11 +16,11 @@ First Pick a search: The weekly overview, price percent increase or fast selling
 
 Then here is how you read the chart:
 
-* ✅ Big boxes with a big current market value are good items to buy/resell, craft or gather (they earn lots of gil)
+* ✅ Big boxes with a big current market value **earn lots of gil** they are good items to buy/resell, craft or gather
 * ❌ Little boxes with a small current market value are bad items to buy/resell, craft or gather (they dont earn much gil)
-* ✅ _When the price overview is bright green:_ You should buy/resell, craft or gather and sell at current prices 
+* ✅ _When the price overview is bright green:_ You should buy/resell, craft or gather and sell at current prices the **earn lots of gil**
 * ❌ **Stay far away from items that are bright red!!!**: They are probably unprofitable, have crashed in price or only show big gil earned due to gil laundering which does not show real sales
-* ✅ **_When the price overview is light blue:_** This is the best opportunity to buy/resell, craft or gather!!! This lets you sell at any price you want to.  To find the best price to sell at pick at the highest price you see in the [*item-data*](https://saddlebagexchange.com/queries/item-history) from the *Region Price History* chart 
+* ✅ **_When the price overview is light blue:_** **These items will earn crazy high amounts of gil** this is the best opportunity to buy/resell, craft or gather!!! This lets you sell at any price you want to.  To find the best price to sell at pick at the highest price you see in the [*item-data*](https://saddlebagexchange.com/queries/item-history) from the *Region Price History* chart 
 * ✅ Here's a link to find that [history overview](https://saddlebagexchange.com/queries/item-history) search to find specific items on the *Region Price History* chart. Check out [our guide on this](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade) for more info on how to use our history overview. 
 
 ## Learning when to buy/resell, craft or gather an item
