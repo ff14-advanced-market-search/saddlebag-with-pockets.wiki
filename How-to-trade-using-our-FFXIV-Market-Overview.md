@@ -65,7 +65,7 @@ The table below the heat map has columns that can be sorted and contains all the
 * Item Name: Name of the item
 * Market Value: The amount of gil earned in the time period selected
 * Percent Changed: The change in price vs the average price
-* Market State: See chart above
+* Market State: [See chart above](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-FFXIV-Market-Overview#using-the-heatmap-tabs)
 * Average Price: Average price in the time selected
 * Median: Median price in the time selected
 * Minimum Price: Current minimum price
