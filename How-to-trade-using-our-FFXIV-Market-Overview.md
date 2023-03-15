@@ -23,7 +23,7 @@ Then here is how you read the chart:
 * ✅ **_When the price overview is light blue:_** **These items will earn crazy high amounts of gil** this is the best opportunity to buy/resell, craft or gather!!! This lets you sell at any price you want to.  To find the best price to sell at pick at the highest price you see in the [*item-data*](https://saddlebagexchange.com/queries/item-history) from the *Region Price History* chart 
 * ✅ Here's a link to find that [history overview](https://saddlebagexchange.com/queries/item-history) search to find specific items on the *Region Price History* chart. Check out [our guide on this](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade) for more info on how to use our history overview. 
 
-## Learning when to buy/resell, craft or gather an item
+## How to search for items
 
 The market overview has several options which point out the *best* selling item based on a number of categories depending on the search inputs you pick:
 
@@ -43,7 +43,11 @@ The `Sort Results By` is most important as it will change the results you see. T
 * Purchase Amount: This shows you the fastest selling items (this is commonly the best items that sell in stacks of 1 or small stacks, but they are also the easiest to sell fast)
 * Quantity Sold: This shows the items that sell the highest stacks the fastest (this is commonly fast selling items that sell in stacks of 99 for common commodities or 9999 for crystals)
 * Average Price: This shows the items which on average sell for the most gil, however some very big sales can offset this.
-* Median: This shows which items sell for the most gil on a regular basis and its more consistant than the average price.
+* Median: This shows which items sell for the most gil on a regular basis and its more consistent than the average price.
+
+## Using the heatmap tabs
+
+## Using the statistics table
 
 
 
