@@ -7,31 +7,31 @@ Undercut alerts and the Universalis data source are crowd-sourced meaning it is 
 5. [Have UC alerts ignore specific items](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F#ignore-specific-items-with-old-data)
 
 
-## Compare Saddlebag data to Universalis
+## 1. Compare Saddlebag data to Universalis
 
-1. If you are not experiencing undercut on your items, proceed to Univeralis and verify their data to be correct. If Universalis is correct and Saddlebag is incorrect let us know via the #bug--reporting channel via Discord.
+*  If you are not experiencing undercut on your items, proceed to Univeralis and verify their data to be correct. If Universalis is correct and Saddlebag is incorrect let us know via the #bug--reporting channel via Discord.
 
-## Check the last updated time on Universalis
+## 2. Check the last updated time on Universalis
 
-2. It is common for Universalis to be out of date, as the data is crowdsourced and they only update their market data when players with [Dalamud Plugins](https://goatcorp.github.io/DalamudPlugins/plugins.html) manually search for individual items on the FFXIV Marketboard. Due to our data flowing in from Universalis, Saddlebag's search function works with the current up-to-date information provided. If no one with plugins has searched the Market board recently then this will be shown on the universalis page to tell how out of date their data is:
+*  It is common for Universalis to be out of date, as the data is crowdsourced and they only update their market data when players with [Dalamud Plugins](https://goatcorp.github.io/DalamudPlugins/plugins.html) manually search for individual items on the FFXIV Marketboard. Due to our data flowing in from Universalis, Saddlebag's search function works with the current up-to-date information provided. If no one with plugins has searched the Market board recently then this will be shown on the universalis page to tell how out of date their data is:
 
 <img width="628" alt="image" src="https://user-images.githubusercontent.com/17516896/221422709-4589e965-cd9b-4bb4-bc3e-ddb7fad5adc4.png">
 
-## Look up an item ingame with Dalamud Plugins to update Universalis and Saddlebag
+## 3. Look up an item ingame with Dalamud Plugins to update Universalis and Saddlebag
 
-3. You can help Universalis and Saddlebag to improve your undercut alerts by installing [Dalamud Plugins](https://goatcorp.github.io/DalamudPlugins/plugins.html) to manually search for individual items on the FFXIV Marketboard. You have now updated Universalis yourself and provided current data to Saddlebag!
+* You can help Universalis and Saddlebag to improve your undercut alerts by installing [Dalamud Plugins](https://goatcorp.github.io/DalamudPlugins/plugins.html) to manually search for individual items on the FFXIV Marketboard. You have now updated Universalis yourself and provided current data to Saddlebag!
 
-## Ignore data that's too old
+## 4. Ignore data that's too old
 
-4. If you want to just ignore any data that is too old you can add `ignore_data_after_hours` into your JSON data. Add a value for how old you want the data to be at a maximum.  
+* If you want to just ignore any data that is too old you can add `ignore_data_after_hours` into your JSON data. Add a value for how old you want the data to be at a maximum.  
 
 The example below ignores all data when the last update was over 24 hours ago.
 
 <img width="322" alt="image" src="https://user-images.githubusercontent.com/17516896/222303467-fc7809ff-e797-40b6-9dbc-c947d9e1a217.png">
 
-## Ignore specific items with old data
+## 5. Ignore specific items with old data
 
-5. If you cannot or do not want to update the data in your game manually you can ignore the false positive items with the "Filter out these items" button on the alert generator:
+* If you cannot or do not want to update the data in your game manually you can ignore the false positive items with the "Filter out these items" button on the alert generator:
 
 <img width="1028" alt="image" src="https://user-images.githubusercontent.com/17516896/221423050-ece8fcbf-40b1-4ca7-9212-d538dd9f23d2.png">
 
@@ -44,4 +44,4 @@ This will add the IDs to the `ignore_ids` list.  You can also do this manually b
 ***
 
 
-# For further unanswered questions feel free to reach out via the #bug-reporting channel via our [Discord](https://discord.com/invite/836C8wDVNq)!# 
+# For further unanswered questions feel free to reach out via the #bug-reporting channel via our [Discord](https://discord.com/invite/836C8wDVNq)!
