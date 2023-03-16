@@ -7,7 +7,8 @@ These alerts require a free trial or the `Patreon Supporter` rank.  Either join 
 
 `We are only using publicly available data. We are **NOT** relying on any in-game data services and these alerts are **TOS compliant**.`
  
-<img width="598" alt="image" src="https://user-images.githubusercontent.com/17516896/225727231-fb64e883-6f84-45ad-8b34-7648005ff4c2.png">
+
+<img width="590" alt="image" src="https://user-images.githubusercontent.com/17516896/225727554-226108e7-b7f2-443d-8118-a143c3b15b51.png">
 
 
 # Bot Commands
