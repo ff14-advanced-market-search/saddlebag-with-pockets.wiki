@@ -7,9 +7,10 @@
 ## Alert Guides:
 - [FFXIV Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version)
 - [FFXIV Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Price-Sniper-and-Item-Price-Alerts)
-- [What to do if your ffxiv undercut alerts are incorrect?](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F)
+- [What to do if your FFXIV undercut alerts are incorrect?](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F)
 - [WoW Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Discord-Undercut-Alerts) and [addon](https://www.curseforge.com/wow/addons/saddlebag-exchange)
 - [WoW Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-discord-price-sniper-and-spike-alerts)
+
 
 ## Website Guides
 
@@ -21,6 +22,7 @@ FFIXV:
 * [How to Import, Trade and Flip items on the FFXIV Marketboard using Saddlebag Exchange Import Searches](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard-using-Saddlebag-Exchange-Import-Searches)
 * [How to use FFXIV Item Data Price overviews](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade)
 * [How to trade using our FFXIV Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-FFXIV-Market-Overview)
+* [How to earn millions each day using Ultimate Gil Making Tool: Sales Qualified Leads (SQL)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Leads)
 
 WoW: 
 * [How to trade using our WoW Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-WoW-Market-Overview)
