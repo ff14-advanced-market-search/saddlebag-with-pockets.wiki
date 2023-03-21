@@ -9,6 +9,8 @@ With sale leads:
 * There is no retainer item limit to deal with.
 * Establishing good customer relations can lead to even more direct purchases in the future!
 
-We have several discord channels in the [**FFXIV Patreon** section of our discord](https://discord.gg/Pbp5xhmBJ7) separated by region and type of buyer. All you have to do is travel to the buyers server /tell to talk to the buyers and ask if they would like to buy any items our sale leads recommend. If you want more info just ask any of our devs with the `@team` rank to give you more information on how to get rich using our sale leads!
+We have several discord channels in the [**FFXIV Patreon** section of our discord](https://discord.gg/Pbp5xhmBJ7) separated by region and type of buyer. All you have to do is travel to the buyers server /tell to talk to the buyers and ask if they would like to buy any items our sale leads recommend. 
+
+If you want more info just ask any of our devs with the `@team` rank to teach you how to get rich using our leads!
 
 Join [our patreon](https://www.patreon.com/indopan) today to get access or get a one week free trial by running `/free-trial` in our [discord](https://discord.gg/Pbp5xhmBJ7)!
