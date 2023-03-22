@@ -27,9 +27,13 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
         "Generic": 0,
         "Potion": 1,
         "Elixir": 2,
+        "Flasks & Phials": 3,
         "Food & Drink": 4,
+        "Food & Drink 2": 5,
         "Bandage": 6,
-        "Other": 7
+        "Other": 7,
+        "Other 2": 8,
+        "Vantus Rune": 9
     },
     "Container": {
         "Bag": 0,
