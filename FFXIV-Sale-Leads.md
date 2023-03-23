@@ -2,6 +2,8 @@ Our ultimate gil earning tool the [FFXIV Secret Sale Leads](https://en.wikipedia
 
 Who needs retainers or the marketboard when you have customers ready and waiting for your goods, willing to spend up to and over 10,000,000 gil at a time! 
 
+How does this work? It's all based off of sale history! When a player buys certain items it means that sometimes they are also looking to buy even more!  For example if someone buys a ton of furniture they probably have a new house, they need a lot more items and they might be looking to buy your furniture!
+
 With sale leads:
 * You can sell to any buyers region wide.
 * There is no tax on direct sales.
