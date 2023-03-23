@@ -15,7 +15,7 @@ With sale leads:
 
 This is not a gil trading service and it is not a bot managed service. This is an opportunity for you to go directly up to someone in game and ask if they would like to purchase the items you have to sell.  All gil earned is made by direct trading between you and the other player.  
 
-All we do is find the buyers for you. So instead of putting up items on the marketboard and waiting for someone to buy it, we just find people who want to buy things **before they go to get them from the marketboard**.
+All we do is find the buyers for you. So instead of putting up items on the marketboard and waiting for someone to buy it, we just find people who want to buy things **before they go to get them from the marketboard**. This lets you get the sale directly instead of using the marketboard indirectly.
 
 It's all based off of sale history. When a player buys certain items it means that they may also want to buy more of that item or similar items.  For example if someone buys a ton of furniture they probably have a new house, they need a lot more to decorate and they might be looking to buy your furniture!
 
