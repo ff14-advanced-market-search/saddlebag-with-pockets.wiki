@@ -9,7 +9,7 @@ With sale leads:
 * There is no retainer item limit to deal with.
 * Establishing good customer relations can lead to even more direct purchases in the future!
 
-How does this work? It's all based off of sale history! When a player buys certain items it means that they may also want to buy more of that item or similar items!  For example if someone buys a ton of furniture they probably have a new house, they need a lot more items and they might be looking to buy your furniture!
+**How does this work?** It's all based off of sale history! When a player buys certain items it means that they may also want to buy more of that item or similar items!  For example if someone buys a ton of furniture they probably have a new house, they need a lot more items and they might be looking to buy your furniture!
 
 We have several discord channels in the [**FFXIV Patreon** section of our discord](https://discord.gg/Pbp5xhmBJ7) separated by region and type of buyer. All you have to do is travel to the buyers server /tell to talk to the buyers and ask if they would like to buy any items our sale leads recommend. 
 
