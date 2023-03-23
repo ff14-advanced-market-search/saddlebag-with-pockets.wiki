@@ -1,6 +1,6 @@
 Our ultimate gil earning tool the [FFXIV Secret Sale Leads](https://en.wikipedia.org/wiki/Lead_generation) will find buyers for you! 
 
-Who needs retainers or the marketboard when you have customers ready and waiting for your goods, willing to spends 10,000,000 gil at a time! 
+Who needs retainers or the marketboard when you have customers ready and waiting for your goods, willing to spend up to and over 10,000,000 gil at a time! 
 
 With sale leads:
 * You can sell to any buyers region wide.
