@@ -70,14 +70,16 @@ If you want to run undercut checks for more than one character on any server, da
         "server": "Famfrit",
         "add_ids": [],
         "ignore_ids": [],
-        "hq_only": false
+        "hq_only": false,
+        "ignore_data_after_hours": 720
     },
     {
         "seller_id": "mysecondid",
         "server": "Moogle",
         "add_ids": [],
         "ignore_ids": [],
-        "hq_only": false
+        "hq_only": false,
+        "ignore_data_after_hours": 720
     }
 ]
 ```
@@ -115,6 +117,43 @@ To update the data in real-time follow these steps:
 3. Once you see the listings on the market board then universalis will update.
 4. Check that universalis has your retainer and listing visible on the bottom 30 auctions by the lowest price.
 5. Our data will update shortly after that and you will get an alert if undercut.
+
+# You only want to be alerted on HQ undercuts for some items
+
+We know that for some items being undercut on an NQ item does not matter when you are selling an HQ item.
+
+The workaround is to use the `Selected Sales` option and list the hq items you care about.
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/17516896/227581130-f30e3d13-be91-49f8-a97c-fdadcc0ff0d6.png">
+
+This will give you the list of item ids for those HQ only items, 
+
+1. put that list in `ignore_ids` for the undercut json that has `"hq_only": false,` 
+2. and then leave them in the `add_ids` for the `"hq_only": true,` one with `"ignore_ids": [-1],`
+3. put them both in a list like this
+
+Then it will only alert on those specific item when its an hq undercut and all the rest of your items will alert on any undercut
+
+```
+[
+    {
+      "seller_id": "adfamyselleridadsfa",
+      "server": "Goblin",
+      "add_ids": [],
+      "ignore_ids": [37840,37842,37843,37844,37841,38929,38930,38261,38263,38264,38265,38266,38267,38268,37282,38270,38269],
+      "hq_only": false,
+      "ignore_data_after_hours": 24
+    },
+    {
+      "seller_id": "adfamyselleridadsfa",
+      "server": "Goblin",
+      "add_ids": [37840,37842,37843,37844,37841,38929,38930,38261,38263,38264,38265,38266,38267,38268,37282,38270,38269],
+      "ignore_ids": [-1],
+      "hq_only": true,
+      "ignore_data_after_hours": 24
+    }
+]
+```
 
 
 # Alternative seller id finder:
