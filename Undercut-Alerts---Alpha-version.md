@@ -122,15 +122,15 @@ To update the data in real-time follow these steps:
 
 We know that for some items being undercut on an NQ item does not matter when you are selling an HQ item.
 
-The workaround is to use the `Selected Sales` option and list the hq items you care about.
+The workaround is to use the `Selected Sales` option and list the hq items you care about. Also check the `HQ only` box.
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/17516896/227581130-f30e3d13-be91-49f8-a97c-fdadcc0ff0d6.png">
 
-This will give you the list of item ids for those HQ only items, 
+This will give you the list of item ids for those HQ only items.  Next do the following:
 
-1. put that list in `ignore_ids` for the undercut json that has `"hq_only": false,` 
-2. and then leave them in the `add_ids` for the `"hq_only": true,` one with `"ignore_ids": [-1],`
-3. put them both in a list like this
+1. Put that list in `ignore_ids` for the undercut json that has `"hq_only": false,` 
+2. And then leave them in the `add_ids` for the `"hq_only": true,` one with `"ignore_ids": [-1],`
+3. Put them both in a list like this
 
 Then it will only alert on those specific item when its an hq undercut and all the rest of your items will alert on any undercut
 
