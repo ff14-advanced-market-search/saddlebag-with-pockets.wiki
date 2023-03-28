@@ -96,6 +96,20 @@ A text box will pop up, paste in the data we created in ****step 3**** and hit `
 
 5. You will now be registered for undercuts and receive a message whenever you are undercut. The data is checked every 5 minutes to see if you are being undercut.
 
+# For more options see our advanced undercuts guide
+
+https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options
+
+# You only want to be alerted on HQ undercuts for some items
+
+See the guide on how to do this in the advanced section:
+
+https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options#you-only-want-to-be-alerted-on-hq-undercuts-for-some-items
+
+# Alternative seller id finder:
+
+https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Alternative-Seller-Id-Lookup
+
 # Additional Data
 
 There are 6 fields in the data you send to the bot:
@@ -117,13 +131,3 @@ To update the data in real-time follow these steps:
 3. Once you see the listings on the market board then universalis will update.
 4. Check that universalis has your retainer and listing visible on the bottom 30 auctions by the lowest price.
 5. Our data will update shortly after that and you will get an alert if undercut.
-
-# You only want to be alerted on HQ undercuts for some items
-
-See the guide on how to do this in the advanced section:
-
-https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options#you-only-want-to-be-alerted-on-hq-undercuts-for-some-items
-
-# Alternative seller id finder:
-
-https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Alternative-Seller-Id-Lookup
