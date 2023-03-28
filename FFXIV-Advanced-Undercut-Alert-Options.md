@@ -1,5 +1,11 @@
 You may want your undercut alerts to behave differently than normal to ignore additional items, handle HQ vs NQ differently, handle big stacks differently than your small stacks, ignore certain retainers, etc. Check out the solutions here and see if they solve the problem you have:
 
+- [You want to ignore some items that get undercut too often](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options#you-want-to-ignore-some-items-that-get-undercut-too-often)
+- [You only want to be alerted on specific items](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options#you-only-want-to-be-alerted-on-specific-items)
+- [You want to set up alerts for multiple servers](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options#you-want-to-set-up-alerts-for-multiple-servers)
+- [You only want to be alerted on HQ undercuts for some items](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options#you-only-want-to-be-alerted-on-hq-undercuts-for-some-items)
+- [I want to ignore annoying retainers](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options#i-want-to-ignore-annoying-retainers)
+
 # You want to ignore some items that get undercut too often
 
 When you deal with constant undercutters on items like crafted gear the alerts can get annoying.  You can choose to not be alerted on those at all by ignoring them.
