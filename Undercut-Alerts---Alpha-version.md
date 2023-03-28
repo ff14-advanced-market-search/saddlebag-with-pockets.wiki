@@ -122,7 +122,7 @@ To update the data in real-time follow these steps:
 
 We know that for some items being undercut on an NQ item does not matter when you are selling an HQ item.
 
-The workaround is to use the `Selected Sales` option and list the hq items you care about. Also check the `HQ only` box.
+The workaround is to use the `Selected Sales` option and make a list of all the HQ items you care about. Also check the `HQ only` box.
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/17516896/227581130-f30e3d13-be91-49f8-a97c-fdadcc0ff0d6.png">
 
