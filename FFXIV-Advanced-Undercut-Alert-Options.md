@@ -6,8 +6,7 @@ When you deal with constant undercutters on items like crafted gear the alerts c
 
 1. On the undercut screen click `Filter out these items`
 
-<img width="282" alt="Screen Shot 2023-03-28 at 10 02 33 AM" src="https://user-images.githubusercontent.com/17516896/228263374-d76671df-f4bf-4743-97fc-f6c9a80b9bc4.png">
-
+![image](https://user-images.githubusercontent.com/17516896/228265500-90b11641-5466-4bb7-85d3-25d4d8996a04.png)
 
 2. Search for each item you want to ignore by name and select them from the dropdown
 
@@ -18,6 +17,19 @@ When you deal with constant undercutters on items like crafted gear the alerts c
 ![image](https://user-images.githubusercontent.com/17516896/228261592-accd6582-5891-4e97-8cea-12bbdc5dc246.png)
 
 # You only want to be alerted on specific items
+
+1. Under `I want to be alerted on these items` click the `Selected Items` option:
+
+![image](https://user-images.githubusercontent.com/17516896/228265393-b76caf3d-0770-412d-8c48-52a33d2474a6.png)
+
+2. Add the names of the specific items you want to be alerted on 
+
+<img width="425" alt="image" src="https://user-images.githubusercontent.com/17516896/228265983-5bd8cfe2-5758-4992-8380-c249bd819d81.png">
+
+You will now see the item ids show up in the `add_ids` section:
+
+<img width="327" alt="image" src="https://user-images.githubusercontent.com/17516896/228266157-00b74dc8-076a-4fc4-8298-68f878c790a4.png">
+
 
 # You want to set up alerts for multiple servers
 
