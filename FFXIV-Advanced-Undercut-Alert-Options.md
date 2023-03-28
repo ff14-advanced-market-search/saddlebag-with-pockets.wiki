@@ -6,10 +6,7 @@ When you deal with constant undercutters on items like crafted gear the alerts c
 
 1. On the undercut screen click `Filter out these items`
 
-![image](https://user-images.githubusercontent.com/17516896/228261480-dc923f0f-96cd-42bd-b3b6-d5b77fde3556.png)
-
 <img width="282" alt="Screen Shot 2023-03-28 at 10 02 33 AM" src="https://user-images.githubusercontent.com/17516896/228263374-d76671df-f4bf-4743-97fc-f6c9a80b9bc4.png">
-
 
 
 2. Search for each item you want to ignore by name and select them from the dropdown
