@@ -96,3 +96,22 @@ Then it will only alert on those specific item when its an hq undercut and all t
     }
 ]
 ```
+
+# I want to ignore annoying retainers
+
+For high competition items you may want to ignore that retainer to limit alerts or ignore someone elses retainer if they keep undercutting you and you are sick of it.
+
+All you have to do is add the `"ignore_retainers"` list and then add the names of all retainers you hate in there:
+
+```
+{
+      "seller_id": "adfasdfasdfasdfa",
+      "server": "Zodiark",
+      "add_ids": [],
+      "ignore_ids": [],
+      "hq_only": false,
+      "ignore_data_after_hours": 720,
+      "ignore_undercuts_with_quantity_over": 9999,
+      "ignore_retainers": ["Myannoyingretainer", "Anotherannoyingone"]
+}
+```
