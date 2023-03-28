@@ -1,5 +1,51 @@
 You may want your undercut alerts to behave differently than normal to ignore additional items, handle HQ vs NQ differently, handle big stacks differently than your small stacks, ignore certain retainers, etc. Check out the solutions here and see if they solve the problem you have:
 
+# You want to ignore some items that get undercut too often
+
+When you deal with constant undercutters on items like crafted gear the alerts can get annoying.  You can choose to not be alerted on those at all by ignoring them.
+
+1. On the undercut screen click `Filter out these items`
+
+![image](https://user-images.githubusercontent.com/17516896/228261480-dc923f0f-96cd-42bd-b3b6-d5b77fde3556.png)
+
+2. Search for each item you want to ignore by name and select them from the dropdown
+
+![image](https://user-images.githubusercontent.com/17516896/228261531-7e4bbbce-6459-4b55-91ae-23f164e0f338.png)
+
+3. You will then see the item ids show up under the `ignore_ids` section of the json and you will no longer be alerted on those items
+
+![image](https://user-images.githubusercontent.com/17516896/228261592-accd6582-5891-4e97-8cea-12bbdc5dc246.png)
+
+# You only want to be alerted on specific items
+
+# You want to set up alerts for multiple servers
+
+If you are a `Fancy Patreon` or `Elite Patreon` you can get alerts for multiple servers. 
+
+1. use the [undercut alert info generator](https://saddlebagexchange.com/undercut) for each server you sell on. 
+2. After just add all of your json blobs into the list. Note that you will have one `seller_id` for all retainers across all characters in that entire server:
+
+```
+[
+    {
+        "seller_id": "myfirstid",
+        "server": "Famfrit",
+        "add_ids": [],
+        "ignore_ids": [],
+        "hq_only": false,
+        "ignore_data_after_hours": 720
+    },
+    {
+        "seller_id": "mysecondid",
+        "server": "Moogle",
+        "add_ids": [],
+        "ignore_ids": [],
+        "hq_only": false,
+        "ignore_data_after_hours": 720
+    }
+]
+```
+
 
 # You only want to be alerted on HQ undercuts for some items
 
