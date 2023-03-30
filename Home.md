@@ -20,6 +20,8 @@
 * [Jolsn's Saddlebag Overview](https://www.youtube.com/watch?v=j9BJBl9I0w0)
 
 FFIXV:
+
+* [How-to-travel-to-any-datacenter-in-your-region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-any-datacenter-in-your-region)
 * [A general FFXIV guide on how to Import, Trade and Flip items on the FFXIV Marketboard](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-general-guide-on-how-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard)
 * [How to Import, Trade and Flip items on the FFXIV Marketboard using Saddlebag Exchange Import Searches](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard-using-Saddlebag-Exchange-Import-Searches)
 * [How to use FFXIV Item Data Price overviews](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade)
