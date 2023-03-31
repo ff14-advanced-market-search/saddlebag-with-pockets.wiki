@@ -2,7 +2,7 @@ You can get started today earning tons of gil with the least amount of effort po
 
 Here's where to start out:
 
-# 1. Use the Reselling Search
+# 1. Use the Reselling Search and Market Overview to find items to buy
 
 Go to the [Reselling Searches](https://saddlebagexchange.com/queries) and find some items to trade!  These will find the most profitable items you can buy from other servers or buy from vendors to sell on your marketboard.  Then you put them up and profit! You should diversify and fill out all 40 of your retainer slots with different items, the more diversity the more opportunities for profit.
 
