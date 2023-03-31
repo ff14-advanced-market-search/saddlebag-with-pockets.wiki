@@ -1,4 +1,4 @@
-Our [Market overview](https://saddlebagexchange.com/ffxiv/marketshare/queries) will show you the best items to sell on the marketboard from a number of different categories! Here you will see the best items to sell on the market board from a range of numbers to different categories! Here is where you can view items that earn the most gil, increasing in price the most, fastest selling, the most purchased, highest quality sold, and the highest average/median/minimum prices!
+Our [Market overview](https://saddlebagexchange.com/ffxiv/marketshare/queries) will show you the top 200 best items to sell on the marketboard from a number of different categories! Here you will see the best items to sell on the market board from a range of numbers to different categories! Here is where you can view items that earn the most gil, increasing in price the most, fastest selling, the most purchased, highest quality sold, and the highest average/median/minimum prices!
 
 ![image](https://user-images.githubusercontent.com/17516896/225352949-d52f8a1e-fd08-4f51-aa1a-8df282bb38e4.png)
 
