@@ -20,8 +20,8 @@ The out of stock items have unlimited profit potential so you may want to go wit
 # 3. How to price your items?
 
 The simple answer is:
-- If your items are not out of stock you will probably want to sell 1 gil under the lowest listing. 
-- If it is out of stock about 70,000 tends to do the best. 
+- If someone else is already selling an item you're interested in then sell 1 gil lower than their price.
+- If it is out of stock then selling for about 70,000 tends to do the best. 
 
 The better answer is to use our [Item-Data](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade), we have a full guide on this if you are interested. When you click that `Item-Data` link you will see our statistics on that item. 
  
