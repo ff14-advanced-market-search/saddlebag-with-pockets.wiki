@@ -49,5 +49,5 @@ The more you undercut, the more you sell and the more gil you earn. So it is bet
 
 # 5. Profit
 
-Thats it pretty simple. Start dreaming of that Large Mansion of your dreams!
+Thats it pretty simple. Start dreaming of that Large Mansion plot!
 
