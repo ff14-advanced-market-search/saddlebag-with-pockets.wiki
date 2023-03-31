@@ -24,14 +24,14 @@ The simple answer is:
 - If it is out of stock then selling for about 70,000 tends to do the best. 
 
 The better answer is to use our [Item-Data](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade), we have a full guide on this if you are interested. When you click that `Item-Data` link you will see our statistics on that item. 
- 
-![image](https://user-images.githubusercontent.com/17516896/229248911-4ebe4e57-3b8b-4466-b989-50128f30a22e.png)
 
 This will show you the average sale price for the item region wide and a distribution of all recent sale prices. When the item is out of stock or priced ridiculously high, you should sell it for the highest number you see on that list!
 
-![image](https://user-images.githubusercontent.com/17516896/229249092-d086806e-96fd-42fd-933b-2e32f7562167.png)
-
 Here we can see the `Oriental Partition` has sold for as high as 100k so you should probably put it up that high to start!
+ 
+![image](https://user-images.githubusercontent.com/17516896/229248911-4ebe4e57-3b8b-4466-b989-50128f30a22e.png)
+
+![image](https://user-images.githubusercontent.com/17516896/229249092-d086806e-96fd-42fd-933b-2e32f7562167.png)
 
 # 4. Monitoring your undercuts and keeping tabs on your items.
 
