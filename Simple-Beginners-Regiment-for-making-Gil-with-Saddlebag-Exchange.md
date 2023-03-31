@@ -51,17 +51,3 @@ The more you undercut, the more you sell and the more gil you earn. So it is bet
 
 Thats it pretty simple. Start dreaming of that Large Mansion of your dreams!
 
-# 6. Try out our other tools and read up on our guides. 
-
-After a tough 5 minutes of server hopping and vendor shopping you should take that extra time and read up on [our other guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki) to learn more tricks and tips to using the website. 
-
-When you learn which specific items sell really well on your server you should set up [Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-discord-price-sniper-and-spike-alerts) to tell you when to snipe up a good deal on other servers and when prices get really high on your own server. 
-
-There is also a channel for the `Experimental Price Sniper` which finds great deals on all items based on the discount vs the median price:
-
-<img width="644" alt="image" src="https://user-images.githubusercontent.com/17516896/229251448-c09f043f-cff4-46ed-893a-6cd9fb8cb82f.png">
-
-# 7. Take your sales game and gil making to the next level with our Secret Sales-Qualified Leads!
-
-If you really want to earn big and fast then look into our [Secret Sales-Qualified Leads](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Leads).  You are going to have to hop in [our discord](https://discord.gg/VdJHJQ53) and ask about this one as we like to keep it a bit secret, but with our sales leads you don't even need the marketboard to earn big!
-
