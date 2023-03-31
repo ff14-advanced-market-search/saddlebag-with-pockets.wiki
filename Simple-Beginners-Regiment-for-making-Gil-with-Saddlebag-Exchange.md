@@ -8,14 +8,18 @@ Go to the [Reselling Searches](https://saddlebagexchange.com/queries) and find s
 
 The best to start out with are:
 
-- The out of stock searches for [HQ Out of Stock](https://saddlebagexchange.com/queries/full-scan?hours=168&salesAmount=2&ROI=99&minimumProfitAmount=100&pricePerUnit=100&filters=1,2,3,4,7&hQChecked=true&outOfStockChecked=true) and [NQ Out of Stock](https://saddlebagexchange.com/queries/full-scan?salesAmount=2&hours=168&ROI=99&minimumProfitAmount=100&pricePerUnit=100&filters=7,54&includeVendorChecked=true&outOfStockChecked=true).  No one else is selling these so you can sell them for any price you want and you can find many cheap options for under 1000 gil.
+- The out of stock searches for [HQ Out of Stock](https://saddlebagexchange.com/queries/full-scan?hours=168&salesAmount=2&ROI=99&minimumProfitAmount=100&pricePerUnit=100&filters=1,2,3,4,7&hQChecked=true&outOfStockChecked=true) and [NQ Out of Stock](https://saddlebagexchange.com/queries/full-scan?salesAmount=2&hours=168&ROI=99&minimumProfitAmount=100&pricePerUnit=100&filters=7,54&includeVendorChecked=true&outOfStockChecked=true).  No one else is selling these so you can sell them for any price you want and you can find many cheap options for under 1000 gil. You can even get started just with the gil you earn from quests leveling up to level 20 when you first access your retainers.
 - If you have a bit of gil to invest at the start try the [Olivias Medium Furniture Sell](https://saddlebagexchange.com/queries/full-scan?hours=168&salesAmount=2&ROI=25&minimumStackSize=1&minimumProfitAmount=75000&pricePerUnit=30000&filters=56,65,66,67,68,69,70,71,72,81,82&hQChecked=false&includeVendorChecked=true&outOfStockChecked=true&regionWideChecked=true) or [Olivias Medium Consumable Collectibles Sell](https://saddlebagexchange.com/queries/full-scan?hours=168&salesAmount=2&ROI=25&minimumStackSize=1&minimumProfitAmount=75000&pricePerUnit=30000&filters=75,80,90&hQChecked=false&includeVendorChecked=true&outOfStockChecked=true&regionWideChecked=true). These can cost a bit more to get started but the margins are very good!
+- If you want to be very lazy then you don't even have to server hop and you can use the [NPC Vendor Search](https://saddlebagexchange.com/queries/full-scan?hours=48&salesAmount=5&ROI=50&minimumStackSize=1&minimumProfitAmount=1000&pricePerUnit=1000&filters=-1&hQChecked=false&includeVendorChecked=true&outOfStockChecked=true) to find the best items to sell that you can get from vendors.
+- If you have a lot of gil to invest, you can also use our Market Overview tool.  The [Highest Price Increases (Weekly)](https://saddlebagexchange.com/ffxiv/marketshare?timePeriod=168&salesAmount=3&averagePrice=10000&filters=0&sortBy=percentChange) will find which items actually earned the most gil and are either out of stock or are priced so high they might as well be out of stock!
 
 # 2. How to Pick items from these lists?
 
 You will then need to decide what to sell.  Either pick the lowest priced options for low risk, fast sale rates for more sales or highest profit margins for the largest profit.  You will get a feel for what items are best as you go along, but its good to start off with high profit margins. 
 
 The out of stock items have unlimited profit potential so you may want to go with the lowest priced and fastest selling options there. 
+
+Once you decide what you want to sell go server hopping and vendor shopping to get your items from the lowest sources. When server hopping make sure you check the marketboard prices before buying anything as sometimes the Universalis data we rely on can be a bit out of date.
 
 # 3. How to price your items?
 
@@ -39,6 +43,10 @@ Some of your items will easily sell and have next to no competition.  When that 
 
 The best way to do this is to setup our [Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version).  Whenever our discord bot finds that you have been undercut and sends you a message just hop on and update your prices to be 1 gil less than the new competitors listings.
 
+If you want to be lazy can also just hop on once a day to update listing prices and find new items to fill out your retainer slots.
+
+The more you undercut, the more you sell and the more gil you earn. So it is better to pay attention to these and use undercut alerts.
+
 # 5. Profit
 
-Start dreaming of that Large Mansion of your dreams!
+Thats it pretty simple. Start dreaming of that Large Mansion of your dreams!
