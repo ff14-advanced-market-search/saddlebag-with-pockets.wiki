@@ -15,7 +15,13 @@ The best to start out with are:
 
 # 2. How to Pick items from these lists?
 
-You will then need to decide what to sell.  Either pick the lowest priced options for low risk, fast sale rates for more sales or highest profit margins for the largest profit.  You will get a feel for what items are best as you go along, but its good to start off with high profit margins. 
+You will then need to decide what to sell.  Either pick:
+
+- The lowest priced options for low risk.
+- Fast sale rates for more sales 
+- Or highest profit for the largest gil earned per sale.  A high ROI is also good.
+
+You will get a feel for what items are best as you go along, but it's good to start off with high profit margins. 
 
 The out of stock items have unlimited profit potential so you may want to go with the lowest priced and fastest selling options there. 
 
