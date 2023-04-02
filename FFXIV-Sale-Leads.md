@@ -19,6 +19,10 @@ All we do is find the buyers for you. So instead of putting up items on the mark
 
 It's all based off of sale history. When a player buys certain items it means that they may also want to buy more of that item or similar items.  For example if someone buys a ton of furniture they probably have a new house, they need a lot more to decorate and they might be looking to buy your furniture!
 
+# Easy Mode
+
+The easy way to do this is when our leads find a buyer. Travel to their server do a /tell and ask them if they need more of the items they just bought.  Often they will buy a ton more off you :)
+
 # Where to find the sale leads?
 
 We have several discord channels in the [**FFXIV Patreon** section of our discord](https://discord.gg/Pbp5xhmBJ7) separated by region and type of buyer. All you have to do is travel to the buyers server /tell to talk to the buyers and ask if they would like to buy any items our sale leads recommend. 
