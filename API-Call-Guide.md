@@ -104,27 +104,6 @@ api post body
   }
 ```
 
-### price check
-
-http://api.saddlebagexchange.com/api/pricecheck
-
-```json
-{
-    "home_server": "Famfrit",
-    "user_auctions": [
-        {"itemID": 4745, "price": 100, "desired_state": "above", "hq": false},
-        {"itemID": 4745, "price": 1000, "desired_state": "below", "hq": true},
-        {"itemID": 4745, "price": 100, "desired_state": "above", "hq": true},
-
-        {"itemID": 4097, "price": 100, "desired_state": "above", "hq": false},
-        {"itemID": 4097, "price": 100, "desired_state": "below", "hq": false},
-        {"itemID": 2, "price": 1000, "desired_state": "below", "hq": true},
-        {"itemID": 2, "price": 1000, "desired_state": "below", "hq": false},
-        {"itemID": 30406, "price": 1000, "desired_state": "below", "hq": false}
-    ]
-}
-```
-
 ### ffxiv market share
 
 http://api.saddlebagexchange.com/api/ffxivmarketshare/
