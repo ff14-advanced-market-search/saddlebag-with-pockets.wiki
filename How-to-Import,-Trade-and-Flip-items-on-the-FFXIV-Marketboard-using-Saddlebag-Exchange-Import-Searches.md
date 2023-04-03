@@ -1,4 +1,4 @@
-# How to Import, Trade and Flip items on the FFXIV Marketboard using Saddlebag Exchange Import Searches
+# How to Import, Trade and Flip items on the FFXIV Marketboard using Saddlebag Exchange Reselling Searches
 
 Let's say you want to earn gil by flipping vendor items or trading items server to server.
 
