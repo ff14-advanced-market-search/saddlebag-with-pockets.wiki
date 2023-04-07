@@ -120,6 +120,8 @@ http://api.saddlebagexchange.com/api/ffxivmarketshare/
 
 ### Allagan Tools data parsing
 
+http://api.saddlebagexchange.com/api/parseallagan
+
 ```
 {
     "server": "Famfrit",
