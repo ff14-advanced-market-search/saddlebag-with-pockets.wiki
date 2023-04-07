@@ -117,3 +117,12 @@ http://api.saddlebagexchange.com/api/ffxivmarketshare/
     "filters": [0]
 }
 ```
+
+### Allagan Tools data parsing
+
+```
+{
+    "server": "Famfrit",
+    "allagan_json_data": $DATA_COPIED_FROM_ALLAGAN_TOOLS
+}
+```
