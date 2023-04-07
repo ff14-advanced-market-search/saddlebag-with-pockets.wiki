@@ -122,7 +122,7 @@ http://api.saddlebagexchange.com/api/ffxivmarketshare/
 
 http://api.saddlebagexchange.com/api/parseallagan
 
-```
+```json
 {
     "server": "Famfrit",
     "allagan_json_data": $DATA_COPIED_FROM_ALLAGAN_TOOLS
