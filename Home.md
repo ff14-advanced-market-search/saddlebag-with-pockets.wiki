@@ -9,8 +9,13 @@
 - [FFXIV Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Price-Sniper-and-Item-Price-Alerts)
 - [What to do if your FFXIV undercut alerts are incorrect?](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F)
 - [FFXIV-Advanced-Undercut-Alert-Options](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options)
+- [FFXIV-Experimental-Discount-Price-Sniper](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Experimental-Discount-Price-Sniper)
+
+
+## WoW Alert Guides
 - [WoW Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Discord-Undercut-Alerts) and [addon](https://www.curseforge.com/wow/addons/saddlebag-exchange)
 - [WoW Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-discord-price-sniper-and-spike-alerts)
+
 
 
 ## Website Guides
