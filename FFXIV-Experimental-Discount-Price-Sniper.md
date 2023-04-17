@@ -1,4 +1,4 @@
-Our Experimental Discount Price Sniper find amazing deals and discounts which are streamed to a Patreon only discord channel.
+Our Experimental Discount Price Sniper find amazing deals and discounts which are streamed to a discord channel for [Fancy Patreons and higher tiers.](https://www.patreon.com/indopan)
 
 We use a customized formula to find amazing deals and discounts on valuable fast moving items:
 
