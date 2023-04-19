@@ -12,7 +12,7 @@ This tool will do the following:
 Quicklinks:
 - [How to use the Allgan Data import](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis#how-to-use-the-allgan-data-import)
 - [How to update items for "out of date data"](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis/#out-of-date-data)
-- [How to get json data for sale and undercut alerts]()
+- [How to get json data for sale and undercut alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis#sale-and-undercut-alert-json-data)
 
 ## How to use the Allgan Data import
 
@@ -59,4 +59,16 @@ After you do this and all items are up to date then the list will be empty and y
 
 
 ## Sale and Undercut alert json data
+
+If you click the copy to clipboard buttons for the undercut or sale alerts you will get data similar to the following to be used in our discord with slash commands.
+
+Sale alert (use with `/ff sale-register`):
+```
+{"item_ids":[21826,20744,35562,2731,7148,3023,35984,29682,7986,39378,2642,6460,4311,35573,6459,2236,30813,39391],"seller_id":"aadsadadsadfasdff9f07997a44d358411d504793e915d9","server":"Famfrit"}
+```
+
+Undercut alert (use with `/ff undercut-register`):
+```
+{"add_ids":[],"hq_only":false,"ignore_data_after_hours":720,"ignore_ids":[],"ignore_undercuts_with_quantity_over":9999,"seller_id":"aadsadadsadfasdff9f07997a44d358411d504793e915d9","server":"Famfrit"}
+```
 
