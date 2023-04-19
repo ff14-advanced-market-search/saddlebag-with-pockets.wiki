@@ -10,6 +10,8 @@
 - [What to do if your FFXIV undercut alerts are incorrect?](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F)
 - [FFXIV-Advanced-Undercut-Alert-Options](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options)
 - [FFXIV-Experimental-Discount-Price-Sniper](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Experimental-Discount-Price-Sniper)
+- [Allagan-Tools-Inventory-Analysis](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis)
+- [FFXIV Sale Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis/#sale-and-undercut-alert-json-data)
 
 
 ## WoW Alert Guides
