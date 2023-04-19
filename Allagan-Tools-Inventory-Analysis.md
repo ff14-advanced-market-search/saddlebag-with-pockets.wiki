@@ -9,4 +9,23 @@ This tool will do the following:
 3. Adds a 2nd method of generating json for undercut alerts (we still recommend [the original method](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version) for more [advanced filtering](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options))
 4. Shows you what items are out of date on universalis, that you should update before leaving the marketboard.
 
+## How to use the Allgan Data import
+
+1. Make sure you have Dalamund Plugins and Allagan tools installed
+
+![image](https://user-images.githubusercontent.com/17516896/233134089-43ac28d4-a66a-45b1-a82c-73fc504e658f.png)
+
+2. Open the allagan tools inventory tab with the command `/allagantools` and then click the `Copy JSON to clipboard` button
+
+![FINAL FANTASY XIV 4_19_2023 12_04_06 PM (2)](https://user-images.githubusercontent.com/17516896/233134552-651fea3d-c343-4e1f-8d84-f6ba162ca07f.png)
+
+3. Make sure your server is set in the website settings, go to https://saddlebagexchange.com/allagan-data, then paste in the json data from Allagan Tools and hit search:
+
+![image](https://user-images.githubusercontent.com/17516896/233134974-3bbe02e9-2135-4063-a0e4-e1ada8350121.png)
+
+4. Review the report fields
+
+![image](https://user-images.githubusercontent.com/17516896/233135238-f4cd7412-5ae2-4f6b-97de-faa28c179ee7.png)
+
+
 ## In Bags Report
