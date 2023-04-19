@@ -9,6 +9,11 @@ This tool will do the following:
 3. Adds a 2nd method of generating json for undercut alerts (we still recommend [the original method](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version) for more [advanced filtering](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options))
 4. Shows you what items are out of date on universalis, that you should update before leaving the marketboard.
 
+Quicklinks:
+- [How to use the Allgan Data import](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis#how-to-use-the-allgan-data-import)
+- [How to update items for "out of date data"](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis/#out-of-date-data)
+- [How to get json data for sale and undercut alerts]()
+
 ## How to use the Allgan Data import
 
 1. Make sure you have Dalamund Plugins and Allagan tools installed
@@ -52,4 +57,6 @@ After you do this and all items are up to date then the list will be empty and y
 
 ![image](https://user-images.githubusercontent.com/17516896/233136947-d1dea61e-1570-4869-a508-e87a59787b5b.png)
 
+
+## Sale and Undercut alert json data
 
