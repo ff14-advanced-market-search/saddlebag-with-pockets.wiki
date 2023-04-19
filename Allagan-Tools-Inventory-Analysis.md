@@ -29,3 +29,13 @@ This tool will do the following:
 
 
 ## In Bags Report
+
+The in bags report is very simple it shows you the most valuable items sitting in your inventory you may have forgotten about.  These are very good items to list on the marketboard:
+
+![image](https://user-images.githubusercontent.com/17516896/233135654-297610a4-ed5f-4840-97f2-bd373f106aa2.png)
+
+
+## Sale 
+
+![image](https://user-images.githubusercontent.com/17516896/233136282-47e399f3-db11-4d30-a16e-3e23a62a1d19.png)
+
