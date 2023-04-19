@@ -34,8 +34,22 @@ The in bags report is very simple it shows you the most valuable items sitting i
 
 ![image](https://user-images.githubusercontent.com/17516896/233135654-297610a4-ed5f-4840-97f2-bd373f106aa2.png)
 
+## Out of Date Data
 
-## Sale 
+When an item shows up in the `Out of date` lists for undercuts or sale alerts, it means that universalis does not see the data we need for our alerts. This could also mean that you are already undercut or have already sold these items.
+
+![image](https://user-images.githubusercontent.com/17516896/233136822-c8b9b4fb-a86e-4dfd-8e40-9f344bc6c5bd.png)
+
+To update this you just need to go to the marketboard (while Dalamund Plugins is running) and view the listings for any items that show up in our lists:
 
 ![image](https://user-images.githubusercontent.com/17516896/233136282-47e399f3-db11-4d30-a16e-3e23a62a1d19.png)
+
+To make this easier I recommend adding all items you are selling to your favorites list so you can click through them instead of pasting the names into your marketboard search:
+
+![image](https://user-images.githubusercontent.com/17516896/233137655-d813b06c-a1a5-484b-a449-054b7d5a9eed.png)
+
+After you do this and all items are up to date then the list will be empty and you are ready to use the sale alerts and undercut alerts:
+
+![image](https://user-images.githubusercontent.com/17516896/233136947-d1dea61e-1570-4869-a508-e87a59787b5b.png)
+
 
