@@ -17,9 +17,12 @@ Quicklinks:
 
 ## How to use the Allgan Data import
 
-1. Make sure you have Dalamund Plugins and Allagan tools installed
+1. Make sure you have Dalamund Plugins and Allagan tools installed and that you have the following columns enabled.
 
 ![image](https://user-images.githubusercontent.com/17516896/233134089-43ac28d4-a66a-45b1-a82c-73fc504e658f.png)
+
+![image](https://user-images.githubusercontent.com/17516896/235263844-cb4916c5-335e-466e-84bd-04bf112f6bac.png)
+
 
 2. Open the allagan tools inventory tab with the command `/allagantools` and then click the `Copy JSON to clipboard` button
 
