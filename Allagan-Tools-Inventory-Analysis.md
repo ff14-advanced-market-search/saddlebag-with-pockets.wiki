@@ -21,6 +21,8 @@ Quicklinks:
 
 ![image](https://user-images.githubusercontent.com/17516896/233134089-43ac28d4-a66a-45b1-a82c-73fc504e658f.png)
 
+Make sure source, location, quantity and type are enabled
+
 ![image](https://user-images.githubusercontent.com/17516896/235263844-cb4916c5-335e-466e-84bd-04bf112f6bac.png)
 
 
