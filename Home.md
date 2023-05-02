@@ -17,7 +17,7 @@
 ## WoW Alert Guides
 - [WoW Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Discord-Undercut-Alerts) and [addon](https://www.curseforge.com/wow/addons/saddlebag-exchange)
 - [WoW Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-discord-price-sniper-and-spike-alerts)
-
+- [How to setup MEGA Alerts standalone blizzard api sniper](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-setup-MEGA-Alerts-standalone-blizzard-api-sniper)
 
 
 ## Website Guides
