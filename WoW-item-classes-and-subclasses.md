@@ -109,7 +109,8 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
         "Elemental": 10,
         "Other": 11,
         "Enchanting": 12,
-        "Inscription": 16
+        "Inscription": 16,
+        "Optional Reagents": 19
     },
     "Item Enhancement": {
         "Head": 0,
