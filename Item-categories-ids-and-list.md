@@ -6,6 +6,7 @@ used for our own purposes will start at 0 and then use negative numbers for new 
 -1 Items sold by vendors
 -2 'supply and provision' # https://ffxiv.gamerescape.com/wiki/Supply_and_Provisioning_Mission
 -3 'crafter quest item'  # https://ffxivgillionaire.com/crafter-class-quest-items-guide
+-4 NPC Vendor Furniture
 ```
 
 # main category id list
