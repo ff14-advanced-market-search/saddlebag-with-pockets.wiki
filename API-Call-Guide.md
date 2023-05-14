@@ -128,3 +128,14 @@ http://api.saddlebagexchange.com/api/parseallagan
     "allagan_json_data": $DATA_COPIED_FROM_ALLAGAN_TOOLS
 }
 ```
+### Self purchase 
+
+`http://api.saddlebagexchange.com/api/selfpurchase`
+
+
+```json
+{
+    "server": "Famfrit",
+    "player_name": "Aere Noctum"
+}
+```
