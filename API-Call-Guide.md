@@ -130,7 +130,7 @@ http://api.saddlebagexchange.com/api/parseallagan
 ```
 ### Self purchase 
 
-`http://api.saddlebagexchange.com/api/selfpurchase`
+http://api.saddlebagexchange.com/api/selfpurchase
 
 
 ```json
