@@ -46,6 +46,7 @@ docker run -dit \
     --env MEGA_PASSCODE=MEGA \
     --env WOW_REGION=EU \
     --env DESIRED_ITEMS='{"194641": 500000, "159840":40000}' \
+    --env DESIRED_PETS='{"3390": 2700}' \
     cohenaj194/mega-alerts
 ```
 If you want to snipe only on specific realms then add the `HOME_REALMS` env var in as a string:
@@ -60,6 +61,7 @@ docker run -dit \
     --env MEGA_PASSCODE=MEGA \
     --env WOW_REGION=EU \
     --env DESIRED_ITEMS='{"194641": 500000, "159840":40000}' \
+    --env DESIRED_PETS='{"3390": 2700}' \
     --env HOME_REALMS='["Thrall", "Silvermoon"]' \
     cohenaj194/mega-alerts
 ```
