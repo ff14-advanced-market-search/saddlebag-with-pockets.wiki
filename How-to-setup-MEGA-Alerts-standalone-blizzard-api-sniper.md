@@ -15,18 +15,31 @@
 docker pull cohenaj194/mega-alerts
 ```
 
-5. Make a json object with the item ids and prices that you want to snipe for!
+5a. Make a json object with the item ids and prices that you want to snipe for!
 
 * The item ids for items you want to snipe are as the keys
 * and set the price in gold for each item as the value
 
-For example the following looks for [item id 194641 (which is the elemental lariat)](https://oribos.exchange/#us-thrall/194641) for under 500k and another item for under 40k.
+For example the following looks for [item id 194641 (which is the elemental lariat)](https://undermine.exchange/#us-thrall/194641) for under 500k and another item for under 40k.
 
 ```
 {"194641": 500000, "159840":40000}
 ```
 
-You can find that id at the end of the oribos exchange link for the item https://oribos.exchange/#us-thrall/194641 or if you look it up on wowhead the url also has the item id https://www.wowhead.com/item=194641/design-elemental-lariat
+You can find that id at the end of the undermine exchange link for the item https://undermine.exchange/#us-thrall/194641 or if you look it up on wowhead the url also has the item id https://www.wowhead.com/item=194641/design-elemental-lariat
+
+5b. Make a json object with the pet ids and prices that you want to snipe for!
+
+* The pet ids for items you want to snipe are as the keys
+* and set the price in gold for each item as the value
+
+For example the following looks for [pet species id 3390 (which is the Sophic Amalgamation)](https://undermine.exchange/#us-suramar/82800-3390) for under 3K.
+
+```
+{"3390": 3000}
+```
+
+You can find that id at the end of the undermine exchange link for the item next to `82800` (which is the item id for pet cages) https://undermine.exchange/#us-suramar/82800-3390.
 
 6. If you only want to run the alerts on specific realms then make a json list of all the realm names and put it in a string:
 ```
