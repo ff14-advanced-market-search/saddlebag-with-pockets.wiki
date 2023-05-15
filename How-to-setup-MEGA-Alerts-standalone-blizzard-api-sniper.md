@@ -91,7 +91,7 @@ Note on the env vars:
 
 <img width="1297" alt="image" src="https://user-images.githubusercontent.com/17516896/224506498-d385e177-4fd0-41fc-ae80-78e77b2e0c7b.png">
 
-For the env vars set all the env vars you see in the `--env` lines in step 7 and then click run:
+For the env vars set all the env vars you see in the `--env` lines in step 8 and then click run:
 
 <img width="539" alt="image" src="https://user-images.githubusercontent.com/17516896/224507016-4195f8c2-f55e-44b7-b7f4-991ffdf38d35.png">
 
