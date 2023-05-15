@@ -83,6 +83,24 @@ docker run -dit \
     cohenaj194/mega-alerts
 ```
 
+If you want to have the alerts trigger all realms at several specific minutes then add them into a list for the env var `EXTRA_ALERTS`, the following triggers all realms for the region at 15 and 45 minutes past the hour:
+
+```
+docker run -dit \
+    --name wow-test \
+    --env WEBHOOK_URL=$WEBHOOK_URL \
+    --env WOW_CLIENT_ID=$WOW_CLIENT_ID \
+    --env WOW_CLIENT_SECRET=$WOW_CLIENT_SECRET \
+    --env DATA_SET=MEGA \
+    --env MEGA_PASSCODE=MEGA \
+    --env WOW_REGION=EU \
+    --env DESIRED_ITEMS='{"194641": 500000, "159840":40000}' \
+    --env DESIRED_PETS='{"3390": 2700}' \
+    --env HOME_REALMS='["Thrall", "Silvermoon"]' \
+    --env EXTRA_ALERTS='[15, 45]' \
+    cohenaj194/mega-alerts
+```
+
 Note on the env vars:
 * for `WOW_REGION` you must choose `EU` or `NA`
 * `DATA_SET` and `MEGA_PASSCODE` always just need `MEGA` in as the value
