@@ -52,6 +52,8 @@ You can find that id at the end of the undermine exchange link for the item next
 
 ## 8. Run the docker container (go to 9. if you are running it with docker desktop) with the following env vars.
 
+Make sure to set `WOW_REGION` with either `EU` or `NA`
+
 If you want to snipe across all realms then do not add the `HOME_REALMS` env var.
 ```
 docker run -dit \
@@ -60,7 +62,6 @@ docker run -dit \
     --env WOW_CLIENT_ID=$WOW_CLIENT_ID \
     --env WOW_CLIENT_SECRET=$WOW_CLIENT_SECRET \
     --env DATA_SET=MEGA \
-    --env MEGA_PASSCODE=MEGA \
     --env WOW_REGION=EU \
     --env DESIRED_ITEMS='{"194641": 500000, "159840":40000}' \
     --env DESIRED_PETS='{"3390": 2700}' \
@@ -75,7 +76,6 @@ docker run -dit \
     --env WOW_CLIENT_ID=$WOW_CLIENT_ID \
     --env WOW_CLIENT_SECRET=$WOW_CLIENT_SECRET \
     --env DATA_SET=MEGA \
-    --env MEGA_PASSCODE=MEGA \
     --env WOW_REGION=EU \
     --env DESIRED_ITEMS='{"194641": 500000, "159840":40000}' \
     --env DESIRED_PETS='{"3390": 2700}' \
@@ -83,7 +83,7 @@ docker run -dit \
     cohenaj194/mega-alerts
 ```
 
-If you want to have the alerts trigger all realms at several specific minutes then add them into a list for the env var `EXTRA_ALERTS`, the following triggers all realms for the region at 15 and 45 minutes past the hour:
+If you want to have the alerts trigger on all of your desired realms at several specific minutes (or all realms in the region if `HOME_REALMS` is not set) then add them into a list for the env var `EXTRA_ALERTS`, the following triggers all realms for the region at 15 and 45 minutes past the hour:
 
 ```
 docker run -dit \
@@ -92,7 +92,6 @@ docker run -dit \
     --env WOW_CLIENT_ID=$WOW_CLIENT_ID \
     --env WOW_CLIENT_SECRET=$WOW_CLIENT_SECRET \
     --env DATA_SET=MEGA \
-    --env MEGA_PASSCODE=MEGA \
     --env WOW_REGION=EU \
     --env DESIRED_ITEMS='{"194641": 500000, "159840":40000}' \
     --env DESIRED_PETS='{"3390": 2700}' \
@@ -100,10 +99,6 @@ docker run -dit \
     --env EXTRA_ALERTS='[15, 45]' \
     cohenaj194/mega-alerts
 ```
-
-Note on the env vars:
-* for `WOW_REGION` you must choose `EU` or `NA`
-* `DATA_SET` and `MEGA_PASSCODE` always just need `MEGA` in as the value
 
 ## 9. In docker desktop download the image and run it 
 
