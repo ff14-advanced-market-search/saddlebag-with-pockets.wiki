@@ -83,7 +83,7 @@ docker run -dit \
     cohenaj194/mega-alerts
 ```
 
-If you want to have the alerts trigger on all of your desired realms at several specific minutes (or all realms in the region if `HOME_REALMS` is not set) then add them into a list for the env var `EXTRA_ALERTS`, the following triggers all realms for the region at 15 and 45 minutes past the hour:
+If you want to have the alerts trigger on all of your desired realms at several specific minutes (or all realms in the region if `HOME_REALMS` is not set) then add them into a list for the env var `EXTRA_ALERTS`. The following triggers on the selected realms for the region at 15 and 45 minutes past the hour:
 
 ```
 docker run -dit \
