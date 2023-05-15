@@ -50,7 +50,7 @@ You can find that id at the end of the undermine exchange link for the item next
 '["Thrall", "Silvermoon"]'
 ```
 
-## 8. Run the docker container (go to 8. if you are running it with docker desktop) with the following env vars.
+## 8. Run the docker container (go to 9. if you are running it with docker desktop) with the following env vars.
 
 If you want to snipe across all realms then do not add the `HOME_REALMS` env var.
 ```
