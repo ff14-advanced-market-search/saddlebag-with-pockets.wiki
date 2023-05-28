@@ -68,8 +68,22 @@ http://api.saddlebagexchange.com/api/wow/single
 
 http://api.saddlebagexchange.com/api/wow/itemnames
 
+By default this returns all dragonflight names
+
 ```json
 {}
+```
+
+You can also use it to call specific item ids:
+
+```json
+{"item_ids":[25,200000]}
+```
+
+Or return all items current and legacy:
+
+```
+{"return_all": true}
 ```
 
 ### server update times
