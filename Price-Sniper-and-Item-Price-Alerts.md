@@ -18,8 +18,11 @@ These alerts require a free trial or the `Patreon Supporter` rank.  Either join 
 * Select `above` to be alerted when the marketboard price is above your price on your home server.
 * Or pick `below` to be alerted when the marketboard price is below your price region wide.
 * If you want to only be alerted on HQ versions or all version of the item.
+* Choose the `Quantity` button if you want to be alerted on quantity instead of price.
 
 <img width="710" alt="image" src="https://user-images.githubusercontent.com/17516896/210079936-5a6a6472-b2d6-400a-89c4-2f87258e9a6e.png">
+<img width="606" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/dbd80afc-1687-4cf0-a27c-8ef2203d6adf">
+
 
 3. Click add to add this to your json data.
 
@@ -48,6 +51,11 @@ Once you have generated you alert data you can go to the discord and add this to
 - `/ff price-register` to start alerts
 - `/ff price-unregister` to stop the alerts
 - `/ff price-update` to update without stopping
+
+For quantity based alerts its the same just swap `price` with `quantity`:
+- `/ff quantity-register` to start alerts
+- `/ff quantity-unregister` to stop the alerts
+- `/ff quantity-update` to update without stopping
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/17516896/209980419-8a5b3f48-21a9-4ada-99b2-9ef406dc6114.png">
 
