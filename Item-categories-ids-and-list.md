@@ -8,6 +8,7 @@ used for our own purposes will start at 0 and then use negative numbers for new 
 -3 'crafter quest item'  # https://ffxivgillionaire.com/crafter-class-quest-items-guide
 -4 NPC Vendor Furniture
 -5 Current Crafted Gear (used to exclude it from glamor searches)
+-6 Gil Laundering Items (exclude from most searches as they results are always false)
 ```
 
 # main category id list
