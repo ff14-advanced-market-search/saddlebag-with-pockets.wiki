@@ -1,8 +1,16 @@
 # Index
 
-* [Alert Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#alert-guides)
 * [Website Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#website-guides)
+* [Alert Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#alert-guides)
+* [Game Specific Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#game-guides)
 * [Other Wiki's and Dev Stuff](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#other-wikis-and-dev-stuff)
+
+## Website Guides
+
+* [How to set your home server in FFXIV or WoW](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Setting-your-home-server)
+* [How to attach your discord user to your patreon user](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-attach-your-discord-user-to-your-patreon-user)
+* [Olivia's Saddlebag Tutorial](https://www.youtube.com/watch?v=IOrntvSEdyw)
+* [Jolsn's Saddlebag Overview](https://www.youtube.com/watch?v=j9BJBl9I0w0)
 
 ## Alert Guides:
 - [FFXIV Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version)
@@ -20,12 +28,7 @@
 - [How to setup MEGA Alerts standalone blizzard api sniper](https://github.com/ff14-advanced-market-search/mega-alerts#readme)
 
 
-## Website Guides
-
-* [How to set your home server in FFXIV or WoW](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Setting-your-home-server)
-* [How to attach your discord user to your patreon user](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-attach-your-discord-user-to-your-patreon-user)
-* [Olivia's Saddlebag Tutorial](https://www.youtube.com/watch?v=IOrntvSEdyw)
-* [Jolsn's Saddlebag Overview](https://www.youtube.com/watch?v=j9BJBl9I0w0)
+## Game Guides
 
 FFIXV:
 
