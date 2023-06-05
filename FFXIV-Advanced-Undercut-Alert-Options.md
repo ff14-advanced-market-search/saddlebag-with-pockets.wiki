@@ -39,7 +39,7 @@ You will now see the item ids show up in the `add_ids` section:
 
 # You want to set up alerts for multiple servers
 
-If you are a `Fancy Patreon` or `Elite Patreon` you can get alerts for multiple servers. 
+If you are a `Fancy Patreon` or higher you can get alerts for multiple servers. 
 
 1. use the [undercut alert info generator](https://saddlebagexchange.com/undercut) for each server you sell on. 
 2. After just add all of your json blobs into the list. Note that you will have one `seller_id` for all retainers across all characters in that entire server:
