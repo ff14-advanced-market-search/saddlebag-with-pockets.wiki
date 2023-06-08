@@ -1,3 +1,5 @@
+You need to attach your discord to your patreon user for access to patreon features.  This will grant the `Patreon Supporter` role and all other roles needed to run our discord commands. To do this:
+
 Go to https://www.patreon.com/settings/apps 
 
 Find the discord button 
