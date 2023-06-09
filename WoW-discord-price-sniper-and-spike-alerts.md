@@ -2,6 +2,8 @@
 
 Available to patreons and free trial members.
 
+Now with a `quantity` option to snipe based on quantity or price!
+
 <img width="560" alt="image" src="https://user-images.githubusercontent.com/17516896/211570855-8d427d1c-33b5-4734-b79f-65a746bdf7dc.png">
 
 # Setup
