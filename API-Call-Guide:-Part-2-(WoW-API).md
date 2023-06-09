@@ -181,3 +181,17 @@ http://api.saddlebagexchange.com/api/wow/legacymarket
     "sort_by": "currentMarketValue"
 }
 ```
+
+## listings
+
+get the listings info on a single item
+
+http://api.saddlebagexchange.com/api/wow/listings
+ 
+```json
+ {
+    "homeRealmId": 3678,
+    "region": "NA",
+    "itemID": 190320
+}
+```
