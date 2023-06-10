@@ -2,7 +2,7 @@
 
 Our ultimate gil earning tool the [FFXIV Secret Sale Leads](https://en.wikipedia.org/wiki/Lead_generation) will find buyers for you!
 
-Think of it as video game door to door sales.  Which might seem silly, but it is the single most profitable opportunity in all of FFXIV!
+Think of it as video game door to door sales.  Which might seem odd, but it is the single most profitable opportunity in all of FFXIV!
 
 Who needs retainers or the marketboard when you have customers ready and waiting for your goods, willing to spend up to and over 10,000,000 gil at a time! 
 
