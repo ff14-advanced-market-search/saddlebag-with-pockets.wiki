@@ -13,17 +13,19 @@ With sale leads:
 * There is no retainer item limit to deal with.
 * Establishing good customer relations can lead to even more direct purchases in the future!
 
-# How does this work?
-
-This finds opportunities for you to go directly up to someone in game and ask if they would like to purchase the items you have to sell.  All gil earned is made by direct trading between you and the other player.  This is not a gil trading service and it is not a bot managed service. 
-
-All we do is find the buyers for you. So instead of putting up items on the marketboard and waiting for someone to buy it, we just find people who want to buy things **before they go to get them from the marketboard**. This lets you get the sale directly instead of using the marketboard indirectly.
-
-It's all based off of sale history. When a player buys certain items it means that they may also want to buy more of that item or similar items.  For example if someone buys a ton of furniture they probably have a new house, they need a lot more to decorate and they might be looking to buy your furniture!
-
 # Easy Mode
 
 The easy way to do this is when our leads find a buyer. Travel to their server do a /tell and ask them if they need more of the items they just bought.  Often they will buy a ton more off you :)
+
+# Long Story: How does this work?
+
+This finds opportunities for you to go directly up to someone in game and ask if they would like to purchase the items you have to sell.  All gil earned is made by direct trading between you and the other player.  This is not a gil trading service and it is not a bot managed service. 
+
+All we do is find potential buyers for you. 
+
+Based on past purchases we can predict when players are likely to make additional purchases for similar goods.  Normally with the marketboard you would wait for the buyer to come to you. With a sale lead you are going to the buyer!
+
+For example if someone buys a ton of furniture, then they probably have a new house.  New home owners often need more items to decorate then their server can provide. Which means they might be looking to buy your furniture!
 
 # Where to find the sale leads?
 
