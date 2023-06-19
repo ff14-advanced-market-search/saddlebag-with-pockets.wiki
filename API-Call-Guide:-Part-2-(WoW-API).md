@@ -214,7 +214,7 @@ http://api.saddlebagexchange.com/api/wow/petmarketshare
 
 http://api.saddlebagexchange.com/api/wow/petservers
 
-```
+```json
 {
     "region": "NA",
     "petID": 3390,
@@ -231,7 +231,7 @@ http://api.saddlebagexchange.com/api/wow/petservers
 
 http://api.saddlebagexchange.com/api/wow/regionundercut
 
-```
+```json
 {
     "addonData": [
         {
@@ -247,21 +247,12 @@ http://api.saddlebagexchange.com/api/wow/regionundercut
             "homeRealmName": "1263",
             "region": "US",
             "user_auctions": [
-                {"itemID": 200905, "price": 16660000, "auctionID": 1223384316},
-                {"itemID": 200907, "price": 16687300, "auctionID": 1223389426},
-                {"itemID": 200469, "price": 19990100, "auctionID": 1223384582},
-                {"itemID": 200905, "price": 30000000, "auctionID": 1221721370},
-                {"itemID": 194018, "price": 17990000, "auctionID": 1223410659},
-                {"itemID": 194018, "price": 16990000, "auctionID": 1223410921},
                 {"petID": 3331 ,"price": 99990000, "auctionID": 1223413494},
-                {"itemID": 200883, "price": 17770000, "auctionID": 1223397953},
                 {"petID": 3287 ,"price": 33301000, "auctionID": 1223413626},
                 {"itemID": 194018, "price": 19990000, "auctionID": 1223413298},
                 {"itemID": 194057, "price": 22220100, "auctionID": 1223389875},
                 {"itemID": 194057, "price": 11110100, "auctionID": 1223389992},
-                {"petID": 3390 ,"price": 13990000, "auctionID": 1223398262},
-                {"itemID": 194059, "price": 779000, "auctionID": 1221701390},
-                {"itemID": 194018, "price": 18990000, "auctionID": 1223410339}
+                {"petID": 3390 ,"price": 13990000, "auctionID": 1223398262}
             ]
         }
     ]
