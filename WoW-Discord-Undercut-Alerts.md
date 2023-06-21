@@ -46,15 +46,13 @@ Addon Undercuts Json Example:
 }]
 ```
 
-![image](https://user-images.githubusercontent.com/17516896/218139327-d5d98cb7-4264-48fe-8e89-ee21490cf8cb.png)
-
-3. In our discord run `/wow undercut-register`
+4. In our discord run `/wow undercut-register`
 
 <img width="846" alt="image" src="https://user-images.githubusercontent.com/17516896/218140207-15352ddb-33da-4694-a117-6f7d14c08149.png">
 
-4. A window will pop up and you put your json data in there: 
+5. A window will pop up and you put your json data in there: 
 
 <img width="451" alt="image" src="https://user-images.githubusercontent.com/17516896/218140545-25d25216-9c87-459a-9019-d256f8fa720d.png">
 
-5. When we get new data from the api once per hour you will get an alert if we find the price of your item is undercut or it is no longer there meaning your item and all at the same price probably sold!
+6. When we get new data from the api once per hour you will get an alert if we find the price of your item is undercut or it is no longer there meaning your item and all at the same price probably sold!
 
