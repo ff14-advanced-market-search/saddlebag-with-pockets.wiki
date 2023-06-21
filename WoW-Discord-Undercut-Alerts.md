@@ -25,7 +25,7 @@ The great thing about our tool is that it can alert you when you are away from t
 
 ![image](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/a70cb12f-4a7b-4ed6-beda-6db0cdb46e5c)
 
-![image](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/a23cc832-c079-413e-9aad-8c8110e3b305)
+![image](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/e9219a01-0974-4b2e-8793-32e1c996d51b)
 
 3. Copy this to your clipboard with `control` + `c` and you will then give it to our discord bot:
 
