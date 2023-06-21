@@ -17,26 +17,33 @@ The great thing about our tool is that it can alert you when you are away from t
 
 1. Download the Saddlebag Exchange addon from curseforge: https://www.curseforge.com/wow/addons/saddlebag-exchange
  
-2. When you open the auction house window and go to your auctions and click the `Saddlebag Exchange` button, our addon will then generate json data containing.  Copy this to your clipboard with `control` + `c` and you will then give it to our discord bot:
+2. When you open the auction house window you will notice 2 buttons at the top, you must click on your `Auctions` tab to view your auctions for the data to populate automatically or update.
+- `Show Single Undercut Data` will show just the json data for your current character
+- `View Full Undercut Data` will show you all of the json data for all of your characters
 
-* Your realm name
-* Your region
-* A list of auction data containing the item id and price (in copper) for each of your active auctions (excluding commodities).
+![image](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/f1ff7226-fce4-4287-9b17-5e938230fc22)
+
+![image](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/a70cb12f-4a7b-4ed6-beda-6db0cdb46e5c)
+
+![image](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/a23cc832-c079-413e-9aad-8c8110e3b305)
+
+3. Copy this to your clipboard with `control` + `c` and you will then give it to our discord bot:
 
 Addon Undercuts Json Example:
 
-```
-{
-    "homeRealmName": "Thrall",
+```json
+[{
+    "homeRealmName": "16",
     "region": "US",
     "user_auctions": [
-        {"itemID": 200911,"price": 380000000},
-        {"itemID": 198715,"price": 4445000},
-        {"itemID": 198715,"price": 9995000},
-        {"itemID": 200472,"price": 440100},
-        {"itemID": 200472,"price": 1110100}
+        {"petID": 3331 ,"price": 33339900, "auctionID": 1225766256},
+        {"petID": 1387 ,"price": 99990000, "auctionID": 1228529275},
+        {"petID": 845 ,"price": 33339400, "auctionID": 1228528783},
+        {"petID": 844 ,"price": 66669000, "auctionID": 1228528435},
+        {"petID": 1804 ,"price": 114900, "auctionID": 1228529658},
+        {"petID": 846 ,"price": 25000000, "auctionID": 1225767527}
     ]
-}
+}]
 ```
 
 ![image](https://user-images.githubusercontent.com/17516896/218139327-d5d98cb7-4264-48fe-8e89-ee21490cf8cb.png)
