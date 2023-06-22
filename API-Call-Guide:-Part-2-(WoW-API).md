@@ -233,6 +233,8 @@ http://api.saddlebagexchange.com/api/wow/regionundercut
 
 ```json
 {
+    "region": "NA",
+    "homeRealmID": 76,
     "addonData": [
         {
             "homeRealmName": "119",
@@ -256,5 +258,54 @@ http://api.saddlebagexchange.com/api/wow/regionundercut
             ]
         }
     ]
+}
+```
+
+# pet shoppinglist
+
+http://{{LOCAL}}/api/wow/petshoppinglist
+
+```json
+{
+    "region": "NA",
+    "petID": 183,
+    "maxPurchasePrice": 950000,
+    "connectedRealmIDs": {
+        "5": "Proudmoore",
+        "9": "Kil'jaeden",
+        "3676": "Area 52",
+        "3678": "Thrall",
+        "3683": "Dalaran",
+        "3684": "Mal'Ganis",
+        "3693": "Kel'Thuzad",
+        "3723": "Barthilas",
+        "3725": "Gundrak"
+    }
+}
+```
+
+# pet import search
+
+http://{{PROD}}/api/wow/petimport
+
+```
+{
+    "ROI": 50,
+    "avgPrice": 2000,
+    "homeRealmID": 76,
+    "maxPurchasePrice": 10000,
+    "profitAmount": 2000,
+    "region": "NA",
+    "salesPerDay": 20,
+    "sortBy": "lowestPrice",
+    "connectedRealmIDs": {
+        "5": "Proudmoore",
+        "9": "Kil'jaeden",
+        "11": "Tichondrius",
+        "3684": "Mal'Ganis",
+        "3693": "Kel'Thuzad",
+        "3723": "Barthilas",
+        "3725": "Gundrak"
+    }
 }
 ```
