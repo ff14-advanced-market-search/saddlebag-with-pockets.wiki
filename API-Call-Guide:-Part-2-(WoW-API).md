@@ -307,6 +307,8 @@ http://{{PROD}}/api/wow/petimport
     "region": "NA",
     "salesPerDay": 20,
     "sortBy": "lowestPrice",
+    "includeCategories": [],
+    "excludeCategories": [],
     "connectedRealmIDs": {
         "5": "Proudmoore",
         "9": "Kil'jaeden",
