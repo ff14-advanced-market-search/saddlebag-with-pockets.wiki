@@ -1,3 +1,5 @@
+# regular items
+
 info is found here https://wowpedia.fandom.com/wiki/ItemType
 
 ## Classes: 
@@ -198,5 +200,17 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
         "Inscription": 12,
         "Archaeology": 13
     }
+}
+```
+
+# pets
+
+for pets we have custom categories:
+
+```
+{
+  "-1": "Vendor Pets",
+  "-2": "Crafted Pets",
+  "-3": "Top rated pets from https://www.warcraftpets.com/wow-pets/top-twenty/"
 }
 ```
