@@ -223,7 +223,16 @@ http://api.saddlebagexchange.com/api/wow/petservers
     "rankingWP": 90,
     "minPrice": 3000,
     "maxQuantity": 1000,
-    "sortBy": "minPrice"
+    "sortBy": "minPrice",
+    "connectedRealmIDs": {
+        "5": "Proudmoore",
+        "9": "Kil'jaeden",
+        "11": "Tichondrius",
+        "3684": "Mal'Ganis",
+        "3693": "Kel'Thuzad",
+        "3723": "Barthilas",
+        "3725": "Gundrak"
+    }
 }
 ```
 
@@ -288,7 +297,7 @@ http://{{LOCAL}}/api/wow/petshoppinglist
 
 http://{{PROD}}/api/wow/petimport
 
-```
+```json
 {
     "ROI": 50,
     "avgPrice": 2000,
