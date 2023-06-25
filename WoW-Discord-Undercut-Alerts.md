@@ -4,7 +4,12 @@
 
 To use our undercut alerts you either need to ask us for access in [our discord](https://discord.gg/836C8wDVNq) or become a patreon.
 
-Our WoW Addon will generate json data for undercut alerts! You will then go to [our discord](https://discord.gg/836C8wDVNq) and run `/wow undercut-register` to give this to our discord bot.  Then when our bot detects the prices have gone lower than the price of your auctions we will send you an alert:
+Our WoW Addon will generate json data for undercut alerts! You will then go to [our discord](https://discord.gg/836C8wDVNq) and run `/wow undercut-register` to give this to our discord bot. 
+
+You can also run this yourself at any time by trying the alpha version of our web page
+
+<img width="522" alt="alpha-undercut-check" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/c1f3c0c6-5234-430d-9f9f-82c56ce37929">
+
 
 ![image](https://user-images.githubusercontent.com/17516896/218138395-8a577074-6da9-440d-bf74-2363fa93ce72.png)
 
