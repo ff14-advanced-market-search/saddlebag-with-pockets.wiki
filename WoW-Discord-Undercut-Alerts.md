@@ -8,9 +8,12 @@ Our WoW Addon will generate json data for undercut alerts! You will then go to [
 
 You can also run this yourself at any time by trying the alpha version of our web page
 
+
+Web Page:
 <img width="522" alt="alpha-undercut-check" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/c1f3c0c6-5234-430d-9f9f-82c56ce37929">
 
 
+Discord Alert:
 ![image](https://user-images.githubusercontent.com/17516896/218138395-8a577074-6da9-440d-bf74-2363fa93ce72.png)
 
 
