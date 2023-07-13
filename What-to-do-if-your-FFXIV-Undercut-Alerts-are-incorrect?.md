@@ -9,7 +9,7 @@ Undercut alerts and the Universalis data source are crowd-sourced meaning it is 
 
 ## 1. Compare Saddlebag data to Universalis
 
-*  If you getting alerts and are not undercut on your items, proceed to Univeralis to verify their data to be correct. If Universalis is correct and Saddlebag is incorrect let us know via the #bug--reporting channel via Discord.
+*  If you getting alerts and are not undercut on your items, proceed to Univeralis to verify their data to be correct. If Universalis is correct and Saddlebag is incorrect let us know via the [#bug-reporting](https://discord.com/channels/973380473281724476/973380528797548544) channel via Discord.
 
 ## 2. Check the last updated time on Universalis
 
