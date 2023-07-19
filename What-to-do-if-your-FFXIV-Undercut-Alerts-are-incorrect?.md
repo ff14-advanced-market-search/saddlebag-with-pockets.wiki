@@ -21,6 +21,8 @@ Undercut alerts and the Universalis data source are crowd-sourced meaning it is 
 
 * You can help Universalis and Saddlebag to improve your undercut alerts by installing [Dalamud Plugins](https://goatcorp.github.io/DalamudPlugins/plugins.html) to manually search for individual items on the FFXIV Marketboard. You have now updated Universalis yourself and provided current data to Saddlebag!
 
+We also highly recommend [using a favorites list](https://youtu.be/0FlO4pJSIaI) to make it easier and faster to click through the items you need to update without typing them all in.
+
 ## 4. Ignore data that's too old
 
 * If you want to just ignore any data that is too old you can add `ignore_data_after_hours` into your JSON data. Add a value for how old you want the data to be at a maximum.  
