@@ -10,7 +10,7 @@ This should include:
 
 - `itemID` for the items id
 - `craft_amount` for the amount of the item you want to craft
-- `hq` for if this if you want to make an hq or nq item (if its an hq you can use with full nq materials then set to `false` and it will look for nq mats only)
+- `hq` for if this if you want to make an hq or nq item (set this to `false` to search for nq mats only)
 - `job` for the job id matching the job that you will use to craft the item
 
 For jobs the ids are:
