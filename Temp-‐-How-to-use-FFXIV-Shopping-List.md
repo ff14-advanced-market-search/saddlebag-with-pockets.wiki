@@ -23,7 +23,7 @@ For jobs the ids are:
 - `14` for 'Alchemist'
 - `15` for 'Culinarian'
 
-3. Now put all those together in a json list (if you are new to this [use a json parser to check your data is correct](https://jsonformatter.org/json-parser))
+3. Now put all those together in a json list (if you are new to this [use a json parser to check your data is correct](https://jsonformatter.org/json-parser)).  You can search for up to 10 items at a time, we will increase this amount after we finish testing it.
 
 ```
 [
