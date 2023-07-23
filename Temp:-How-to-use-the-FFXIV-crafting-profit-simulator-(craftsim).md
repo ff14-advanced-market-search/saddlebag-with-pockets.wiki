@@ -41,7 +41,7 @@ All revenue options include:
 - `Revenue: based on current home server minimum listing prices` to assume you can sell for the current listing price on your server. This will be the most profitable option, but with the most competition.
 - `Revenue: based on current regional minimum listing prices` this is the most realistic option. When you sell at or below the lowest price in your region this will attract buyers from other server to come to you! You will have far less competition and far more sales. Anything you can profit on while being the cheapest in the whole region is absolutely a good item to craft and sell!
 - `Revenue: based on item regional median sale price` this price will also be very realistic. You should pick this if you want to sell at a low price for more sales. This will be higher than the regional minimum price.  
-- `Revenue: based on item regional regional sale price` pick this if you are attempting to sell at a high price close to or at your servers the minimum listing price. While the home server minimum listing price will be higher than this value, when attempting to sell that high you will probably be undercut a few times driving the price down until you sell closer to and possibly above the average price.
+- `Revenue: based on item regional regional sale price` pick this if you are attempting to sell at a high price close to or at your servers the minimum listing price. While the home server minimum listing price will be higher than this value, when attempting to sell that high you will probably be undercut a few times driving the price down until you sell closer to the average price.
 
 ## Advanced Options
 
@@ -58,3 +58,21 @@ These options will likely go in an `advanced options` drop down when going in th
 After searching you will be given a table of potential crafts to search through
 
 <img width="654" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/9a33c23c-f77d-45c1-b843-8c1c43c3df7b">
+
+You can search for items by name with the search bar.  You can also sort the list by clicking on any of the columns. You should probably sort by `profitEst` for more gil or `soldPerWeek` for faster sales.
+
+The full column list is:
+- `itemName`: the name
+- `hq`: if the prices are for HQ or NQ craft of the item
+- `yields`: the number of items made per craft
+- `item-data`: [a link to our custom statistics to tell you everything you need to know about how good an item is to sell.](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade)
+- `universalisLink`: a link to the item on universalis
+- `material - current region min listing cost`: the crafting cost assuming you can buy all materials at the current minumum listing price
+- `material - median regional cost`: the crafting cost assuming you can buy all materials at the current median regional sale price
+- `material - average regional cost`: the crafting cost assuming you can buy all materials at the current average regional sale price
+- `revenue - current home server min listing price`: the revenue made if you can sell at your home servers current minumum listing price
+- `revenue - current regional min listing price`: the revenue made if you can sell at your home regions current minumum listing price across all servers
+- `revenue - regional median sale price`: the revenue made if you can sell at your home regions current median sale price
+- `revenue - regional average sale price`: the revenue made if you can sell at your home regions current average sale price
+
+
