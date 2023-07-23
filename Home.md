@@ -41,6 +41,10 @@ FFIXV:
 * [How to trade using our FFXIV Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-FFXIV-Market-Overview)
 * [The Ultimate Gil Making Tool: Sales Qualified Leads (SQL)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Leads)
 
+FFXIV Temp Crafting Tools (for new tools before they go in the main website):
+- [How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp:-How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
+- [How to use the crafting ingredients shopping list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp-%E2%80%90-How-to-use-FFXIV-Shopping-List)
+
 WoW: 
 * [How to trade using our WoW Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-WoW-Market-Overview)
 * [A WoW Crafters Guide for using "Commodity Shortage Futures"](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-Crafters-Guide-for-using-%22Commodity-Shortage-Futures%22)
