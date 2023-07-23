@@ -39,7 +39,7 @@ For revenue options the tldr; is that you should use the `Revenue: based on curr
 All revenue options include:
 
 - `Revenue: based on current home server minimum listing prices` to assume you can sell for the current listing price on your server. This will be the most profitable option, but with the most competition.
-- `Revenue: based on current regional minimum listing prices` this is the most realistic option as if you sell at or below the lowest price in your region you will have far less competition and far more sales.  This will attract buyers from other server to come to you. Anything you can profit on while being the cheapest in the whole region is absolutely a good item to craft and sell!
+- `Revenue: based on current regional minimum listing prices` this is the most realistic option. When you sell at or below the lowest price in your region this will attract buyers from other server to come to you! You will have far less competition and far more sales. Anything you can profit on while being the cheapest in the whole region is absolutely a good item to craft and sell!
 - `Revenue: based on item regional median sale price` this price will also be very realistic. You should pick this if you want to sell at a low price for more sales. This will be higher than the regional minimum price.  
 - `Revenue: based on item regional regional sale price` pick this if you are attempting to sell at a high price close to or at your servers the minimum listing price. While the home server minimum listing price will be higher than this value, when attempting to sell that high you will probably be undercut a few times driving the price down until you sell closer to and possibly above the average price.
 
