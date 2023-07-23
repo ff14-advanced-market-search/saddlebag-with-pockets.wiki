@@ -52,3 +52,9 @@ These options will likely go in an `advanced options` drop down when going in th
 - `lvl_upper_limit` to filter out high level crafts if you are still leveling a job and do not have the max level with all recipes unlocked
 - `yields` to only search for recipes that make multiple items per craft (ex: [Tincture of Strength](https://www.garlandtools.org/db/#item/27786))
 - `hide_expert_recipes` to hide any expert level crafts that are not guaranteed to craft the desired item (ex: [Water Otter Fountain Lumber](https://www.garlandtools.org/db/#item/37699))
+
+# Search Results Table
+
+After searching you will be given a table of potential crafts to search through
+
+<img width="654" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/9a33c23c-f77d-45c1-b843-8c1c43c3df7b">
