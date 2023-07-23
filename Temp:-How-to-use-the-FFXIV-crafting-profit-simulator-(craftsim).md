@@ -55,11 +55,12 @@ These options will likely go in an `advanced options` drop down when going in th
 
 # Search Results Table
 
-After searching you will be given a table of potential crafts to search through
-
-<img width="654" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/9a33c23c-f77d-45c1-b843-8c1c43c3df7b">
+After searching you will be given a table of potential crafts to search through.
 
 You can search for items by name with the search bar.  You can also sort the list by clicking on any of the columns. You should probably sort by `profitEst` for more gil or `soldPerWeek` for faster sales.
+
+<img width="843" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/9d2898bc-90cd-471b-bc47-8c71bf3bda05">
+
 
 The full column list is:
 - `itemName`: the name
