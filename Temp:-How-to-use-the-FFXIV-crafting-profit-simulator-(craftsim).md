@@ -26,7 +26,7 @@ The most important search options are the `Cost` and `Revenue` options. These al
 <img width="445" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/c9f55281-c004-46f2-bee6-6d69f20b2a71">
 <img width="438" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/ac8005b4-1f08-427e-b229-cd74f1d14c24">
 
-For costs the tldr; is that the **Median Cost** option is most realistic. If the **Minimum Listing Price** option is way lower than the median and you might find some good deals on a few materials, but you will not realistically find all the materials you need at that cost. The true cost of a craft is likely somewhere in between the **Median Cost** and **Minimum Listing Price** options if you shop around or use our [crafter shopping list tool](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp-%E2%80%90-How-to-use-FFXIV-Shopping-List)
+For costs the tldr; is that the `Costs: based on materials regional median sale price` option is most realistic. If the `Costs: based on materials current regional minimum listing price` option is way lower than the median and you might find some good deals on a few materials, but you will not realistically find all the materials you need at that cost. The true cost of a craft is likely somewhere in between the **Median Cost** and **Minimum Listing Price** options if you shop around or use our [crafter shopping list tool](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp-%E2%80%90-How-to-use-FFXIV-Shopping-List)
 
 All cost options include:
 
@@ -34,7 +34,7 @@ All cost options include:
 - `Costs: based on materials regional average price` Will estimate crafting ingredient costs based on the regional average sale price of each ingredient needed. This is a more pessimistic and higher cost as it takes into account "lazy" sales for higher price that happen when people buy materials for higher price on their local marketboard.
 - `Costs: based on materials current regional minimum listing price` Will estimate crafting ingredient costs based on the current regional minimum listing price each ingredient needed. This is often lower than what you may find as a single listing posted at a very low price can throw off the calculation.  This may be a very large and expensive bulk stack at a low price per unit with far more materials than you need or it may be a single small stack that will be far less materials than you need.
 
-For revenue options the tldr; is that you should use the **home server minimum listing prices** option as you should probably attempt to sell at the current price on your server for the most potential profit. You might get undercut doing this, but thats not an issue if you use our [undercut alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version).  
+For revenue options the tldr; is that you should use the `Revenue: based on current home server minimum listing prices` option as you should probably attempt to sell at the current price on your server for the most potential profit. You might get undercut doing this, but thats not an issue if you use our [undercut alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version).  
 
 All revenue options include:
 
