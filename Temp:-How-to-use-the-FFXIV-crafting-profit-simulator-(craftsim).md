@@ -12,7 +12,7 @@ This search is based on the inputs you choose from our search menu.
 
 The main search options include:
 
-- `Home Server`: where you set what server you intend to sell on
+- `Home Server`: for the server you will be selling on
 - `Item Category`: if you want to search for a specific category (multi category select is available in the API but not in the temporary frontend)
 - `DoH`: where you pick which job you want to search recipes on or select `Omnicrafter` to search all crafting recipies (multi category select is available in the API but not in the temporary frontend)
 - `sales_per_week`: to filter items by a minimum amount of regional sales per week (increase this for faster selling items)
