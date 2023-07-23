@@ -8,6 +8,8 @@ We have this available in our temporary alpha frontend and will soon add it to o
 
 This search is based on the inputs you choose from our search menu. 
 
+## Main Search Options
+
 The main search options include:
 
 - `Home Server`: where you set what server you intend to sell on
@@ -17,6 +19,8 @@ The main search options include:
 - `median_sale_price `: to filter items by a minimum median regional sale price per unit (increase this for more valuable items)
 - `max_material_cost`: to filter out items with too high of a crafting cost (lower this value if you are poor)
 
+## Cost and Revenue Options
+
 The most important search options are the `Cost` and `Revenue` options. These allow you to select which metrics you wish to use for profit calculations:
 
 <img width="445" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/c9f55281-c004-46f2-bee6-6d69f20b2a71">
@@ -24,8 +28,27 @@ The most important search options are the `Cost` and `Revenue` options. These al
 
 For costs the tldr; is that the **Median Cost** option is most realistic. If the **Minimum Listing Price** option is way lower than the median and you might find some good deals on a few materials, but you will not realistically find all the materials you need at that cost. The true cost of a craft is likely somewhere in between the **Median Cost** and **Minimum Listing Price** options if you shop around or use our [crafter shopping list tool](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp-%E2%80%90-How-to-use-FFXIV-Shopping-List)
 
+All cost options include:
 
 - `Costs: based on materials regional median sale price` Will estimate crafting ingredient costs based on the regional median sale price of each ingredient needed. This is typically the most common price found and the realistic metric to use if you are shopping on multiple servers for the best price in your region.
 - `Costs: based on materials regional average price` Will estimate crafting ingredient costs based on the regional average sale price of each ingredient needed. This is a more pessimistic and higher cost as it takes into account "lazy" sales for higher price that happen when people buy materials for higher price on their local marketboard.
-- `Costs: based on materials current regional minimum listing price` Will estimate crafting ingredient costs based on the current regional minimim listing price each ingredient needed. This is often lower then what you may find as a single listing posted at a very low price can throw off the calculation.  This may be a very large and expensive bulk stack at a low price per unit with far more materials than you need or it may be a single small stack that will be far less materials than you need.
+- `Costs: based on materials current regional minimum listing price` Will estimate crafting ingredient costs based on the current regional minimum listing price each ingredient needed. This is often lower than what you may find as a single listing posted at a very low price can throw off the calculation.  This may be a very large and expensive bulk stack at a low price per unit with far more materials than you need or it may be a single small stack that will be far less materials than you need.
 
+For revenue options the tldr; is that you should use the **home server minimum listing prices** option as you should probably attempt to sell at the current price on your server for the most potential profit. You might get undercut doing this, but thats not an issue if you use our [undercut alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version).  
+
+All revenue options include:
+
+- `Revenue: based on current home server minimum listing prices` to assume you can sell for the current listing price on your server. This will be the most profitable option, but with the most competition.
+- `Revenue: based on current regional minimum listing prices` this is the most realistic option as if you sell at or below the lowest price in your region you will have far less competition and far more sales.  This will attract buyers from other server to come to you. Anything you can profit on while being the cheapest in the whole region is absolutely a good item to craft and sell!
+- `Revenue: based on item regional median sale price` this price will also be very realistic. You should pick this if you want to sell at a low price for more sales. This will be higher than the regional minimum price.  
+- `Revenue: based on item regional regional sale price` pick this if you are attempting to sell at a high price close to or at your servers the minimum listing price. While the home server minimum listing price will be higher than this value, when attempting to sell that high you will probably be undercut a few times driving the price down until you sell closer to and possibly above the average price.
+
+## Advanced Options
+
+These options will likely go in an `advanced options` drop down when going in the main website.  These are very situational.
+
+- `stars` to only search for recipes with this many stars or higher
+- `lvl_lower_limit` to filter out low level crafts that may have more crafters and competition
+- `lvl_upper_limit` to filter out high level crafts if you are still leveling a job and do not have the max level with all recipes unlocked
+- `yields` to only search for recipes that make multiple items per craft (ex: [Tincture of Strength](https://www.garlandtools.org/db/#item/27786))
+- `hide_expert_recipes` to hide any expert level crafts that are not guaranteed to craft the desired item (ex: [Water Otter Fountain Lumber](https://www.garlandtools.org/db/#item/37699))
