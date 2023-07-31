@@ -1,3 +1,7 @@
+# swagger
+
+[View the full api and definitions on our swaggerhub page](https://app.swaggerhub.com/apis/COHENAJ194_1/ffxiv/)
+
 # curl example with ip
 
 ```
