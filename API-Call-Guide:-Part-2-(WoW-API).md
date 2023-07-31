@@ -1,5 +1,9 @@
 # WoW apis
 
+### swagger
+
+[View the full api and definitions on our swaggerhub page](https://app.swaggerhub.com/apis/COHENAJ194_1/wow)
+
 ### server to server trading
 
 http://api.saddlebagexchange.com/api/wow/scan
