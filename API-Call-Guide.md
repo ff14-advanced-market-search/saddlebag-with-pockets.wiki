@@ -1,6 +1,6 @@
 # swagger
 
-[View the full api and definitions on our swaggerhub page](https://app.swaggerhub.com/apis/COHENAJ194_1/ffxiv/)
+[View the full api and definitions on our swaggerhub page](https://app.swaggerhub.com/apis/SaddlebagExchange/ffxiv/)
 
 [converted with this tool](https://kevinswiber.github.io/postman2openapi/)
 
