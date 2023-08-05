@@ -2,7 +2,7 @@
 
 ### swagger
 
-[View the full api and definitions on our swaggerhub page](https://app.swaggerhub.com/apis/COHENAJ194_1/wow)
+[View the full api and definitions on our swaggerhub page](https://app.swaggerhub.com/apis/SaddlebagExchange/wow)
 
 [converted with this tool](https://kevinswiber.github.io/postman2openapi/)
 
