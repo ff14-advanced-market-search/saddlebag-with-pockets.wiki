@@ -23,7 +23,7 @@ For jobs the ids are:
 - `14` for 'Alchemist'
 - `15` for 'Culinarian'
 
-3. Now put all those together in a json list (if you are new to this [use a json parser to check your data is correct](https://jsonformatter.org/json-parser)).  You can search for up to 10 items at a time, we will increase this amount after we finish testing it.
+4. Now put all those together in a json list (if you are new to this [use a json parser to check your data is correct](https://jsonformatter.org/json-parser)).  You can search for up to 10 items at a time, we will increase this amount after we finish testing it.
 
 ```
 [
@@ -38,7 +38,7 @@ For jobs the ids are:
 ]
 ```
 
-3. Go to [the webpage on the temp site](https://temp.saddlebagexchange.com/ffxivshoppinglist), pick your home server and paste it into the `Shopping Data` text box, then we will search for the best prices in your region:
+5. Go to [the webpage on the temp site](https://temp.saddlebagexchange.com/ffxivshoppinglist), pick your home server and paste it into the `Shopping Data` text box, then we will search for the best prices in your region:
 
 <img width="579" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/53c4492e-0adf-4eff-ab11-90a27fd4f4a7">
 
