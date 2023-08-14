@@ -3,7 +3,7 @@ Undercut alerts and the Universalis data source are crowd-sourced meaning it is 
 1. [Compare Saddlebag data to Universalis](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F#compare-saddlebag-data-to-universalis)
 2. [Check the last updated time on Universalis](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F#check-the-last-updated-time-on-universalis)
 3. [Install Dalamud Plugins manually search for items to update Universalis](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F#look-up-an-item-ingame-with-dalamud-plugins-to-update-universalis-and-saddlebag)
-4. [Have UC alerts ignore data that's too old](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F#ignore-data-thats-too-old)
+4. [Have UC alerts ignore data that's too old](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F#4-ignore-data-thats-too-old)
 5. [Have UC alerts ignore specific items](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F#ignore-specific-items-with-old-data)
 
 
