@@ -39,6 +39,7 @@ WoW Videos
 FFIXV:
 
 * [How-to-travel-to-any-datacenter-in-your-region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-any-datacenter-in-your-region)
+- [How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
 * [Simple-Beginners-Regiment-for-making-Gil-with-Saddlebag-Exchange](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Simple-Beginners-Regiment-for-making-Gil-with-Saddlebag-Exchange)
 * [A general FFXIV guide on how to Import, Trade and Flip items on the FFXIV Marketboard](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-general-guide-on-how-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard)
 * [How to Import, Trade and Flip items on the FFXIV Marketboard using Saddlebag Exchange Import Searches](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard-using-Saddlebag-Exchange-Import-Searches)
@@ -46,8 +47,8 @@ FFIXV:
 * [How to trade using our FFXIV Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-FFXIV-Market-Overview)
 * [The Ultimate Gil Making Tool: Sales Qualified Leads (SQL)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Leads)
 
-FFXIV Temp Crafting Tools (for new tools before they go in the main website):
-- [How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp:-How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
+FFXIV Crafting Tools (for new tools before they go in the main website):
+- [How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
 - [How to use the crafting ingredients shopping list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp-%E2%80%90-How-to-use-FFXIV-Shopping-List)
 
 WoW: 
