@@ -60,6 +60,10 @@ After searching you will be given a table of potential crafts to search through.
 
 You can search for items by name with the search bar.  You can also sort the list by clicking on any of the columns. You should probably sort by `profitEst` for more gil or `soldPerWeek` for faster sales.
 
+Main Site
+![image](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/062ee4e2-2d31-47ef-a9bb-9682f6e12be0)
+
+Alpha Site
 <img width="843" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/9d2898bc-90cd-471b-bc47-8c71bf3bda05">
 
 
