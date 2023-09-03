@@ -1,12 +1,13 @@
-Our [Crafting Profit Simulator](https://temp.saddlebagexchange.com/ffxivcraftsim) (based on the wow addon craftsim profit search) will search for the most profitable items you can craft!
+Our [Crafting Profit Simulator](https://saddlebagexchange.com/ffxiv/craftism) (based on the wow addon craftsim profit search) will search for the most profitable items you can craft!
 
-<img width="654" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/9a33c23c-f77d-45c1-b843-8c1c43c3df7b">
-
-We have this available in our temporary alpha frontend and will soon add it to our main website.  If you are a React JS dev and want to help us do this [please reach out to us on discord!](https://discord.gg/Pbp5xhmBJ7)
+<img width="880" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/d33f51d8-c497-4473-b632-25381e5b76b7">
 
 # Search Menu Options
 
 This search is based on the inputs you choose from our search menu. 
+
+<img width="674" alt="Screen Shot 2023-09-03 at 5 37 49 PM" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/41246f2b-94d9-44d2-a83e-8cd14c04ac6e">
+
 
 ## Main Search Options
 
@@ -14,7 +15,7 @@ The main search options include:
 
 - `Home Server`: for the server you will be selling on
 - `Item Category`: if you want to search for a specific category (multi category select is available in the API but not in the temporary frontend)
-- `DoH`: where you pick which job you want to search recipes on or select `Omnicrafter` to search all crafting recipies (multi category select is available in the API but not in the temporary frontend)
+- `DoH`: where you pick which job you want to search recipes on or select `Omnicrafter` to search all crafting recipes. 
 - `sales_per_week`: to filter items by a minimum amount of regional sales per week (increase this for faster selling items)
 - `median_sale_price `: to filter items by a minimum median regional sale price per unit (increase this for more valuable items)
 - `max_material_cost`: to filter out items with too high of a crafting cost (lower this value if you are poor)
