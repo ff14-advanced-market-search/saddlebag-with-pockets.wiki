@@ -15,7 +15,13 @@ With sale leads:
 
 # Easy Mode
 
-The easy way to do this is when our leads find a buyer. Travel to their server do a /tell and ask them if they need more of the items they just bought.  Often they will buy a ton more off you :)
+The easy way to do this is:
+
+1. Wait until our leads find a buyer. 
+2. Travel to their server 
+3. Do a /tell and ask them if they need more of the items they just bought.  
+
+Often they will buy a ton more off you :)
 
 # Long Story: How does this work?
 
