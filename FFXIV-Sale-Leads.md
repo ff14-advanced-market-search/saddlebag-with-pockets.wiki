@@ -17,7 +17,7 @@ With sale leads:
 
 The easy way to do this is:
 
-1. Wait until our leads find a buyer. 
+1. Wait until our leads find a buyer (these messages will show up in the discord channel)
 2. Travel to their server 
 3. Do a /tell and ask them if they need more of the items they just bought.  
 
