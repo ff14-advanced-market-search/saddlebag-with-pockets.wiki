@@ -1,22 +1,22 @@
 # Index
 
-* [Website Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#website-guides)
-* [Alert Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#alert-guides)
-* [Game Specific Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#game-guides)
-* [Other Wiki's and Dev Stuff](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#other-wikis-and-dev-stuff)
+- [Website Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#website-guides)
+- [Alert Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#alert-guides)
+- [Game Specific Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#game-guides)
+- [Other Wiki's and Dev Stuff](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#other-wikis-and-dev-stuff)
 
 ## Website Guides
 
-* [How to set your home server in FFXIV or WoW](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Setting-your-home-server)
-* [How to attach your discord user to your patreon user](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-attach-your-discord-user-to-your-patreon-user)
+- [How to set your home server in FFXIV or WoW](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Setting-your-home-server)
+- [How to attach your discord user to your patreon user](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-attach-your-discord-user-to-your-patreon-user)
 
 FFXIV Videos
-* [Olivia's Saddlebag Tutorial](https://www.youtube.com/watch?v=IOrntvSEdyw)
-* [Jolsn's Saddlebag Overview](https://www.youtube.com/watch?v=j9BJBl9I0w0)
-* [Chatters 1st Saddlebag Intro](https://youtu.be/n-AY47nnUnw)
+- [Olivia's Saddlebag Tutorial](https://www.youtube.com/watch?v=IOrntvSEdyw)
+- [Jolsn's Saddlebag Overview](https://www.youtube.com/watch?v=j9BJBl9I0w0)
+- [Chatters 1st Saddlebag Intro](https://youtu.be/n-AY47nnUnw)
 
 WoW Videos
-* [Studen's realm transfer guide](https://youtu.be/85gAo9B_q7g?t=70)
+- [Studen's realm transfer guide](https://youtu.be/85gAo9B_q7g?t=70)
 
 ## Alert Guides:
 - [FFXIV Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version)
@@ -38,23 +38,23 @@ WoW Videos
 
 FFIXV:
 
-* [How to travel to any datacenter in your region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-any-datacenter-in-your-region)
-* [How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
-* [Simple-Beginners-Regiment-for-making-Gil-with-Saddlebag-Exchange](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Simple-Beginners-Regiment-for-making-Gil-with-Saddlebag-Exchange)
-* [A general FFXIV guide on how to Import, Trade and Flip items on the FFXIV Marketboard](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-general-guide-on-how-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard)
-* [How to Import, Trade and Flip items on the FFXIV Marketboard using Saddlebag Exchange Import Searches](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard-using-Saddlebag-Exchange-Import-Searches)
-* [How to use FFXIV Item Data Price overviews](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade)
-* [How to trade using our FFXIV Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-FFXIV-Market-Overview)
-* [Allagan Tools Inventory Analysis](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis)
-* [The Ultimate Gil Making Tool: Sales Qualified Leads (SQL)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Leads)
+- [How to travel to any datacenter in your region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-any-datacenter-in-your-region)
+- [How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
+- [Simple-Beginners-Regiment-for-making-Gil-with-Saddlebag-Exchange](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Simple-Beginners-Regiment-for-making-Gil-with-Saddlebag-Exchange)
+- [A general FFXIV guide on how to Import, Trade and Flip items on the FFXIV Marketboard](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-general-guide-on-how-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard)
+- [How to Import, Trade and Flip items on the FFXIV Marketboard using Saddlebag Exchange Import Searches](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard-using-Saddlebag-Exchange-Import-Searches)
+- [How to use FFXIV Item Data Price overviews](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade)
+- [How to trade using our FFXIV Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-FFXIV-Market-Overview)
+- [Allagan Tools Inventory Analysis](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis)
+- [The Ultimate Gil Making Tool: Sales Qualified Leads (SQL)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Leads)
 
 FFXIV Crafting Tools (for new tools before they go in the main website):
 - [How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
 - [How to use the crafting ingredients shopping list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp-%E2%80%90-How-to-use-FFXIV-Shopping-List)
 
 WoW: 
-* [How to trade using our WoW Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-WoW-Market-Overview)
-* [A WoW Crafters Guide for using "Commodity Shortage Futures"](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-Crafters-Guide-for-using-%22Commodity-Shortage-Futures%22)
+- [How to trade using our WoW Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-WoW-Market-Overview)
+- [A WoW Crafters Guide for using "Commodity Shortage Futures"](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-Crafters-Guide-for-using-%22Commodity-Shortage-Futures%22)
 
 ## Other Wiki's and Dev Stuff
 FFXIV:
