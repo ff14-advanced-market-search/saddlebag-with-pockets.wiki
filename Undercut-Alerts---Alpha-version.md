@@ -34,7 +34,7 @@ Type `/ff undercut-unregister` to stop alerts and remove you from future alerts.
 
 You can either sub to our Patreon or ask `indopan#7191` in discord to give you a 1-month free trial.  After 1 month you can either become a Patreon, join the Dev team to QA test new features, or become a full Dev and help us build the website.  We encourage you to become a Patreon so we can help pay our server bills.
 
-* `Members` can register 1 character
+* `Members` or `Free-Trials` can register 1 character
 * `Fancy Members` can register 3 characters
 * `Elite Members` can register 20 characters
 
@@ -95,12 +95,13 @@ If you want to run undercut checks for more than one character on any server, da
 
 4. *Giving data to the discord bot:*
 
-Go to any channel in our discord and type `/ff undercut`
+Go to any channel in our discord and type `/ff undercut` and select the `/ff undercut` option (note in the older version this was `/ff undercut-register`)
 
+<img width="239" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/434ce4d1-1c32-4126-8f17-bb234edf7d2c">
 <img width="298" alt="image" src="https://user-images.githubusercontent.com/17516896/214951854-c80005b3-3495-4d77-8f9e-217a1584fd06.png">
-<img width="893" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/bf7de486-b326-48ad-84c2-83cff1c156ea">
 
-A message will pop up, select the `Json` option.
+A message will pop up, select the `JSON` option.
+
 
 <img width="633" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/cac763a1-6b46-4ca7-aab4-06679a6d2b9c">
 
