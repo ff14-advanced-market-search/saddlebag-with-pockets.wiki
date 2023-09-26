@@ -15,7 +15,7 @@ These alerts require a free trial or the `Patreon Supporter` rank.  Either join 
 <img width="298" alt="image" src="https://user-images.githubusercontent.com/17516896/214951813-338cda2a-37d8-4fca-b9be-45830212e540.png">
 
 ## To Start Alerts
-Type `/ff undercut-register` in any discord channel which to add yourself to undercut alerts
+Type `/ff undercut` in any discord channel which to add yourself to undercut alerts
 
 ## To Stop Alerts
 Type `/ff undercut-unregister` to stop alerts and remove you from future alerts.
@@ -56,9 +56,9 @@ Then the form will make your undercut data:
 
 <img width="1181" alt="image" src="https://user-images.githubusercontent.com/17516896/205529510-285afaed-03e0-44a8-9532-76f6dfd1e70c.png">
 
-3. *Create the data for `/ff undercut-register`:*
+3. *Create the data for `/ff undercut`:*
 
-If you just have one character then you can use the json as is for `/ff undercut-register`
+If you just have one character then you can use the json as is for `/ff undercut`
 
 ```
 {
@@ -95,7 +95,7 @@ If you want to run undercut checks for more than one character on any server, da
 
 4. *Giving data to the discord bot:*
 
-Go to any channel in our discord and type `/ff undercut-register`
+Go to any channel in our discord and type `/ff undercut`
 
 <img width="298" alt="image" src="https://user-images.githubusercontent.com/17516896/214951854-c80005b3-3495-4d77-8f9e-217a1584fd06.png">
 
