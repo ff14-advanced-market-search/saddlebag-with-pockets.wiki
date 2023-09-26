@@ -98,8 +98,13 @@ If you want to run undercut checks for more than one character on any server, da
 Go to any channel in our discord and type `/ff undercut`
 
 <img width="298" alt="image" src="https://user-images.githubusercontent.com/17516896/214951854-c80005b3-3495-4d77-8f9e-217a1584fd06.png">
+<img width="893" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/bf7de486-b326-48ad-84c2-83cff1c156ea">
 
-A text box will pop up, paste in the data we created in ****step 3**** and hit `Submit`. 
+A message will pop up, select the `Json` option.
+
+<img width="633" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/cac763a1-6b46-4ca7-aab4-06679a6d2b9c">
+
+Last a text box will pop up, paste in the data we created in ****step 3**** and hit `Submit`. 
 
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/17516896/202043112-f56df509-7f92-4f23-a913-7b8ce67db5c5.png">
 
