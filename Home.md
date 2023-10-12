@@ -53,6 +53,7 @@ FFXIV Crafting Tools (for new tools before they go in the main website):
 - [How to use the crafting ingredients shopping list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp-%E2%80%90-How-to-use-FFXIV-Shopping-List)
 
 WoW: 
+- [Basic overview on how to use Saddlebag Exchange for cross realm trading](https://reddit.com/r/wow/s/R21pFM0axH)
 - [How to trade using our WoW Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-WoW-Market-Overview)
 - [A WoW Crafters Guide for using "Commodity Shortage Futures"](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-Crafters-Guide-for-using-%22Commodity-Shortage-Futures%22)
 
