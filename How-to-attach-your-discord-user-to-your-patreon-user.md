@@ -10,7 +10,7 @@ You may need to log into discord, but after doing this your Patreon user should 
 
 <img width="874" alt="Screen Shot 2023-04-23 at 7 01 37 PM" src="https://user-images.githubusercontent.com/17516896/234030188-dc50fcac-59f4-4370-9e8b-2a06f1107d57.png">
 
-Last you need to find the Saddlebag Exchange discord from your list and make sure you have joined the server:
+Last you need to find the Saddlebag Exchange discord from your list and make sure you have joined the server from the list that appears under https://www.patreon.com/settings/apps/discord:
 
 <img width="605" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/37dcafaf-1624-4b8a-8c18-c7213b19f405">
 
