@@ -11,9 +11,9 @@
 - [How to attach your discord user to your patreon user](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-attach-your-discord-user-to-your-patreon-user)
 
 FFXIV Videos
-- [Olivia's Saddlebag Tutorial](https://www.youtube.com/watch?v=IOrntvSEdyw)
 - [Jolsn's Saddlebag Overview](https://www.youtube.com/watch?v=j9BJBl9I0w0)
 - [Chatters 1st Saddlebag Intro](https://youtu.be/n-AY47nnUnw)
+- [Olivia's Saddlebag Tutorial](https://www.youtube.com/watch?v=IOrntvSEdyw)
 
 WoW Videos
 - [Studen's realm transfer guide](https://youtu.be/85gAo9B_q7g?t=70)
