@@ -36,3 +36,24 @@ If you want to be alerted for every server in your region instead of just one at
 <img width="433" alt="image" src="https://user-images.githubusercontent.com/17516896/211573203-67bde3d9-76c8-411d-b14d-fc6ed7c7488a.png">
 
 9. After the Blizzard data updates (around 30 min past the hour) you will receive alerts on anything above or below your set parameters.
+
+10. OPTIONAL To monitor more than one realm use a json list instead, if you want help with formatting ask [chatgpt](https://chat.openai.com/chat):
+
+```
+[
+{
+  "region": "NA",
+  "homeRealmName": "Thrall",
+  "user_auctions": [
+    { "itemID": 194641, "price": 1000000000, "desired_state": "below" }
+  ]
+},
+{
+  "region": "NA",
+  "homeRealmName": "Emerald Dream",
+  "user_auctions": [
+    { "itemID": 194641, "price": 1000000000, "desired_state": "below" }
+  ]
+}
+]
+```
