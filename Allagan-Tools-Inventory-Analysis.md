@@ -73,7 +73,7 @@ Sale alert (use with `/ff sale-register`):
 {"item_ids":[21826,20744,35562,2731,7148,3023,35984,29682,7986,39378,2642,6460,4311,35573,6459,2236,30813,39391],"seller_id":"aadsadadsadfasdff9f07997a44d358411d504793e915d9","server":"Famfrit"}
 ```
 
-Undercut alert (use with `/ff undercut-register`):
+Undercut alert (use with `/ff undercut`):
 ```
 {"add_ids":[],"hq_only":false,"ignore_data_after_hours":720,"ignore_ids":[],"ignore_undercuts_with_quantity_over":9999,"seller_id":"aadsadadsadfasdff9f07997a44d358411d504793e915d9","server":"Famfrit"}
 ```
