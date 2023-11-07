@@ -25,6 +25,10 @@ Type `/ff undercut-unregister` to stop alerts and remove you from future alerts.
 - UC alerts will only automatically find items based on your seller_id if you are within the lowest 30 listings.
 - UC alerts rely on Universalis. Universalis only updates when an item a PC Player with [Dalamud Plugins](https://github.com/goatcorp/Dalamud) looks up an item on the market board. 
 - The bot may spam you when you are not undercut anymore because universalis has not updated. (This is why you we have `ignore_ids`)
+- You will need to allow messages from server members to receive direct message alerts from the bot. 
+
+<img width="656" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/63af2b36-9b11-4934-99e5-30fb342308da">
+
 
 ``UC alerts are still early right now we may have some downtime while we work out the bugs``
 
