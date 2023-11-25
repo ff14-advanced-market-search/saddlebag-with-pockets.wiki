@@ -23,7 +23,7 @@ The easy way to do this is:
 
 Often they will buy a ton more off you :)
 
-# Long Story: How does this work?
+# Additional Details: How does this work?
 
 This finds opportunities for you to go directly up to someone in game and ask if they would like to purchase the items you have to sell.  All gil earned is made by direct trading between you and the other player.  This is not a gil trading service and it is not a bot managed service. 
 
