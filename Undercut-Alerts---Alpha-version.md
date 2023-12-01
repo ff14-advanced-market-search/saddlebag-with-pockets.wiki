@@ -1,5 +1,7 @@
 # Introducing Undercut Alerts and Discord Bot
 
+[Link to webpage](https://saddlebagexchange.com/undercut)
+
 A discord bot that will revolutionize FFXIV markets! The bot reads through [Universalis crowd-sourced data](https://universalis.app/docs/index.html) and will message you whenever universalis says that you are undercut.
 
 These alerts require a free trial or the `Patreon Supporter` rank.  Either join our [patreon](https://www.patreon.com/indopan) or just join the discord and run the `/free-trial` command to get a one-month free trial of our advanced Patreon features.
