@@ -11,10 +11,27 @@ These alerts require a free trial or the `Patreon Supporter` rank.  Either join 
 
 <img width="590" alt="image" src="https://user-images.githubusercontent.com/17516896/225727554-226108e7-b7f2-443d-8118-a143c3b15b51.png">
 
-
 # Bot Commands
 
-<img width="298" alt="image" src="https://user-images.githubusercontent.com/17516896/214951813-338cda2a-37d8-4fca-b9be-45830212e540.png">
+<img width="865" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/ffae6d74-3745-40fb-b86e-bc90b4a37a7a">
+
+# Common questions
+
+* **Q:** I did undercuts for one retainer do i need to do it for everyone? 
+* **A:** No you only ever have to do this once per server, that will find your `seller_id` this is the same for all retainers on all characters on your server.  That seller_id is used to make the undercuts work.
+
+* **Q:** I dont see my retainer and get an error? 
+
+<img width="752" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/0e06dc70-8240-44b9-a4b5-48ae82b178aa">
+
+<img width="233" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/bd6a5ed6-464b-431c-9210-62d0d9d76a25">
+
+* **A:** go to universalis and see if you retainer is there, if not then universalis may be out of date, make sure you have Dalamund Plugins installed and then go to the marketboard in game and look up the item, that will update universalis
+
+
+<img width="837" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/2b27360d-12ab-452d-b824-b0ef969c990a">
+
+
 
 ## To Start Alerts
 Type `/ff undercut` in any discord channel which to add yourself to undercut alerts
