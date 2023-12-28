@@ -18,7 +18,7 @@ These alerts require a free trial or the `Patreon Supporter` rank.  Either join 
 # Common questions
 
 * **Q:** I did undercuts for one retainer do i need to do it for everyone? 
-* **A:** No you only ever have to do this once per server, that will find your `seller_id` this is the same for all retainers on all characters on your server.  That seller_id is used to make the undercuts work.
+* **A:** No you only ever have to do this once per server, that will find your `seller_id` this is the same for all retainers on all characters on your server and used to make the undercuts work.
 
 * **Q:** I dont see my retainer and get an error? 
 
