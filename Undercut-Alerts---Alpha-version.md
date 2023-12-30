@@ -15,24 +15,6 @@ These alerts require a free trial or the `Patreon Supporter` rank.  Either join 
 
 <img width="865" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/ffae6d74-3745-40fb-b86e-bc90b4a37a7a">
 
-# Common questions
-
-* **Q:** I did undercuts for one retainer do i need to do it for everyone? 
-* **A:** No you only ever have to do this once per server, that will find your `seller_id` this is the same for all retainers on all characters on your server and used to make the undercuts work.
-
-* **Q:** I dont see my retainer and get an error? 
-
-<img width="752" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/0e06dc70-8240-44b9-a4b5-48ae82b178aa">
-
-<img width="233" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/bd6a5ed6-464b-431c-9210-62d0d9d76a25">
-
-* **A:** go to universalis and see if you retainer is there, if not then universalis may be out of date, make sure you have Dalamund Plugins installed and then go to the marketboard in game and look up the item, that will update universalis
-
-
-<img width="837" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/2b27360d-12ab-452d-b824-b0ef969c990a">
-
-
-
 ## To Start Alerts
 Type `/ff undercut` in any discord channel which to add yourself to undercut alerts
 
@@ -170,3 +152,30 @@ To update the data in real-time follow these steps:
 3. Once you see the listings on the market board then universalis will update.
 4. Check that universalis has your retainer and listing visible on the bottom 30 auctions by the lowest price.
 5. Our data will update shortly after that and you will get an alert if undercut.
+
+
+# Common questions
+
+* **Q:** I did undercuts for one retainer do i need to do it for everyone? 
+* **A:** No you only ever have to do this once per server, that will find your `seller_id` this is the same for all retainers on all characters on your server and used to make the undercuts work.
+
+* **Q:** Why are some of my items are undercut, but not showing up in alerts?
+* **A:** Undercut alerts and all saddlebag data comes from Universalis.  Universalis is crowdsourced and updates when "someone" who has DalamudPlugins installed, looks at an item on the marketboard in game. Look for the last updated time on universalis if is very old then go look up the item yourself to update the data.
+
+<img width="249" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/d2e4347d-b9d8-493a-a76b-65159a3febb7">
+
+* **Q:** I changed items in my retainers and the undercuts are wrong. 
+* **A:** Universalis does not update when you change your retainers.  Universalis is crowdsourced and updates when "someone" who has DalamudPlugins installed, looks at an item on the marketboard in game. 
+
+* **Q:** Do I need to update Universalis by looking up items on the marketboard every time I add an item?
+* **A:** That does help, but it is not necessary. If you want it updated immediately then yes look it up.  Otherwise someone will eventually update it. Thats how crowdsourced works.
+
+* **Q:** I dont see my retainer and get an error? 
+
+<img width="752" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/0e06dc70-8240-44b9-a4b5-48ae82b178aa">
+
+<img width="233" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/bd6a5ed6-464b-431c-9210-62d0d9d76a25">
+
+* **A:** go to universalis and see if you retainer is there, if not then universalis may be out of date, make sure you have Dalamund Plugins installed and then go to the marketboard in game and look up the item, that will update universalis
+
+<img width="837" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/2b27360d-12ab-452d-b824-b0ef969c990a">
