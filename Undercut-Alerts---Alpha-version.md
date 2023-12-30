@@ -167,7 +167,7 @@ To update the data in real-time follow these steps:
 * **Q: I changed items in my retainers and the undercuts are wrong.** 
 * **A:** Universalis does not update when you change your retainers.  Universalis is crowdsourced and updates when "someone" who has DalamudPlugins installed, looks at an item on the marketboard in game. 
 
-* **Q: Do I need to update Universalis by looking up items on the marketboard every time I add an item? ** 
+* **Q: Do I need to update Universalis by looking up items on the marketboard every time I add an item?** 
 * **A:** That does help, but it is not necessary. If you want it updated immediately then yes look it up.  Otherwise someone will eventually update it. Thats how crowdsourced works.
 
 * **Q: I dont see my retainer and get an error?** 
