@@ -156,21 +156,21 @@ To update the data in real-time follow these steps:
 
 # Common questions
 
-* **Q:** I did undercuts for one retainer do i need to do it for everyone? 
+* **Q: I did undercuts for one retainer do i need to do it for everyone?** 
 * **A:** No you only ever have to do this once per server, that will find your `seller_id` this is the same for all retainers on all characters on your server and used to make the undercuts work.
 
-* **Q:** Why are some of my items are undercut, but not showing up in alerts?
+* **Q: Why are some of my items are undercut, but not showing up in alerts?** 
 * **A:** Undercut alerts and all saddlebag data comes from Universalis.  Universalis is crowdsourced and updates when "someone" who has DalamudPlugins installed, looks at an item on the marketboard in game. Look for the last updated time on universalis if is very old then go look up the item yourself to update the data.
 
 <img width="249" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/d2e4347d-b9d8-493a-a76b-65159a3febb7">
 
-* **Q:** I changed items in my retainers and the undercuts are wrong. 
+* **Q: I changed items in my retainers and the undercuts are wrong.** 
 * **A:** Universalis does not update when you change your retainers.  Universalis is crowdsourced and updates when "someone" who has DalamudPlugins installed, looks at an item on the marketboard in game. 
 
-* **Q:** Do I need to update Universalis by looking up items on the marketboard every time I add an item?
+* **Q: Do I need to update Universalis by looking up items on the marketboard every time I add an item? ** 
 * **A:** That does help, but it is not necessary. If you want it updated immediately then yes look it up.  Otherwise someone will eventually update it. Thats how crowdsourced works.
 
-* **Q:** I dont see my retainer and get an error? 
+* **Q: I dont see my retainer and get an error?** 
 
 <img width="752" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/0e06dc70-8240-44b9-a4b5-48ae82b178aa">
 
