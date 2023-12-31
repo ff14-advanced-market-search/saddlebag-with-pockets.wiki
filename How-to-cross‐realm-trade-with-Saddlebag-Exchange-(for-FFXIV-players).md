@@ -10,6 +10,13 @@ Theres a few differences between the games but trading in between the wow market
 
 3. Auctions in wow can expire (can be set to 12 hrs. 24 hours or 48 hours) and it costs a certain amount to post an item based on its vendor sell price (higher vendor prices = more expensive to post)
 
+
+## wow token
+
+The wow token changes many game aspects.  In wow theres an item called the wow token.  You can buy it from the blizzard store for $20 and sell it on the Auctionhouse for gold (usually 200k to 400k).  This lets you buy gold if you want.
+
+If you buy the token with gold then you can convert it into either a month of game time or $15 in game credit.  This means that if you can earn lots of wow gold your game can be 100% free.
+
 ## data differences 
 
 With the data also note wow only updates once per hour, but this comes direct for blizzard and everything is perfecty accurate.  So you dont get immediate updates on stuff, but the data will only ever be 1 hr old.  You can see when those updates happen here:
