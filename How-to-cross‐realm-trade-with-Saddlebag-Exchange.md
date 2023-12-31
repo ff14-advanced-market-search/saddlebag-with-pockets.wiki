@@ -1,4 +1,4 @@
-In wow the difference is that theres no retainers, no limits on amount of what you can trade, you can sell items immediately after making an alt and that any stackable items are region wide. 
+[In wow the difference is that theres no retainers, no limits on amount of what you can trade, you can sell items immediately after making an alt and that any stackable items are region wide. 
 
 With the data also note wow only updates once per hour, but this comes direct for blizzard and everything is perfecty accurate.  So you dont get immediate updats on stuff, but you also dont have certain items that will have data that never gets updated or only gets updated once every few days.  You can see when those updates happen here:
 
@@ -10,15 +10,15 @@ Basically heres the top ways to use saddlebag for wow:
 
 1. use the marketshare searches or best deals to find good items to search for:
 
-https://saddlebagexchange.com/wow/marketshare
-https://saddlebagexchange.com/wow/legacy-marketshare
-https://saddlebagexchange.com/wow/best-deals
+* https://saddlebagexchange.com/wow/marketshare
+* https://saddlebagexchange.com/wow/legacy-marketshare
+* https://saddlebagexchange.com/wow/best-deals
 
 2. search for good deals on those using the mega-alerts, shopping list or best deals:
 
-https://github.com/ff14-advanced-market-search/mega-alerts/blob/main/README.md
-https://saddlebagexchange.com/wow/shopping-list
-https://saddlebagexchange.com/wow/best-deals
+* https://github.com/ff14-advanced-market-search/mega-alerts/blob/main/README.md
+* https://saddlebagexchange.com/wow/shopping-list
+* https://saddlebagexchange.com/wow/best-deals
 
 
 3. use the export search to find the best realm with the highest population to sell those items on
@@ -27,5 +27,5 @@ https://saddlebagexchange.com/wow/export-search
 
 4. use the undercut addon / webpage to check on your deals (usually wait after you log bag in or 1 hour after posting to use this so the data updates):
 
-https://www.curseforge.com/wow/addons/saddlebag-exchange
-https://saddlebagexchange.com/wow/region-undercut
+* https://www.curseforge.com/wow/addons/saddlebag-exchange
+* https://saddlebagexchange.com/wow/region-undercut
