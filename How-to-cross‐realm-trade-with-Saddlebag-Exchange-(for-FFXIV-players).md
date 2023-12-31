@@ -1,8 +1,22 @@
-In wow the difference from ffxiv is that theres no retainers, no limits on amount of what you can trade, you can sell items immediately after making an alt and that any stackable items are region wide. 
+# Difference from ffxiv 
+
+Theres a few differences between the games but trading in between the wow marketboard (aka the Auctionhouse) is very similar.
+
+## major differences in selling
+
+1. In wow the difference from ffxiv is that theres no retainers, no limits on amount of what you can trade, you can sell items immediately after making an alt
+
+2. Any stackable items are region wide so no point in cross realm trading commodities 
+
+3. Auctions in wow can expire (can be set to 12 hrs. 24 hours or 48 hours) and it costs a certain amount to post an item based on its vendor sell price (higher vendor prices = more expensive to post)
+
+## data differences 
 
 With the data also note wow only updates once per hour, but this comes direct for blizzard and everything is perfecty accurate.  So you dont get immediate updates on stuff, but the data will only ever be 1 hr old.  You can see when those updates happen here:
 
 https://saddlebagexchange.com/wow/upload-timers
+
+# How to earn gold with cross realm trading 
 
 So the best way to make gold in wow is to trade across severs like in ffxiv. The difference is that you want 2 accounts open in 2 game windows, you then use this to trade hand to hand the items you want to sell between your alts. This is pretty easy to do with the wow game client and lets you buy and sell items anywhere instead of buying from anywhere and only selling on your home realm. So you just set up alts everywhere and buy and sell anything that doesn't stack like recipes, gear, toys, mounts, pets, wow glamors (called transmog), etc.
 
