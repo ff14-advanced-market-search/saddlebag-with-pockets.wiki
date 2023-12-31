@@ -10,6 +10,12 @@ Theres a few differences between the games but trading in between the wow market
 
 3. Auctions in wow can expire (can be set to 12 hrs. 24 hours or 48 hours) and it costs a certain amount to post an item based on its vendor sell price (higher vendor prices = more expensive to post)
 
+4. In wow addons are not vilified and are actively encouraged and supported by blizzard.  For the Auctionhouse you should use these
+
+* https://www.curseforge.com/wow/addons/tradeskill-master
+* https://www.curseforge.com/wow/addons/auctionator
+* https://www.curseforge.com/wow/addons/journalator
+
 
 ## wow token
 
