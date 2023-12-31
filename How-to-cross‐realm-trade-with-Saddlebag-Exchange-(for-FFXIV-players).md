@@ -25,7 +25,7 @@ Basically heres the top ways to use saddlebag for wow:
 
 * https://saddlebagexchange.com/wow/export-search
 
-4. use the undercut addon / webpage to check on your deals (usually wait after you log bag in or 1 hour after posting to use this so the api data from blizzard updates):
+4. use the undercut addon / webpage to check on your deals (usually wait after you log back in or 1 hour after posting items so the api data from blizzard updates):
 
 * https://www.curseforge.com/wow/addons/saddlebag-exchange
 * https://saddlebagexchange.com/wow/region-undercut
