@@ -4,7 +4,7 @@ With the data also note wow only updates once per hour, but this comes direct fo
 
 https://saddlebagexchange.com/wow/upload-timers
 
-So the best way to make gold in wow is to trade like in ffxiv, the difference is that you want 2 accounts open in 2 game windows, you then use this to trade hand to hand the items you want to sell between your alts. This is pretty easy to do with the wow game client and lets you buy and sell items anywhere instead of buying from anywhere and only selling on your home realm. So you just set up alts everywhere and buy and sell anything that doesn't stack like recipes, gear, toys, mounts, pets, wow glamors (called transmog), etc.
+So the best way to make gold in wow is to trade across severs like in ffxiv. The difference is that you want 2 accounts open in 2 game windows, you then use this to trade hand to hand the items you want to sell between your alts. This is pretty easy to do with the wow game client and lets you buy and sell items anywhere instead of buying from anywhere and only selling on your home realm. So you just set up alts everywhere and buy and sell anything that doesn't stack like recipes, gear, toys, mounts, pets, wow glamors (called transmog), etc.
 
 Basically heres the top ways to use saddlebag for wow:
 
