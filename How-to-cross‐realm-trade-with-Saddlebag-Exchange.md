@@ -23,7 +23,7 @@ Basically heres the top ways to use saddlebag for wow:
 
 3. use the export search to find the best realm with the highest population to sell those items on
 
-https://saddlebagexchange.com/wow/export-search
+* https://saddlebagexchange.com/wow/export-search
 
 4. use the undercut addon / webpage to check on your deals (usually wait after you log bag in or 1 hour after posting to use this so the data updates):
 
