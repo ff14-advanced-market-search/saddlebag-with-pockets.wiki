@@ -56,6 +56,7 @@ WoW:
 - [Basic overview on how to use Saddlebag Exchange for cross realm trading](https://reddit.com/r/wow/s/R21pFM0axH)
 - [How to trade using our WoW Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-WoW-Market-Overview)
 - [A WoW Crafters Guide for using "Commodity Shortage Futures"](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-Crafters-Guide-for-using-%22Commodity-Shortage-Futures%22)
+- [How to use wow features for ffxiv players and a quick cross realm trading overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-cross%E2%80%90realm-trade-with-Saddlebag-Exchange-(for-FFXIV-players)
 
 ## Other Wiki's and Dev Stuff
 FFXIV:
