@@ -1,4 +1,4 @@
-[In wow the difference is that theres no retainers, no limits on amount of what you can trade, you can sell items immediately after making an alt and that any stackable items are region wide. 
+In wow the difference from ffxiv is that theres no retainers, no limits on amount of what you can trade, you can sell items immediately after making an alt and that any stackable items are region wide. 
 
 With the data also note wow only updates once per hour, but this comes direct for blizzard and everything is perfecty accurate.  So you dont get immediate updats on stuff, but you also dont have certain items that will have data that never gets updated or only gets updated once every few days.  You can see when those updates happen here:
 
