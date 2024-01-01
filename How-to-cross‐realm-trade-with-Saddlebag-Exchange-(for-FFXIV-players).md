@@ -35,26 +35,28 @@ https://saddlebagexchange.com/wow/upload-timers
 
 So the best way to make gold in wow is to trade across severs like in ffxiv. The difference is that you want 2 accounts open in 2 game windows, you then use this to trade hand to hand the items you want to sell between your alts. This is pretty easy to do with the wow game client and lets you buy and sell items anywhere instead of buying from anywhere and only selling on your home realm. So you just set up alts everywhere and buy and sell anything that doesn't stack like recipes, gear, toys, mounts, pets, wow glamors (called transmog), etc.
 
+# tldr how to make gold with saddlebagexchange.com step by step
+
 Basically heres the top ways to use saddlebag for wow:
 
-1. use the marketshare searches or best deals to find good items to search for:
+1. Use the marketshare searches or best deals to find good items you make want to look for and buy or items to craft (if you have professions):
 
 * https://saddlebagexchange.com/wow/marketshare
 * https://saddlebagexchange.com/wow/legacy-marketshare
 * https://saddlebagexchange.com/wow/best-deals
 
-2. search for good deals on those using the mega-alerts, shopping list or best deals:
+2. Search for good deals on those items using the mega-alerts, shopping list or best deals, then buy them (if not crafting):
 
 * https://github.com/ff14-advanced-market-search/mega-alerts/blob/main/README.md
 * https://saddlebagexchange.com/wow/shopping-list
 * https://saddlebagexchange.com/wow/best-deals
 
 
-3. use the export search to find the best realm with the highest population to sell those items on
+3. Use the export search to find the best realm with the highest population to sell any items you buy or craft.
 
 * https://saddlebagexchange.com/wow/export-search
 
-4. use the undercut addon / webpage to check on your deals (usually wait after you log back in or 1 hour after posting items so the api data from blizzard updates):
+4. Use the undercut addon / webpage to check on the items you have listed on the AH (usually wait after you log back in or 1 hour after posting items so the api data from blizzard updates):
 
 * https://www.curseforge.com/wow/addons/saddlebag-exchange
 * https://saddlebagexchange.com/wow/region-undercut
