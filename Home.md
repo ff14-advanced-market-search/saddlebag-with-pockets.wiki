@@ -17,7 +17,7 @@ FFXIV Videos
 
 WoW Videos
 - [Studen's realm transfer guide](https://youtu.be/85gAo9B_q7g?t=70)
-- [Scuffed WoW Sniping Guide with Discord Bot (Saddlebag Exchange)](https://www.youtube.com/watch?v=wDx5LRcc6Bc)
+- [Scuffed WoW MEGA ALERTS Sniping Guide with Discord Bot (Saddlebag Exchange)](https://www.youtube.com/watch?v=wDx5LRcc6Bc)
 
 ## Alert Guides:
 - [FFXIV Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version)
