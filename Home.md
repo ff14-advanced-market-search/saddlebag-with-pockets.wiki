@@ -30,10 +30,10 @@ WoW Videos
 
 
 ## WoW Alert Guides
+- [Azeroth Auction Assassin a standalone blizzard api discount sniper](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin)
 - [WoW Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Discord-Undercut-Alerts) and [addon](https://www.curseforge.com/wow/addons/saddlebag-exchange)
 - [WoW Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-discord-price-sniper-and-spike-alerts)
-- [How to setup MEGA Alerts standalone blizzard api sniper](https://github.com/ff14-advanced-market-search/mega-alerts#readme)
-- [How to update mega-alerts in pycharm](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-update-Mega%E2%80%90Alerts-in-pycharm)
+
 
 ## Game Guides
 
