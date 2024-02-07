@@ -13,9 +13,9 @@ Basically heres the top ways to use saddlebag for wow:
 * https://saddlebagexchange.com/wow/best-deals
 * https://temp.saddlebagexchange.com/megaitemnames
 
-2. **Buy low**: Search for good deals on those items using the mega-alerts, shopping list or best deals, then buy them (if not crafting):
+2. **Buy low**: Search for good deals on those items using the Azeroth Auction Assassin, shopping list or best deals, then buy them (if not crafting):
 
-* https://github.com/ff14-advanced-market-search/mega-alerts/blob/main/README.md
+* https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/blob/main/README.md
 * https://saddlebagexchange.com/wow/shopping-list
 * https://saddlebagexchange.com/wow/best-deals
 
