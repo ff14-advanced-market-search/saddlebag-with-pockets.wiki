@@ -4,7 +4,7 @@
 
 # tldr how to make gold with saddlebagexchange.com step by step
 
-Basically heres the top ways to use saddlebag for wow:
+Heres some of the top ways to use saddlebag for wow made simple for new users:
 
 1. **Figure out what to sell**: Use the marketshare searches or best deals to find good items you make want to look for and buy or items to craft (if you have professions):
 
