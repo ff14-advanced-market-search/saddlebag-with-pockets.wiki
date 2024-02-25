@@ -72,6 +72,7 @@ Sale alert (use with `/ff sale-register`):
 ```
 {"item_ids":[21826,20744,35562,2731,7148,3023,35984,29682,7986,39378,2642,6460,4311,35573,6459,2236,30813,39391],"seller_id":"aadsadadsadfasdff9f07997a44d358411d504793e915d9","server":"Famfrit"}
 ```
+![image](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/b2496327-c429-400c-aac4-4af712a6be10)
 
 Undercut alert (use with `/ff undercut`):
 ```
