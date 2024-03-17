@@ -9,6 +9,7 @@
 
 - [How to set your home server in FFXIV or WoW](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Setting-your-home-server)
 - [How to attach your discord user to your patreon user](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-attach-your-discord-user-to-your-patreon-user)
+- [TLDR; How to make gold cross realm trading](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading)
 
 FFXIV Videos
 - [Jolsn's Saddlebag Overview](https://www.youtube.com/watch?v=j9BJBl9I0w0)
