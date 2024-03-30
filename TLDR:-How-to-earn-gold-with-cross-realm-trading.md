@@ -8,17 +8,16 @@ Heres some of the top ways to use saddlebag for wow made simple for new users:
 
 1. **Figure out what to sell**: Use the marketshare searches or best deals to find good items you make want to look for and buy or items to craft (if you have professions):
 
+* https://saddlebagexchange.com/wow/best-deals
 * https://saddlebagexchange.com/wow/marketshare
 * https://saddlebagexchange.com/wow/legacy-marketshare
-* https://saddlebagexchange.com/wow/best-deals
 * https://temp.saddlebagexchange.com/megaitemnames
 
 2. **Buy low**: Search for good deals on those items using the Azeroth Auction Assassin, shopping list or best deals, then buy them (if not crafting):
 
+* https://saddlebagexchange.com/wow/best-deals
 * https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/blob/main/README.md
 * https://saddlebagexchange.com/wow/shopping-list
-* https://saddlebagexchange.com/wow/best-deals
-
 
 3. **Sell High**: Use the export search to find the best realm with the highest population to sell any items you buy or craft.
 
