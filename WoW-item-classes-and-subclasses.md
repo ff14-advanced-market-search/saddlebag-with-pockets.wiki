@@ -156,7 +156,8 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
         "Holiday": 3,
         "Other": 4,
         "Mount": 5,
-        "Mount Equipment": 6
+        "Mount Equipment": 6,
+        "Toys": 199
     },
     "Glyph": {
         "Warrior": 1,
