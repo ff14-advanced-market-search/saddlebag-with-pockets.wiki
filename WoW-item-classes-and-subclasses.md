@@ -23,6 +23,8 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
 
 ## subclasses
 
+note that toys are scrapped from wowhead and a custom category, that we change manually in the db
+
 ```
 {
     "Consumable": {
