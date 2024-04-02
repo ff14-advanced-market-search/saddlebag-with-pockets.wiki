@@ -4,8 +4,9 @@
 
 [converted with this tool](https://kevinswiber.github.io/postman2openapi/)
 
-# curl example with ip
+# curl examples
 
+Using DNS record. Note `http` must be used with http://api.saddlebagexchange.com, https doesnt work because of some cloudflare stuff
 ```
 $ curl -s -X POST \
     http://api.saddlebagexchange.com/api/seller/ \
@@ -21,10 +22,35 @@ $ curl -s -X POST \
   "seller_id": "590362b2eb930741fc65059060033d10e6415743f6e677ec822ba6b2074bf8d4"
 }
 ```
-Using DNS record. Note `https` must be used with https://api.saddlebagexchange.com
+
+another to try
+
+```
+curl -s -X POST \
+    http://api.saddlebagexchange.com/api/scan/ \
+    -H 'Accept: application/json' \
+    -H 'Content-Type: application/json' \
+    -d '{
+        "preferred_roi": 99, 
+        "min_profit_amount": 10000,
+        "min_desired_avg_ppu": 10000,
+        "min_stack_size": 1,
+        "hours_ago": 168,
+        "min_sales": 2,
+        "hq": false,
+        "home_server": "Yojimbo",
+        "filters": [0],
+        "region_wide": false,
+        "include_vendor": false,
+        "show_out_stock": true
+    }' | jq .
+```
+
+curl example with ip
+
 ```
 $ curl -s -X POST \
-    https://api.saddlebagexchange.com/api/seller/ \
+    http://api.saddlebagexchange.com/api/seller/ \
     -H 'Accept: application/json' \
     -H 'Content-Type: application/json' \
     -d '{
