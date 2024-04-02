@@ -50,7 +50,7 @@ curl example with ip
 
 ```
 $ curl -s -X POST \
-    http://api.saddlebagexchange.com/api/seller/ \
+    http://1.2.3.4/api/seller/ \
     -H 'Accept: application/json' \
     -H 'Content-Type: application/json' \
     -d '{
