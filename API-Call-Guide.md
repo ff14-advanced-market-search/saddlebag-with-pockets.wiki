@@ -8,7 +8,7 @@
 
 ```
 $ curl -s -X POST \
-    http://1.2.3.4/api/seller/ \
+    http://api.saddlebagexchange.com/api/seller/ \
     -H 'Accept: application/json' \
     -H 'Content-Type: application/json' \
     -d '{
