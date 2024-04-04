@@ -1,6 +1,6 @@
 # Price Discount Sniper and Price Spike Alerts
 
-A discord bot that will alert you when prices are low on items you want to buy or when prices are high on items you want to sell! The bot reads through [Universalis crowd sourced data](https://universalis.app/docs/index.html) and will message you whenever universalis says that you are undercut.  
+A discord bot that will alert you when prices are low on items you want to buy or when prices are high on items you want to sell! The bot reads through [Universalis crowd sourced data](https://universalis.app/docs/index.html) and will message you with a DM whenever universalis finds items matching your price floor or ceiling.
 
 When sniping for deals this will show you the cheapest price in your region.  If you don't know how to travel to other datacenters in your region, [then watch this guide on how to do that.](https://www.youtube.com/watch?v=BwBMwXadUNI&feature=youtu.be)
 
