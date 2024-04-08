@@ -6,7 +6,7 @@
 
 Heres some of the top ways to use saddlebag for wow made simple for new users:
 
-1. **Figure out what to sell**: Use the marketshare searches or best deals to find good items you make want to look for and buy or items to craft (if you have professions):
+1. **Figure out what to sell**: Use the marketshare searches or best deals to find good items to buy or craft (if you have professions):
 
 * https://saddlebagexchange.com/wow/best-deals/recommended
 * https://saddlebagexchange.com/wow/marketshare
