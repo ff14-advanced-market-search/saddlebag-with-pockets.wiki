@@ -37,7 +37,9 @@ If you want to be alerted for every server in your region instead of just one at
 
 9. After the Blizzard data updates (around 30 min past the hour) you will receive alerts on anything above or below your set parameters.
 
-10. OPTIONAL To monitor more than one realm use a json list instead, if you want help with formatting ask [chatgpt](https://chat.openai.com/chat):
+# Get alerts for multiple realms
+
+OPTIONAL To monitor more than one realm use a json list instead, if you want help with formatting ask [chatgpt](https://chat.openai.com/chat):
 
 ```
 [
