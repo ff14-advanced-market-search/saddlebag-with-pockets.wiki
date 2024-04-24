@@ -47,16 +47,16 @@ OPTIONAL To monitor more than one realm use a json list instead, if you want hel
   "region": "NA",
   "homeRealmName": "Thrall",
   "user_auctions": [
-    { "itemID": 194641, "price": 1000000000, "desired_state": "below" },
-    { "itemID": 420420, "price": 1000000000, "desired_state": "below" }
+    { "itemID": 194641, "price": 1000000000, "desired_state": "above" },
+    { "itemID": 420420, "price": 1000000000, "desired_state": "above" }
   ]
 },
 {
   "region": "NA",
   "homeRealmName": "Emerald Dream",
   "user_auctions": [
-    { "itemID": 194641, "price": 1000000000, "desired_state": "below" },
-    { "itemID": 420420, "price": 1000000000, "desired_state": "below" }
+    { "itemID": 194641, "price": 1000000000, "desired_state": "above" },
+    { "itemID": 420420, "price": 1000000000, "desired_state": "above" }
   ]
 }
 ]
