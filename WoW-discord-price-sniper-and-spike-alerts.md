@@ -1,4 +1,4 @@
-# WoW Dragonflight Price Sniper
+# Saddlebag Discord Bot Price Sniper
 
 Available to patreons and free trial members.
 
