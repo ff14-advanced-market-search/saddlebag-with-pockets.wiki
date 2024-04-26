@@ -20,6 +20,8 @@ FFXIV Videos
 WoW Videos
 - [Studen's realm transfer guide](https://youtu.be/85gAo9B_q7g?t=70)
 - [Scuffed WoW MEGA ALERTS Sniping Guide with Discord Bot (Saddlebag Exchange)](https://www.youtube.com/watch?v=wDx5LRcc6Bc)
+- [Canadia_tv stream](https://www.twitch.tv/videos/2130046947?t=02h07m26s)
+- [Modest millions interview](https://www.youtube.com/watch?v=nsMQ5aaihRY)
 
 WoWHead Articles:
 - [New Best Deals!!!](https://www.wowhead.com/news/brutosaur-and-bmah-and-saddlebag-exchange-demos-wowhead-economy-weekly-wrap-up-338729)
