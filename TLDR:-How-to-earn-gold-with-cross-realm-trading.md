@@ -17,6 +17,7 @@ Heres some of the top ways to use saddlebag for wow made simple for new users:
 
 * https://saddlebagexchange.com/wow/best-deals/recommended
 * https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/blob/main/README.md
+* https://saddlebagexchange.com/wow/price-alert
 * https://saddlebagexchange.com/wow/shopping-list
 
 3. **Sell High**: Use the export search to find the best realm with the highest population to sell any items you buy or craft.
