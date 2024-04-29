@@ -29,6 +29,7 @@ WoWHead Articles:
 - [Launch of Cross Realm Trading](https://www.wowhead.com/news/saddlebag-exchange-spotlight-wowhead-economy-weekly-wrap-up-286-333911)
 
 ## Alert Guides:
+- [Note on Universalis price data](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-update-ffxiv-price-data-on-universalis)
 - [FFXIV Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version)
 - [FFXIV Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Price-Sniper-and-Item-Price-Alerts)
 - [What to do if your FFXIV undercut alerts are incorrect?](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F)
