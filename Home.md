@@ -27,6 +27,7 @@ WoWHead Articles:
 - [New Best Deals!!!](https://www.wowhead.com/news/brutosaur-and-bmah-and-saddlebag-exchange-demos-wowhead-economy-weekly-wrap-up-338729)
 - [Azeroth Auction Assassin Launch](https://www.wowhead.com/news/azeroth-auction-assassin-new-ah-sniper-tool-wowhead-economy-weekly-wrap-up-314-337662)
 - [Launch of Cross Realm Trading](https://www.wowhead.com/news/saddlebag-exchange-spotlight-wowhead-economy-weekly-wrap-up-286-333911)
+- [server transfer trade search](https://www.wowhead.com/news/alt-renown-catchup-and-crafing-order-updates-on-dragonflight-beta-wowhead-329760)
 
 ## Alert Guides:
 - [Note on Universalis price data](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-update-ffxiv-price-data-on-universalis)
