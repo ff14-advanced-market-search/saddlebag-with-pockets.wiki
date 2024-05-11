@@ -73,14 +73,16 @@ WoW:
 - [How-to-travel-to-russian-realms-on-EU-region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-russian-realms-on-EU-region)
 
 ## Other Wiki's and Dev Stuff
-FFXIV:
+Dev Stuff: 
+- [Public Postman](https://www.postman.com/restless-zodiac-865092/workspace/saddlebag-exchange-public-api)
 - [FFXIV API Call Guide](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/API-Call-Guide)
+- [WoW API Call Guide: Part 2 (WoW API)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/API-Call-Guide:-Part-2-(WoW-API))
+
+FFXIV:
 - [FFXIV Item categories ids and list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Item-categories-ids-and-list)
 - [FFXIV How to find the item id of any item in FFXIV?](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Getting-item-names)
 - [FFXIV Showcase screenshots](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Showcase-screenshots)
 
 WoW:
-
-- [WoW API Call Guide: Part 2 (WoW API)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/API-Call-Guide:-Part-2-(WoW-API))
 - [WoW item classes and subclasses](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-item-classes-and-subclasses)
 - [WoW realm populations](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Retail-Realm-Population)
