@@ -28,6 +28,7 @@ WoWHead Articles:
 - [Azeroth Auction Assassin Launch](https://www.wowhead.com/news/azeroth-auction-assassin-new-ah-sniper-tool-wowhead-economy-weekly-wrap-up-314-337662)
 - [Launch of Cross Realm Trading](https://www.wowhead.com/news/saddlebag-exchange-spotlight-wowhead-economy-weekly-wrap-up-286-333911)
 - [server transfer trade search](https://www.wowhead.com/news/alt-renown-catchup-and-crafing-order-updates-on-dragonflight-beta-wowhead-329760)
+- [icy veins](https://www.icy-veins.com/forums/topic/77444-azeroth-auction-assassin-discount-sniper-app/)
 
 ## Alert Guides:
 - [Note on Universalis price data](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-update-ffxiv-price-data-on-universalis)
