@@ -4,6 +4,7 @@
 - [Alert Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#alert-guides)
 - [Game Specific Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#game-guides)
 - [Other Wiki's and Dev Stuff](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#other-wikis-and-dev-stuff)
+- [Discord Webpage](https://discord.com/servers/saddlebag-exchange-973380473281724476)
 
 ## Website Guides
 
