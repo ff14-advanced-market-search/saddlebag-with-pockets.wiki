@@ -1,3 +1,7 @@
+Credits to https://www.wowprogress.com for providing population data.
+
+This was added mid-dragonflight, I'll update this one day.
+
 # NA
 
 | id   | realmNames                                                                                                                       | popBlizz | popWoWProgress | rankWoWProgress |
