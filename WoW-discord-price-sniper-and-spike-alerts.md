@@ -1,6 +1,6 @@
 # Saddlebag Discord Bot Price Sniper
 
-Available to patreons and free trial members.
+Available to [discord subscribers](https://discord.com/servers/saddlebag-exchange-973380473281724476), [patreons](https://www.patreon.com/indopan) and free trial members.
 
 Now with a `quantity` option to snipe based on quantity or price!
 
