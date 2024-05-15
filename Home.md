@@ -89,3 +89,4 @@ FFXIV:
 WoW:
 - [WoW item classes and subclasses](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-item-classes-and-subclasses)
 - [WoW realm populations](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Retail-Realm-Population)
+- [Wow item list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Item-List)
