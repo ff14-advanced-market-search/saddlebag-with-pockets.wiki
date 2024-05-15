@@ -85,6 +85,7 @@ FFXIV:
 - [FFXIV Item categories ids and list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Item-categories-ids-and-list)
 - [FFXIV How to find the item id of any item in FFXIV?](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Getting-item-names)
 - [FFXIV Showcase screenshots](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Showcase-screenshots)
+- [FFXIV-Item-List](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Item-List)
 
 WoW:
 - [WoW item classes and subclasses](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-item-classes-and-subclasses)
