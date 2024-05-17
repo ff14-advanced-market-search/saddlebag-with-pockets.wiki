@@ -2,7 +2,7 @@
 
 [How to trade tutorial](https://www.youtube.com/watch?v=ZVcOFHonH10)
 
-# tldr how to make gold with saddlebagexchange.com step by step
+# tldr how to make gold with the 4 step process 
 
 Heres some of the top ways to use saddlebag for wow made simple for new users:
 
