@@ -10,6 +10,7 @@
 
 - [How to set your home server in FFXIV or WoW](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Setting-your-home-server)
 - [How to attach your discord user to your patreon user](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-attach-your-discord-user-to-your-patreon-user)
+- [Do not copy and paste commands. Click the sticky!](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Do-not-copy-and-paste-commands.-Click-the-sticky!)
 - [TLDR; How to make gold cross realm trading](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading)
 - [AAA wiki](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki)
 
