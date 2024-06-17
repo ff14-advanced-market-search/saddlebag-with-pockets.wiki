@@ -10,6 +10,7 @@ Heres some of the top ways to use saddlebag for wow made simple for new users:
 
 * [best-deals](https://saddlebagexchange.com/wow/best-deals/recommended)
 * [marketshare](https://saddlebagexchange.com/wow/marketshare)
+* [marketshare crafting recommendations](https://saddlebagexchange.com/wow/marketshare/recommended)
 * [legacy-marketshare](https://saddlebagexchange.com/wow/legacy-marketshare)
 * [pet-marketshare](https://saddlebagexchange.com/wow/pet-marketshare)
 * [raw stats](https://temp.saddlebagexchange.com/megaitemnames)
