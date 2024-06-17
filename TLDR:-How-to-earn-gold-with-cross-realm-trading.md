@@ -9,7 +9,7 @@ Heres some of the top ways to use saddlebag for wow made simple for new users:
 1. **What to look for?**: Use the marketshare searches or best deals to find good items to buy or craft (if you have professions):
 
 * [best-deals](https://saddlebagexchange.com/wow/best-deals/recommended)
-* [marketshare](https://saddlebagexchange.com/wow/marketshare)
+* [marketshare](https://saddlebagexchange.com/wow/marketshare/recommended)
 * [legacy-marketshare](https://saddlebagexchange.com/wow/legacy-marketshare)
 * [pet-marketshare](https://saddlebagexchange.com/wow/pet-marketshare)
 * [raw stats](https://temp.saddlebagexchange.com/megaitemnames)
