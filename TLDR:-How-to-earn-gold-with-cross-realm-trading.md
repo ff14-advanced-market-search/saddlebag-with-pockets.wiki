@@ -12,7 +12,7 @@ Use the marketshare searches or best deals to find good items to sell or craft (
 
 * [best-deals](https://saddlebagexchange.com/wow/best-deals/recommended)
 * [marketshare](https://saddlebagexchange.com/wow/marketshare)
-* [marketshare crafting recommendations](https://saddlebagexchange.com/wow/marketshare/recommended)
+* [marketshare recommendations](https://saddlebagexchange.com/wow/marketshare/recommended)
 * [legacy-marketshare](https://saddlebagexchange.com/wow/legacy-marketshare)
 * [pet-marketshare](https://saddlebagexchange.com/wow/pet-marketshare)
 * [raw stats](https://temp.saddlebagexchange.com/megaitemnames)
