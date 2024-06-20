@@ -29,7 +29,12 @@ If you want to be alerted for every server in your region instead of just one at
 
 7. If you are using the **Azeroth Auction Assassin** mini bot then you will use `/alert-start` and `/alert-stop` instead. Otherwise [go to our discord](https://discord.gg/Pbp5xhmBJ7) and in any channel (or the bot-command channels if you are confused) run the `/wow price-register` command. **Type out the command and the bot will autocomplete**, don't paste the `/wow price-register` command in discord it wont pop up.
 
+Using Saddlebag Bot
 <img width="456" alt="image" src="https://user-images.githubusercontent.com/17516896/211572821-8b269e6b-2964-488d-8a90-28392c471e26.png">
+
+Using AAA mini Bot:
+<img width="511" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/59c69af8-dca9-408e-b774-dfbffdd64cf9">
+
 
 8. This will cause a box to pop up.  Paste your json data from the website in here.
 
