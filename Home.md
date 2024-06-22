@@ -32,7 +32,10 @@ WoWHead Articles:
 - [server transfer trade search](https://www.wowhead.com/news/alt-renown-catchup-and-crafing-order-updates-on-dragonflight-beta-wowhead-329760)
 - [icy veins](https://www.icy-veins.com/forums/topic/77444-azeroth-auction-assassin-discount-sniper-app/)
 
-## Alert Guides:
+
+## Game Guides
+
+### FFXIV Alert Guides:
 - [Note on Universalis price data](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-update-ffxiv-price-data-on-universalis)
 - [FFXIV Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version)
 - [FFXIV Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Price-Sniper-and-Item-Price-Alerts)
@@ -42,16 +45,7 @@ WoWHead Articles:
 - [Allagan Tools and Sale Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis)
 - [FFXIV Sale Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Alerts)
 
-
-## WoW Alert Guides
-- [Azeroth Auction Assassin a standalone blizzard api discount sniper](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin)
-- [WoW Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Discord-Undercut-Alerts) and [addon](https://www.curseforge.com/wow/addons/saddlebag-exchange)
-- [WoW Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-discord-price-sniper-and-spike-alerts)
-
-
-## Game Guides
-
-### FFXIV:
+### FFXIV general guides
 
 - [How to travel to any datacenter in your region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-any-datacenter-in-your-region)
 - [How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
@@ -62,18 +56,21 @@ WoWHead Articles:
 - [How to trade using our FFXIV Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-FFXIV-Market-Overview)
 - [Allagan Tools Inventory Analysis](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis)
 - [The Ultimate Gil Making Tool: Sales Qualified Leads (SQL)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Leads)
-
-FFXIV Crafting Tools (for new tools before they go in the main website):
 - [How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
 - [How to use the crafting ingredients shopping list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp-%E2%80%90-How-to-use-FFXIV-Shopping-List)
 
-### WoW: 
+### WoW General Guides 
 - [TLDR; How to make gold cross realm trading](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading)
 - [Basic overview on how to use Saddlebag Exchange for cross realm trading](https://reddit.com/r/wow/s/R21pFM0axH)
 - [How to trade using our WoW Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-WoW-Market-Overview)
 - [A WoW Crafters Guide for using "Commodity Shortage Futures"](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-Crafters-Guide-for-using-%22Commodity-Shortage-Futures%22)
 - [How to use wow features for ffxiv players and a quick cross realm trading overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-cross%E2%80%90realm-trade-with-Saddlebag-Exchange-(for-FFXIV-players))
 - [How-to-travel-to-russian-realms-on-EU-region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-russian-realms-on-EU-region)
+
+### WoW Alert Guides
+- [Azeroth Auction Assassin a standalone blizzard api discount sniper](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin)
+- [WoW Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Discord-Undercut-Alerts) and [addon](https://www.curseforge.com/wow/addons/saddlebag-exchange)
+- [WoW Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-discord-price-sniper-and-spike-alerts)
 
 ## Other Wiki's and Dev Stuff
 Dev Stuff: 
