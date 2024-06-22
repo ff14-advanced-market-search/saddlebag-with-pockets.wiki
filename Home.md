@@ -51,7 +51,7 @@ WoWHead Articles:
 
 ## Game Guides
 
-FFXIV:
+### FFXIV:
 
 - [How to travel to any datacenter in your region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-any-datacenter-in-your-region)
 - [How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
@@ -67,7 +67,7 @@ FFXIV Crafting Tools (for new tools before they go in the main website):
 - [How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
 - [How to use the crafting ingredients shopping list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp-%E2%80%90-How-to-use-FFXIV-Shopping-List)
 
-WoW: 
+### WoW: 
 - [TLDR; How to make gold cross realm trading](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading)
 - [Basic overview on how to use Saddlebag Exchange for cross realm trading](https://reddit.com/r/wow/s/R21pFM0axH)
 - [How to trade using our WoW Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-WoW-Market-Overview)
