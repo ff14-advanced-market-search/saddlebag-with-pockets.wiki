@@ -19,10 +19,10 @@ Use the marketshare searches or best deals to find good items to sell or craft (
 
 ### 2. **Buy low**
 
-Search for good deals on those items using the Azeroth Auction Assassin, shopping list or best deals, then buy them if not crafting.  If you are crafting then use the [Discord bot price-alert](https://saddlebagexchange.com/wow/price-alert) to know when there are deals on your raw materials:
+Search for good deals on those items using the [Azeroth Auction Assassin](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading), shopping list or best deals, then buy them if not crafting.  If you are crafting then use the [Discord bot price-alert](https://saddlebagexchange.com/wow/price-alert) to know when there are deals on your raw materials:
 
 * [best-deals](https://saddlebagexchange.com/wow/best-deals/recommended)
-* [AzerothAuctionAssassin](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/blob/main/README.md)
+* [Azeroth Auction Assassin](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/blob/main/README.md)
 * [Discord bot price-alert](https://saddlebagexchange.com/wow/price-alert)
 * [shopping-list](https://saddlebagexchange.com/wow/shopping-list)
 
