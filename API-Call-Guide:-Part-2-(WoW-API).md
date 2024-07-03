@@ -6,8 +6,9 @@
 
 [converted with this tool](https://kevinswiber.github.io/postman2openapi/)
 
-Also heres the [TSM api docs](https://realm-api.tradeskillmaster.com/public) for reference.
+Also heres the [TSM stats api docs](https://realm-api.tradeskillmaster.com/public) for reference.
 
+Heres the [pricing apis](https://pricing-api.tradeskillmaster.com/public) which we dont directly use.
 
 ### server to server trading
 
