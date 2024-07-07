@@ -1,4 +1,4 @@
-We get our data from universalis and just changing prices does not update universalis.
+We get our data from [Universalis](https://universalis.app) and just changing prices does not update universalis.
 
 To update universalis you must have [DalamudPlugins](https://dalamud.dev/faq/getting-started/) or another universalis collector installed.
 
