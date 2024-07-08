@@ -15,7 +15,7 @@
 - [AAA wiki](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki)
 
 FFXIV Videos
-- [Jolsn's Saddlebag Overview](https://www.youtube.com/watch?v=j9BJBl9I0w0)
+- [Eaving Tidemoore Gathering Guide](https://www.youtube.com/watch?v=ch6dOayErxQ)
 - [Chatters 1st Saddlebag Intro](https://youtu.be/n-AY47nnUnw)
 - [Olivia's Saddlebag Tutorial](https://www.youtube.com/watch?v=IOrntvSEdyw)
 
