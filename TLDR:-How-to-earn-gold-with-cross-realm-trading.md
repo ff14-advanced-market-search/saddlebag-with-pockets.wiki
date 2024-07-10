@@ -23,6 +23,7 @@ Search for good deals on those items using the [Azeroth Auction Assassin](https:
 
 - 🔍 [Best Deals](https://saddlebagexchange.com/wow/best-deals/recommended)
 - 🛠️ [Azeroth Auction Assassin](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/blob/main/README.md)
+- 🛠️ [AAATransformer](https://www.curseforge.com/wow/addons/aaatransformer)
 - 🔔 [Discord Bot Price-Alert](https://saddlebagexchange.com/wow/price-alert)
 - 🛍️ [Shopping List](https://saddlebagexchange.com/wow/shopping-list)
 
