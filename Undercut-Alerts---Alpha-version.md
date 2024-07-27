@@ -23,7 +23,7 @@ Type `/ff undercut-unregister` to stop alerts and remove you from future alerts.
 
 ## Quick Notes:
 
-- UC alerts will only automatically find items based on your seller_id if you are within the lowest 30 listings.
+- UC alerts will only automatically find items based on your retainer_names if you are within the lowest 30 listings.
 - UC alerts rely on Universalis. Universalis only updates when an item a PC Player with [Dalamud Plugins](https://github.com/goatcorp/Dalamud) looks up an item on the market board. 
 - The bot may spam you when you are not undercut anymore because universalis has not updated. (This is why you we have `ignore_ids`)
 - You will need to allow messages from server members to receive direct message alerts from the bot. 
@@ -67,11 +67,13 @@ If you just have one character then you can use the json as is for `/ff undercut
 
 ```
 {
-    "seller_id": "a7e7f232a4d1a6dfd350a4beaf217b771f9f07997a44d358411d504793e915d9",
-    "server": "Famfrit",
+    "retainer_names": ["my retainer","my other retainer","my other other retainer"],
+    "server": "Lich",
     "add_ids": [],
     "ignore_ids": [],
-    "hq_only": false
+    "hq_only": false,
+    "ignore_data_after_hours": 720,
+    "ignore_undercuts_with_quantity_over": 9999
 }
 ```
 
@@ -80,7 +82,7 @@ If you want to run undercut checks for more than one character on any server, da
 ```
 [
     {
-        "seller_id": "myfirstid",
+        "retainer_names": ["my retainer","my other retainer","my other other retainer"],
         "server": "Famfrit",
         "add_ids": [],
         "ignore_ids": [],
@@ -88,7 +90,7 @@ If you want to run undercut checks for more than one character on any server, da
         "ignore_data_after_hours": 720
     },
     {
-        "seller_id": "mysecondid",
+        "retainer_names": ["my 2retainer","my other 2retainer","my other other 2retainer"],
         "server": "Moogle",
         "add_ids": [],
         "ignore_ids": [],
