@@ -1,6 +1,6 @@
 # Introducing Undercut Alerts and Discord Bot
 
-The best way to currently make undercut json is with the [allagan-tools](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Changes-to-%60seller_id%60-impacting-sale-and-undercut-alerts) page as this will find all your retainer names. 
+The best way to currently make undercut json is with the [allagan-tools](https://saddlebagexchange.com/allagan-data) page as this will find all your retainer names. See this note on why we [no longer use the `seller_id` values](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Changes-to-%60seller_id%60-impacting-sale-and-undercut-alerts).
 
 You can also use [this page](https://saddlebagexchange.com/undercut) to construct your undercut data from scratch adding in all your retainer names.
 
