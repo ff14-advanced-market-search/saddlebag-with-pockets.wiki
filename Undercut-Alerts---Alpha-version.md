@@ -1,14 +1,14 @@
 # Introducing Undercut Alerts and Discord Bot
 
-The best way to currently make undercut json is with the [allagan-tools](https://saddlebagexchange.com/allagan-data) page as this will find all your retainer names. See this note on why we [no longer use the `seller_id` values](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Changes-to-%60seller_id%60-impacting-sale-and-undercut-alerts).
-
-You can also use [this page](https://saddlebagexchange.com/undercut) to construct your undercut data from scratch adding in all your retainer names.
-
 A discord bot that will revolutionize FFXIV markets! The bot reads through [Universalis crowd-sourced data](https://universalis.app/docs/index.html) and will message you whenever universalis says that you are undercut.
 
 These alerts require a free trial or the `Patreon Supporter` rank.  Either join our [patreon](https://www.patreon.com/indopan) or just join the discord and run the `/free-trial` command to get a one-month free trial of our advanced Patreon features.
 
 `We are only using publicly available data. We are **NOT** relying on any in-game data services and these alerts are **TOS compliant**.`
+
+The best way to currently make undercut json is with the [allagan-tools](https://saddlebagexchange.com/allagan-data) page as this will find all your retainer names. See this note on why we [no longer use the `seller_id` values](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Changes-to-%60seller_id%60-impacting-sale-and-undercut-alerts).
+
+You can also use [this page](https://saddlebagexchange.com/undercut) to construct your undercut data from scratch adding in all your retainer names.
  
 
 <img width="590" alt="image" src="https://user-images.githubusercontent.com/17516896/225727554-226108e7-b7f2-443d-8118-a143c3b15b51.png">
