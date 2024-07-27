@@ -83,7 +83,6 @@ Undercut alert (use with `/ff undercut`):
 {
     "retainer_names": ["my retainer","my other retainer","my other other retainer"],
     "server": "Lich",
-    "server": "Lich",
     "add_ids": [],
     "ignore_ids": [],
     "hq_only": false,
