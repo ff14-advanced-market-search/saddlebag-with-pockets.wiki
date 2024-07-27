@@ -70,12 +70,25 @@ If you click the copy to clipboard buttons for the undercut or sale alerts you w
 
 Sale alert (use with `/ff sale-register`):
 ```
-{"item_ids":[21826,20744,35562,2731,7148,3023,35984,29682,7986,39378,2642,6460,4311,35573,6459,2236,30813,39391],"seller_id":"aadsadadsadfasdff9f07997a44d358411d504793e915d9","server":"Famfrit"}
+{
+  "item_ids":[21826,20744,35562,2731,7148,3023,35984,29682,7986,39378,2642,6460,4311,35573,6459,2236,30813,39391],
+  "retainer_names":["my retainer","my other retainer","my other other retainer"],
+  "server":"Famfrit"
+}
 ```
 ![image](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/b2496327-c429-400c-aac4-4af712a6be10)
 
 Undercut alert (use with `/ff undercut`):
 ```
-{"add_ids":[],"hq_only":false,"ignore_data_after_hours":720,"ignore_ids":[],"ignore_undercuts_with_quantity_over":9999,"seller_id":"aadsadadsadfasdff9f07997a44d358411d504793e915d9","server":"Famfrit"}
+{
+    "retainer_names": ["my retainer","my other retainer","my other other retainer"],
+    "server": "Lich",
+    "server": "Lich",
+    "add_ids": [],
+    "ignore_ids": [],
+    "hq_only": false,
+    "ignore_data_after_hours": 720,
+    "ignore_undercuts_with_quantity_over": 9999
+}
 ```
 
