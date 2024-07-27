@@ -47,9 +47,9 @@ You can either sub to our Patreon or ask `indopan#7191` in discord to give you a
 
 Once you have the `Patreon Supporter` or `Team` rank in discord you are ready to enable undercut alerts. 
 
-2. *Generate your Undercut Json Data:* Go to our [undercut alert info generator](https://saddlebagexchange.com/undercut) and generate your undercut json data to find your unique seller id that links all of your retainers together.
+2. *Generate your Undercut Json Data:* Go to our [undercut alert info generator](https://saddlebagexchange.com/undercut) and generate your undercut json data.
 
-Go to the seller id lookup:
+Go to the json data generator:
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/17516896/205529339-b6112ef7-6fa1-4ec2-888b-8153f0dd0f81.png">
 
@@ -59,9 +59,9 @@ Input the name of your retainer and the item they are selling:
 
 ![image](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/64f1d013-09ce-4997-ba70-ab4e4cbd2217)
 
-Then the form will make your undercut data:
+Then the form will make your undercut data, be sure to add your other retainers in as well with the `Add all Retainers` button:
 
-<img width="1181" alt="image" src="https://user-images.githubusercontent.com/17516896/205529510-285afaed-03e0-44a8-9532-76f6dfd1e70c.png">
+<img width="912" alt="image" src="https://github.com/user-attachments/assets/11c68f94-13cf-439e-9cf1-eb651587a755">
 
 3. *Create the data for `/ff undercut`:*
 
