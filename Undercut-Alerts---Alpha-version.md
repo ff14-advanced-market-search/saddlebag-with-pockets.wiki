@@ -63,6 +63,11 @@ Then the form will make your undercut data, be sure to add your other retainers 
 
 <img width="912" alt="image" src="https://github.com/user-attachments/assets/11c68f94-13cf-439e-9cf1-eb651587a755">
 
+Below that you can also grab data for the **Sale Alerts** that tell you when items sell.  Add this with the bot command `/ff sale-register`.
+
+<img width="645" alt="image" src="https://github.com/user-attachments/assets/8011f148-f7a3-4948-9bb8-10f87812fdde">
+
+
 3. *Create the data for `/ff undercut`:*
 
 If you just have one character then you can use the json as is for `/ff undercut`
