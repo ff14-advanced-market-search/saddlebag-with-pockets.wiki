@@ -1,6 +1,6 @@
 # Introducing Undercut Alerts and Discord Bot
 
-[Link to webpage](https://saddlebagexchange.com/undercut)
+**Note this page is partially depreciated**. The best way to currently make undercut json is with the [allagan-tools](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Changes-to-%60seller_id%60-impacting-sale-and-undercut-alerts) page.  Instead of a `seller_id` value you will use `retainer_names`
 
 A discord bot that will revolutionize FFXIV markets! The bot reads through [Universalis crowd-sourced data](https://universalis.app/docs/index.html) and will message you whenever universalis says that you are undercut.
 
