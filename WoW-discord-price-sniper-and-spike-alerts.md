@@ -22,10 +22,9 @@ Now with a `quantity` option to snipe based on quantity or price!
 
 <img width="683" alt="image" src="https://user-images.githubusercontent.com/17516896/211573313-3e032adb-f0c4-4873-a008-19f721ae1efa.png">
 
-If you want to be alerted for every server in your region instead of just one at a time for sniping Recipes and BOA's then just erase the realm name and that data will scan everything!
+If you want to be alerted for every server in your region instead of just one at a time for sniping Recipes and BOA's then use our desktop app the [Azeroth Auction Assassin](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/blob/main/README.md) which supports both retail and classic!
 
-![image](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/c78d1b30-9aac-4005-965b-d865b35e576a)
-
+<img width="546" alt="image" src="https://github.com/user-attachments/assets/c24b48b6-7dbd-4a19-b109-4f4f31725678">
 
 7. [Go to our discord](https://discord.gg/Pbp5xhmBJ7) and in any channel (or the bot-command channels if you are confused) run the `/wow price-register` command. **Type out the command and the bot will autocomplete**, don't paste the `/wow price-register` command in discord it wont pop up.
 
