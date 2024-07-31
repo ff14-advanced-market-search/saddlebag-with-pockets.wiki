@@ -40,9 +40,9 @@
 
 ---
 
-## 🔔 Alert Guides
+## 🎮 Game Guides
 
-### 🎮 FFXIV Alert Guides
+### FFXIV Alert Guides
 - [🔗 Note on Universalis price data](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-update-ffxiv-price-data-on-universalis)
 - [🔗 FFXIV Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version)
 - [🔗 Changes to old Undercut and Sale alerts due to `seller_id` values](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Changes-to-%60seller_id%60-impacting-sale-and-undercut-alerts)
@@ -52,15 +52,6 @@
 - [🔗 FFXIV Experimental Discount Price Sniper](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Experimental-Discount-Price-Sniper)
 - [🔗 Allagan Tools and Sale Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis)
 - [🔗 FFXIV Sale Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Alerts)
-
-### 🎮 WoW Alert Guides
-- [🔗 Azeroth Auction Assassin a standalone blizzard API discount sniper](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin)
-- [🔗 WoW Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Discord-Undercut-Alerts) and [addon](https://www.curseforge.com/wow/addons/saddlebag-exchange)
-- [🔗 WoW Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-discord-price-sniper-and-spike-alerts)
-
----
-
-## 🎮 Game Guides
 
 ### 📘 FFXIV General Guides
 - [🔗 How to travel to any datacenter in your region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-any-datacenter-in-your-region)
@@ -74,6 +65,11 @@
 - [🔗 The Ultimate Gil Making Tool: Sales Qualified Leads (SQL)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Leads)
 - [🔗 How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
 - [🔗 How to use the crafting ingredients shopping list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp-%E2%80%90-How-to-use-FFXIV-Shopping-List)
+
+### WoW Alert Guides
+- [🔗 Azeroth Auction Assassin a standalone blizzard API discount sniper](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin)
+- [🔗 WoW Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Discord-Undercut-Alerts) and [addon](https://www.curseforge.com/wow/addons/saddlebag-exchange)
+- [🔗 WoW Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-discord-price-sniper-and-spike-alerts)
 
 ### 📘 WoW General Guides
 
