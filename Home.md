@@ -1,95 +1,107 @@
-# Index
+# 📚 Index
 
-- [Website Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#website-guides)
-- [Alert Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#alert-guides)
-- [Game Specific Guides](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#game-guides)
-- [Other Wiki's and Dev Stuff](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki#other-wikis-and-dev-stuff)
-- [Discord Webpage](https://discord.com/servers/saddlebag-exchange-973380473281724476)
+- [📖 Website Guides](#website-guides)
+- [🔔 Alert Guides](#alert-guides)
+- [🎮 Game Specific Guides](#game-guides)
+- [🛠️ Other Wiki's and Dev Stuff](#other-wikis-and-dev-stuff)
+- [💬 Discord Webpage](https://discord.com/servers/saddlebag-exchange-973380473281724476)
 
-## Website Guides
+---
 
-- [How to set your home server in FFXIV or WoW](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Setting-your-home-server)
-- [How to attach your discord user to your patreon user](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-attach-your-discord-user-to-your-patreon-user)
-- [Do not copy and paste commands. Click the sticky!](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Do-not-copy-and-paste-commands.-Click-the-sticky!)
-- [TLDR; How to make gold cross realm trading](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading)
-- [AAA wiki](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki)
+## 📖 Website Guides
 
-FFXIV Videos
-- [Eaving flipping and reselling](https://youtu.be/8xvViVDq2gc?feature=shared)
-- [Eaving Tidemoore Gathering Guide](https://www.youtube.com/watch?v=ch6dOayErxQ)
-- [Chatters 1st Saddlebag Intro](https://youtu.be/n-AY47nnUnw)
-- [Olivia's Saddlebag Tutorial](https://www.youtube.com/watch?v=IOrntvSEdyw)
-- [Bubbin's shoutout](https://youtu.be/1i2d15o6h18?t=278)
+### 📌 General Guides
+- [🔗 How to set your home server in FFXIV or WoW](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Setting-your-home-server)
+- [🔗 How to attach your discord user to your patreon user](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-attach-your-discord-user-to-your-patreon-user)
+- [🔗 Do not copy and paste commands. Click the sticky!](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Do-not-copy-and-paste-commands.-Click-the-sticky!)
+- [🔗 TLDR; How to make gold cross realm trading](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading)
+- [🔗 AAA wiki](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki)
 
-WoW Videos
-- [Canadia_tv stream](https://www.twitch.tv/videos/2130046947?t=02h07m26s)
-- [Studen's realm transfer guide](https://youtu.be/85gAo9B_q7g?t=70)
-- [Scuffed WoW MEGA ALERTS Sniping Guide with Discord Bot (Saddlebag Exchange)](https://www.youtube.com/watch?v=wDx5LRcc6Bc)
-- [Modest millions interview](https://www.youtube.com/watch?v=nsMQ5aaihRY)
-- [Modest Short](https://www.youtube.com/watch?v=5d-8mTl_UCo)
+### 🎥 FFXIV Videos
+- [▶️ Eaving flipping and reselling](https://youtu.be/8xvViVDq2gc?feature=shared)
+- [▶️ Eaving Tidemoore Gathering Guide](https://www.youtube.com/watch?v=ch6dOayErxQ)
+- [▶️ Chatters 1st Saddlebag Intro](https://youtu.be/n-AY47nnUnw)
+- [▶️ Olivia's Saddlebag Tutorial](https://www.youtube.com/watch?v=IOrntvSEdyw)
+- [▶️ Bubbin's shoutout](https://youtu.be/1i2d15o6h18?t=278)
 
-WoWHead Articles:
-- [New Best Deals!!!](https://www.wowhead.com/news/brutosaur-and-bmah-and-saddlebag-exchange-demos-wowhead-economy-weekly-wrap-up-338729)
-- [Azeroth Auction Assassin Launch](https://www.wowhead.com/news/azeroth-auction-assassin-new-ah-sniper-tool-wowhead-economy-weekly-wrap-up-314-337662)
-- [Launch of Cross Realm Trading](https://www.wowhead.com/news/saddlebag-exchange-spotlight-wowhead-economy-weekly-wrap-up-286-333911)
-- [server transfer trade search](https://www.wowhead.com/news/alt-renown-catchup-and-crafing-order-updates-on-dragonflight-beta-wowhead-329760)
-- [icy veins](https://www.icy-veins.com/forums/topic/77444-azeroth-auction-assassin-discount-sniper-app/)
+### 🎥 WoW Videos
+- [▶️ Canadia_tv stream](https://www.twitch.tv/videos/2130046947?t=02h07m26s)
+- [▶️ Studen's realm transfer guide](https://youtu.be/85gAo9B_q7g?t=70)
+- [▶️ Scuffed WoW MEGA ALERTS Sniping Guide with Discord Bot (Saddlebag Exchange)](https://www.youtube.com/watch?v=wDx5LRcc6Bc)
+- [▶️ Modest millions interview](https://www.youtube.com/watch?v=nsMQ5aaihRY)
+- [▶️ Modest Short](https://www.youtube.com/watch?v=5d-8mTl_UCo)
+
+### 📰 WoWHead Articles
+- [📰 New Best Deals!!!](https://www.wowhead.com/news/brutosaur-and-bmah-and-saddlebag-exchange-demos-wowhead-economy-weekly-wrap-up-338729)
+- [📰 Azeroth Auction Assassin Launch](https://www.wowhead.com/news/azeroth-auction-assassin-new-ah-sniper-tool-wowhead-economy-weekly-wrap-up-314-337662)
+- [📰 Launch of Cross Realm Trading](https://www.wowhead.com/news/saddlebag-exchange-spotlight-wowhead-economy-weekly-wrap-up-286-333911)
+- [📰 Server transfer trade search](https://www.wowhead.com/news/alt-renown-catchup-and-crafting-order-updates-on-dragonflight-beta-wowhead-329760)
+- [📰 Icy Veins](https://www.icy-veins.com/forums/topic/77444-azeroth-auction-assassin-discount-sniper-app/)
+
+---
+
+## 🔔 Alert Guides
+
+### 🎮 FFXIV Alert Guides
+- [🔗 Note on Universalis price data](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-update-ffxiv-price-data-on-universalis)
+- [🔗 FFXIV Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version)
+- [🔗 Changes to old Undercut and Sale alerts due to `seller_id` values](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Changes-to-%60seller_id%60-impacting-sale-and-undercut-alerts)
+- [🔗 FFXIV Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Price-Sniper-and-Item-Price-Alerts)
+- [🔗 What to do if your FFXIV undercut alerts are incorrect?](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F)
+- [🔗 FFXIV Advanced Undercut Alert Options](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options)
+- [🔗 FFXIV Experimental Discount Price Sniper](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Experimental-Discount-Price-Sniper)
+- [🔗 Allagan Tools and Sale Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis)
+- [🔗 FFXIV Sale Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Alerts)
+
+### 🎮 WoW Alert Guides
+- [🔗 Azeroth Auction Assassin a standalone blizzard API discount sniper](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin)
+- [🔗 WoW Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Discord-Undercut-Alerts) and [addon](https://www.curseforge.com/wow/addons/saddlebag-exchange)
+- [🔗 WoW Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-discord-price-sniper-and-spike-alerts)
+
+---
+
+## 🎮 Game Guides
+
+### 📘 FFXIV General Guides
+- [🔗 How to travel to any datacenter in your region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-any-datacenter-in-your-region)
+- [🔗 How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
+- [🔗 Simple Beginners Regiment for making Gil with Saddlebag Exchange](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Simple-Beginners-Regiment-for-making-Gil-with-Saddlebag-Exchange)
+- [🔗 General guide on how to Import, Trade and Flip items on the FFXIV Marketboard](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-general-guide-on-how-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard)
+- [🔗 How to Import, Trade and Flip items on the FFXIV Marketboard using Saddlebag Exchange Import Searches](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard-using-Saddlebag-Exchange-Import-Searches)
+- [🔗 How to use FFXIV Item Data Price overviews](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade)
+- [🔗 How to trade using our FFXIV Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-FFXIV-Market-Overview)
+- [🔗 Allagan Tools Inventory Analysis](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis)
+- [🔗 The Ultimate Gil Making Tool: Sales Qualified Leads (SQL)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Leads)
+- [🔗 How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
+- [🔗 How to use the crafting ingredients shopping list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp-%E2%80%90-How-to-use-FFXIV-Shopping-List)
+
+### 📘 WoW General Guides
 
 
-## Game Guides
+- [🔗 TLDR; How to make gold cross realm trading](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading)
+- [🔗 Basic overview on how to use Saddlebag Exchange for cross realm trading](https://reddit.com/r/wow/s/R21pFM0axH)
+- [🔗 How to trade using our WoW Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-WoW-Market-Overview)
+- [🔗 A WoW Crafters Guide for using "Commodity Shortage Futures"](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-Crafters-Guide-for-using-%22Commodity-Shortage-Futures%22)
+- [🔗 How to use WoW features for FFXIV players and a quick cross realm trading overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-cross%E2%80%90realm-trade-with-Saddlebag-Exchange-(for-FFXIV-players))
+- [🔗 How to travel to Russian realms on EU region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-russian-realms-on-EU-region)
 
-### FFXIV Alert Guides:
-- [Note on Universalis price data](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-update-ffxiv-price-data-on-universalis)
-- [FFXIV Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version)
-- [Changes to old Undercut and Sale alerts due to `seller_id` values](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Changes-to-%60seller_id%60-impacting-sale-and-undercut-alerts)
-- [FFXIV Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Price-Sniper-and-Item-Price-Alerts)
-- [What to do if your FFXIV undercut alerts are incorrect?](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/What-to-do-if-your-FFXIV-Undercut-Alerts-are-incorrect%3F)
-- [FFXIV Advanced Undercut Alert Options](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options)
-- [FFXIV Experimental Discount Price Sniper](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Experimental-Discount-Price-Sniper)
-- [Allagan Tools and Sale Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis)
-- [FFXIV Sale Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Alerts)
+---
 
-### FFXIV general guides
+## 🛠️ Other Wiki's and Dev Stuff
 
-- [How to travel to any datacenter in your region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-any-datacenter-in-your-region)
-- [How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
-- [Simple-Beginners-Regiment-for-making-Gil-with-Saddlebag-Exchange](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Simple-Beginners-Regiment-for-making-Gil-with-Saddlebag-Exchange)
-- [A general FFXIV guide on how to Import, Trade and Flip items on the FFXIV Marketboard](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-general-guide-on-how-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard)
-- [How to Import, Trade and Flip items on the FFXIV Marketboard using Saddlebag Exchange Import Searches](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard-using-Saddlebag-Exchange-Import-Searches)
-- [How to use FFXIV Item Data Price overviews](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-Item-Data-Searches-to-help-you-find-good-items-to-trade)
-- [How to trade using our FFXIV Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-FFXIV-Market-Overview)
-- [Allagan Tools Inventory Analysis](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis)
-- [The Ultimate Gil Making Tool: Sales Qualified Leads (SQL)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Leads)
-- [How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
-- [How to use the crafting ingredients shopping list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Temp-%E2%80%90-How-to-use-FFXIV-Shopping-List)
+### 🛠️ Dev Stuff
+- [🔗 Public Postman](https://www.postman.com/restless-zodiac-865092/workspace/saddlebag-exchange-public-api)
+- [🔗 FFXIV API Call Guide](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/API-Call-Guide)
+- [🔗 WoW API Call Guide: Part 2 (WoW API)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/API-Call-Guide:-Part-2-(WoW-API))
+- [🔗 Example of adding a new page in](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/pull/288/files)
 
-### WoW General Guides 
-- [TLDR; How to make gold cross realm trading](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading)
-- [Basic overview on how to use Saddlebag Exchange for cross realm trading](https://reddit.com/r/wow/s/R21pFM0axH)
-- [How to trade using our WoW Market Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-trade-using-our-WoW-Market-Overview)
-- [A WoW Crafters Guide for using "Commodity Shortage Futures"](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-Crafters-Guide-for-using-%22Commodity-Shortage-Futures%22)
-- [How to use wow features for ffxiv players and a quick cross realm trading overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-cross%E2%80%90realm-trade-with-Saddlebag-Exchange-(for-FFXIV-players))
-- [How-to-travel-to-russian-realms-on-EU-region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-russian-realms-on-EU-region)
+### 🛠️ FFXIV
+- [🔗 FFXIV Item categories IDs and list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Item-categories-ids-and-list)
+- [🔗 FFXIV How to find the item ID of any item in FFXIV](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Getting-item-names)
+- [🔗 FFXIV Showcase screenshots](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Showcase-screenshots)
+- [🔗 FFXIV Item List](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Item-List)
 
-### WoW Alert Guides
-- [Azeroth Auction Assassin a standalone blizzard api discount sniper](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin)
-- [WoW Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Discord-Undercut-Alerts) and [addon](https://www.curseforge.com/wow/addons/saddlebag-exchange)
-- [WoW Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-discord-price-sniper-and-spike-alerts)
-
-## Other Wiki's and Dev Stuff
-Dev Stuff: 
-- [Public Postman](https://www.postman.com/restless-zodiac-865092/workspace/saddlebag-exchange-public-api)
-- [FFXIV API Call Guide](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/API-Call-Guide)
-- [WoW API Call Guide: Part 2 (WoW API)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/API-Call-Guide:-Part-2-(WoW-API))
-- [Example of adding a new page in](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/pull/288/files)
-
-FFXIV:
-- [FFXIV Item categories ids and list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Item-categories-ids-and-list)
-- [FFXIV How to find the item id of any item in FFXIV?](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Getting-item-names)
-- [FFXIV Showcase screenshots](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Showcase-screenshots)
-- [FFXIV-Item-List](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Item-List)
-
-WoW:
-- [WoW item classes and subclasses](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-item-classes-and-subclasses)
-- [WoW realm populations](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Retail-Realm-Population)
-- [Wow item list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Item-List)
+### 🛠️ WoW
+- [🔗 WoW item classes and subclasses](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-item-classes-and-subclasses)
+- [🔗 WoW realm populations](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Retail-Realm-Population)
+- [🔗 WoW item list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/WoW-Item-List)
