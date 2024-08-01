@@ -1,7 +1,6 @@
 # 📚 Index
 
 - [📖 Website Guides](#website-guides)
-- [🔔 Alert Guides](#alert-guides)
 - [🎮 Game Specific Guides](#game-guides)
 - [🛠️ Other Wiki's and Dev Stuff](#other-wikis-and-dev-stuff)
 - [💬 Discord Webpage](https://discord.com/servers/saddlebag-exchange-973380473281724476)
