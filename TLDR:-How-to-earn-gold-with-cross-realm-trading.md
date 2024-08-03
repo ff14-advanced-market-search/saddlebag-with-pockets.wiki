@@ -2,7 +2,7 @@
 
 [📺 Watch this tutorial](https://www.youtube.com/watch?v=TGZRfhJtomc) if you're new to cross realm trading. It covers how to move items from one realm to another for trading.
 
-[Alternative video](https://www.youtube.com/watch?v=ZVcOFHonH10)
+[📺 Alternative video](https://www.youtube.com/watch?v=_R_gL1ADDZU)
 
 ## 📝 TL;DR: How to Make Gold with a 4-Step Process
 
