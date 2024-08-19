@@ -1,10 +1,8 @@
 # 💰 How to Earn Gold with Cross Realm Trading 🚀
 
-[📺 Watch this tutorial](https://www.youtube.com/watch?v=TGZRfhJtomc) if you're new to cross realm trading. It covers how to move items from one realm to another for trading.
+[📺 Watch this tutorial](https://youtu.be/s2ag1eQf0SQ?feature=shared) if you're new to cross realm trading. It covers how to move items from one realm to another for trading.
 
-[📺 Alternative video](https://www.youtube.com/watch?v=_R_gL1ADDZU)
-
-https://youtu.be/s2ag1eQf0SQ?feature=shared
+[📺 Alternative video](https://www.youtube.com/watch?v=TGZRfhJtomc)
 
 ## 📝 TL;DR: How to Make Gold with a 4-Step Process
 
