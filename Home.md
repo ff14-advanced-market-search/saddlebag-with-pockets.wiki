@@ -29,6 +29,9 @@
 - [▶️ Scuffed WoW MEGA ALERTS Sniping Guide with Discord Bot (Saddlebag Exchange)](https://www.youtube.com/watch?v=wDx5LRcc6Bc)
 - [▶️ Modest millions interview](https://www.youtube.com/watch?v=nsMQ5aaihRY)
 - [▶️ Modest Short](https://www.youtube.com/watch?v=5d-8mTl_UCo)
+- [📺 Boophie trading video](https://www.youtube.com/watch?v=TGZRfhJtomc)
+- [📺 Boophie saddlebag tutorial](https://www.youtube.com/watch?v=TGZRfhJtomc)
+- [📺 Boohpie saddlebag video](https://www.youtube.com/watch?v=_R_gL1ADDZU)
 
 ### 📰 WoWHead Articles
 - [📰 New Best Deals!!!](https://www.wowhead.com/news/brutosaur-and-bmah-and-saddlebag-exchange-demos-wowhead-economy-weekly-wrap-up-338729)
