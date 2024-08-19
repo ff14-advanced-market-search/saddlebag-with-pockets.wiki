@@ -30,7 +30,6 @@
 - [▶️ Modest millions interview](https://www.youtube.com/watch?v=nsMQ5aaihRY)
 - [▶️ Modest Short](https://www.youtube.com/watch?v=5d-8mTl_UCo)
 - [📺 Boophie trading video](https://www.youtube.com/watch?v=TGZRfhJtomc)
-- [📺 Boophie saddlebag tutorial](https://www.youtube.com/watch?v=TGZRfhJtomc)
 - [📺 Boohpie saddlebag video](https://www.youtube.com/watch?v=_R_gL1ADDZU)
 
 ### 📰 WoWHead Articles
