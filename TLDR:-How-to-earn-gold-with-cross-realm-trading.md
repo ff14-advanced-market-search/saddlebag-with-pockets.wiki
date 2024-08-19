@@ -4,6 +4,8 @@
 
 [📺 Alternative video](https://www.youtube.com/watch?v=TGZRfhJtomc)
 
+[📺 Boohpie saddlebag video](https://www.youtube.com/watch?v=_R_gL1ADDZU)
+
 ## 📝 TL;DR: How to Make Gold with a 4-Step Process
 
 Here are some of the top ways to use Saddlebag for WoW, made simple for new users:
