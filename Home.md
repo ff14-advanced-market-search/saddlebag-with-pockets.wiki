@@ -17,8 +17,9 @@
 - [🔗 AAA wiki](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki)
 
 ### 🎥 FFXIV Videos
-- [▶️ Eaving flipping and reselling](https://youtu.be/8xvViVDq2gc?feature=shared)
-- [▶️ Eaving Tidemoore Gathering Guide](https://www.youtube.com/watch?v=ch6dOayErxQ)
+- [📺 Eaving Tidemoore's Craftsim and Shopping List Guide](https://www.youtube.com/watch?v=6wyHmxMr6Y8)
+- [▶️ Eaving Tidemoore's flipping and Reselling](https://youtu.be/8xvViVDq2gc?feature=shared)
+- [▶️ Eaving Tidemoore's Gathering Guide](https://www.youtube.com/watch?v=ch6dOayErxQ)
 - [▶️ Chatters 1st Saddlebag Intro](https://youtu.be/n-AY47nnUnw)
 - [▶️ Olivia's Saddlebag Tutorial](https://www.youtube.com/watch?v=IOrntvSEdyw)
 - [▶️ Bubbin's shoutout](https://youtu.be/1i2d15o6h18?t=278)
