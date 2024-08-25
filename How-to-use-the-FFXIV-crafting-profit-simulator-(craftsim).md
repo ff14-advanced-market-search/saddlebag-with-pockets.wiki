@@ -1,3 +1,7 @@
+# [📺 Watch the video guide!](https://www.youtube.com/watch?v=6wyHmxMr6Y8)
+
+# Overview
+
 Our [Crafting Profit Simulator](https://saddlebagexchange.com/ffxiv/craftsim/queries) (based on the wow addon craftsim profit search) will search for the most profitable items you can craft!
 
 <img width="880" alt="image" src="https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/d33f51d8-c497-4473-b632-25381e5b76b7">
