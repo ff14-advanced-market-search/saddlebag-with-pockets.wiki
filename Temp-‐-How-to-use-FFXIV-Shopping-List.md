@@ -22,6 +22,8 @@ When you know what you want to craft and need help finding maaterials the shoppi
 
 ## Legacy version: unsupported
 
+This older alpha version is still available, but no longer supported.
+
 1. Go to [our item name to id lookup](https://temp.saddlebagexchange.com/ffxiv_itemnames) to find the item ids of items you want to craft.
 
 2. For each item you want to craft, create json data like the following:
