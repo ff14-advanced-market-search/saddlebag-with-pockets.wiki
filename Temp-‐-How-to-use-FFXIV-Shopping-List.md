@@ -1,3 +1,27 @@
+## FFXIV Shopping list
+
+Our [shopping list search](https://ffxivmarketboard.org/ffxiv/shopping-list) can help you plan out what to buy as you hop server to server buying materials for crafting sessions.
+
+<img width="1680" alt="image" src="https://github.com/user-attachments/assets/2b676a6b-765d-45fd-9fee-b904713c3720">
+
+This pairs well with our [craftsim (crafting profit simulator) search!](https://ffxivmarketboard.org/ffxiv/craftsim)
+
+When you know what you want to craft and need help finding maaterials the shopping list can help!
+
+1. Get the names of the items you want to find and enter them into the quantity you want to craft, prefered DOH and HQ or not.
+
+<img width="921" alt="image" src="https://github.com/user-attachments/assets/85d058ea-5bdf-447e-9ab2-05a1b4463c38">
+
+2. Add more items you want to make (up to 10 at a time)
+
+3. Your shopping list will appear at the bottom of the search screen.
+
+<img width="1411" alt="image" src="https://github.com/user-attachments/assets/cc37d357-be1e-4e63-8c4c-3dd31531639b">
+
+
+
+## Legacy version: unsupported
+
 1. Go to [our item name to id lookup](https://temp.saddlebagexchange.com/ffxiv_itemnames) to find the item ids of items you want to craft.
 
 2. For each item you want to craft, create json data like the following:
