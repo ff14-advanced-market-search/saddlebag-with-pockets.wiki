@@ -1,5 +1,7 @@
 ## FFXIV Shopping list
 
+[View a youtube overview here!](https://www.youtube.com/watch?v=6wyHmxMr6Y8)
+
 Our [shopping list search](https://ffxivmarketboard.org/ffxiv/shopping-list) can help you plan out what to buy as you hop server to server buying materials for crafting sessions.
 
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/2b676a6b-765d-45fd-9fee-b904713c3720">
