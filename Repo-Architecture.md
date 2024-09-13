@@ -51,7 +51,6 @@ end
 
 - **scripts/**: Contains custom scripts used for various project tasks like building, deploying, or utility functions.
 
-Please let me know if you need further details on any specific directory or if there's anything else I can assist with.
 
 <details>
 <summary>Analysis chain</summary>
