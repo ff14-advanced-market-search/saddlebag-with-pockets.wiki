@@ -1,11 +1,3 @@
-<!-- This is an auto-generated reply by CodeRabbit -->
-> [!TIP]
-> For best results, initiate chat on the files or code changes.
-
-
-
-@cohenaj194, here's a detailed overview of all the directories in the root of the repository, excluding files, along with their descriptions and a visual diagram:
-
 ### Directory Structure
 
 ```mermaid
