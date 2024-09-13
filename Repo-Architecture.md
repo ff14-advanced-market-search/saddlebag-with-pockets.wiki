@@ -1,5 +1,7 @@
 ### Directory Structure
 
+WIP moving details over from https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/issues/499
+
 ```mermaid
 graph TD;
 
