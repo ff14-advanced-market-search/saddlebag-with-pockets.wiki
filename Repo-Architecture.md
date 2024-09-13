@@ -44,6 +44,8 @@ end
 - **.husky/**: Contains Git hooks managed by Husky, enabling scripts to run at various points in the Git workflow (e.g., pre-commit, pre-push).
 
 - **app/**: The main application source code directory. This is where the core logic and components of the application are developed.
+ 
+  - [app/routes](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Repo-Architecture-%E2%80%90-%60app-routes%60): each file is a different page.  To make a new page just make a new file in this dir. 
 
 - **docs/**: Contains documentation files and resources for the project, such as guides, tutorials, and developer documentation.
 
