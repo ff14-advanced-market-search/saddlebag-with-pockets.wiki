@@ -125,6 +125,8 @@ used for our own purposes will start at 0 and then use negative numbers for new 
 88 Reaper's Arms
 89 Sage's Arms
 105 Blue Mage's Arms
+91 Viper's Arms
+92 Pictomance's Arms
 ```
 
 2. Tools
