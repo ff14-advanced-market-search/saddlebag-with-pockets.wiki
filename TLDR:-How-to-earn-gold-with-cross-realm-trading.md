@@ -10,7 +10,7 @@
 
 Here are some of the top ways to use Saddlebag for WoW, made simple for new users:
 
-### 1. 📚 **Learn What to Sell and How Much to Sell It For**
+### 1. 📚 **Learn What to Sell and How Much to Sell It For** 🔍
 
 Use the marketshare searches or best deals to find good items to sell or craft (if you have professions) and determine the average historic price you can sell them for:
 
@@ -25,7 +25,7 @@ Use the marketshare searches or best deals to find good items to sell or craft (
 
 Search for good deals on those items using the [Azeroth Auction Assassin](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading), shopping list, or best deals, then buy them if not crafting. If you are crafting, use the [Discord bot price-alert](https://saddlebagexchange.com/wow/price-alert) to know when there are deals on your raw materials:
 
-- 🔍 [Best Deals](https://saddlebagexchange.com/wow/best-deals/recommended)
+- 🔥 [Best Deals](https://saddlebagexchange.com/wow/best-deals/recommended)
 - 🛠️ [Azeroth Auction Assassin](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/blob/main/README.md)
 - 🛠️ [AAATransformer Sniper Addon](https://www.curseforge.com/wow/addons/aaatransformer)
 - 🔔 [Discord Bot Price-Alert](https://saddlebagexchange.com/wow/price-alert)
