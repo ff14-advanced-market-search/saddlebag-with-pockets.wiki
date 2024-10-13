@@ -2,6 +2,8 @@
 
 Available to [discord subscribers](https://discord.com/servers/saddlebag-exchange-973380473281724476), [patreons](https://www.patreon.com/indopan) and free trial members.
 
+**Also available for free in discords that install the AzerothAuctionAssassin mini bot!**
+
 Now with a `quantity` option to snipe based on quantity or price!
 
 <img width="560" alt="image" src="https://user-images.githubusercontent.com/17516896/211570855-8d427d1c-33b5-4734-b79f-65a746bdf7dc.png">
