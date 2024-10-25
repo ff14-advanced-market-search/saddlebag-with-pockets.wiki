@@ -47,7 +47,7 @@ Use the undercut addon/webpage to check on the items you have listed and track t
 ___
 
 ```mermaid 
-flowchart TD
+flowchart LR
     Start((Start)) --> Step1[📚 Learn What to Sell and How Much to Sell It For 🔍]
     
     subgraph Step 1 Details
