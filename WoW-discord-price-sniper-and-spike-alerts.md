@@ -1,8 +1,12 @@
 # Saddlebag Discord Bot Price Sniper
 
-#### tldr
+#### TLDR
 
 Heres how to get price alerts!
+
+[Make your data here on this webpage](https://saddlebagexchange.com/wow/price-alert)
+
+Then go in discord and give it to the bot.
 
 ```
 - /alert-start
