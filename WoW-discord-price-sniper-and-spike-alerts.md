@@ -10,7 +10,7 @@ Heres how to get price alerts!
 - /alert-update 
 ```
 
-#### summary
+#### Summary
 
 Available to [Gaming Hero Subscribers!](https://discord.gg/U2qvBbNj3w)
 
