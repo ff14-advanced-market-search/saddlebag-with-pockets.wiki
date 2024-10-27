@@ -12,7 +12,7 @@ Heres how to get price alerts!
 
 #### Summary
 
-Available to [Gaming Hero Subscribers!](https://discord.gg/U2qvBbNj3w)
+Available to 🦸🏻[Gaming Hero Subscribers!](https://discord.gg/U2qvBbNj3w)🦸🏻
 
 Available to [discord subscribers](https://discord.com/servers/saddlebag-exchange-973380473281724476), [patreons](https://www.patreon.com/indopan) and free trial members.
 
