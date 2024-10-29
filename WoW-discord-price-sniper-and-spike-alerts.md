@@ -6,7 +6,7 @@ Heres how to get price alerts!
 
 [Make your data here on this webpage](https://saddlebagexchange.com/wow/price-alert)
 
-Then go in discord and give it to the bot.
+Then go in discord and give it to the bot. Heres the commands for AAA mini:
 
 ```
 - /alert-start
