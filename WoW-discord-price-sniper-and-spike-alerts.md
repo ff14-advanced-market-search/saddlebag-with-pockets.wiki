@@ -1,6 +1,19 @@
 # Saddlebag Discord Bot Price Sniper
 
-#### TLDR
+# Summary
+
+Available to 🦸🏻[Gaming Hero Subscribers!](https://discord.gg/U2qvBbNj3w)🦸🏻
+
+Available to [discord subscribers](https://discord.com/servers/saddlebag-exchange-973380473281724476), [patreons](https://www.patreon.com/indopan) and free trial members.
+
+**Also available for free in discords that install the AzerothAuctionAssassin mini bot!**
+
+Now with a `quantity` option to snipe based on quantity or price!
+
+<img width="560" alt="image" src="https://user-images.githubusercontent.com/17516896/211570855-8d427d1c-33b5-4734-b79f-65a746bdf7dc.png">
+
+
+## TLDR
 
 Heres how to get price alerts!
 
@@ -24,18 +37,6 @@ If you are a saddlebag exchange discord user you will do this instead
 - /wow price-unregister
 - /check-alerts
 ```
-
-#### Summary
-
-Available to 🦸🏻[Gaming Hero Subscribers!](https://discord.gg/U2qvBbNj3w)🦸🏻
-
-Available to [discord subscribers](https://discord.com/servers/saddlebag-exchange-973380473281724476), [patreons](https://www.patreon.com/indopan) and free trial members.
-
-**Also available for free in discords that install the AzerothAuctionAssassin mini bot!**
-
-Now with a `quantity` option to snipe based on quantity or price!
-
-<img width="560" alt="image" src="https://user-images.githubusercontent.com/17516896/211570855-8d427d1c-33b5-4734-b79f-65a746bdf7dc.png">
 
 # Setup
 1. [Go to the bot data generator on our website.](https://saddlebagexchange.com/wow/price-alert) The default screen looks like this:
