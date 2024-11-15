@@ -100,6 +100,8 @@ used for our own purposes will start at 0 and then use negative numbers for new 
 89 Sage's Arms
 90 Registrable Miscellany
 105 Blue Mage's Arms
+91 Viper's Arms
+92 Pictomancer's Arms
 ```
 
 # sub categories ids to main categories
@@ -126,7 +128,7 @@ used for our own purposes will start at 0 and then use negative numbers for new 
 89 Sage's Arms
 105 Blue Mage's Arms
 91 Viper's Arms
-92 Pictomance's Arms
+92 Pictomancer's Arms
 ```
 
 2. Tools
