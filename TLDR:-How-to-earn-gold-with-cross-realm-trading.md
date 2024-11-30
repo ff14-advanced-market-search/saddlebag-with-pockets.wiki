@@ -20,6 +20,7 @@ Use the marketshare searches or best deals to find good items to sell or craft (
 - 🕰️ [Legacy Marketshare](https://saddlebagexchange.com/wow/legacy-marketshare)
 - 🐾 [Pet Marketshare](https://saddlebagexchange.com/wow/pet-marketshare)
 - 📈 [Raw Stats](https://temp.saddlebagexchange.com/megaitemnames)
+- 🔎 [Out of Stock](https://saddlebagexchange.com/wow/out-of-stock)
 
 ### 2. 🛒 **Buy Low**
 
