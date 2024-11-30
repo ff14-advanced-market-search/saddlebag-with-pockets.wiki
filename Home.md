@@ -77,6 +77,7 @@
 - [🔗 A WoW Crafters Guide for using "Commodity Shortage Futures"](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-Crafters-Guide-for-using-%22Commodity-Shortage-Futures%22)
 - [🔗 How to use WoW features for FFXIV players and a quick cross realm trading overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-cross%E2%80%90realm-trade-with-Saddlebag-Exchange-(for-FFXIV-players))
 - [🔗 How to travel to Russian realms on EU region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-russian-realms-on-EU-region)
+- [🔗 How to use our Out of Stock Search](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-wow-Out-of-Stock-search)
 
 ### 🎮 WoW Alert Guides
 - [🔗 Azeroth Auction Assassin a standalone blizzard API discount sniper](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin)
