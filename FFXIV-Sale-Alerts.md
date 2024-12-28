@@ -23,13 +23,15 @@ When using either search we will generate the sale alert data similar to the fol
 ```
 
 This data includes:
-- The item ids of all items you are selling
+- A list of the item ids of all items you are selling, or empty list to start.
 - Your home server
-- Your seller id
+- A list of your retainers names
 
-We will search universalis in the listings of these items every 5 min and when we no longer find your seller id in the listing data we will send an alert! This alert will contain the item name, universalis link and minimum price.
+We will search universalis in the listings of these items every 5 min and when we no longer find your retainer names in the listing data of an items you are selling then we will send an alert! This alert will contain the item name, universalis link and minimum price.
 
-Note that there may be false positives when universalis is out of date and no longer finds your listings, this can happen whenever you pull your retainer off the marketboard to update prices.  So remember to always search the listings in game after updating item prices to insure universalis has the most up to date data.
+Note that there may be false positives when universalis is out of date and no longer finds your listings, this can happen whenever you pull your retainer off the marketboard to update prices.  So remember to always search the listings in game after updating item prices to insure universalis has the most up to date data.  
+
+It also helps to turn off sale alerts when you are in your retainer menus.
 
 # Discord bot
 
