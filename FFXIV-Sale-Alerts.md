@@ -16,7 +16,7 @@ When using either search we will generate the sale alert data similar to the fol
 ```
 {
   "item_ids":[21826,20744,35562,2731,7148,3023,35984,29682,7986,39378,2642,6460,4311,35573,6459,2236,30813,39391],
-  "seller_id":"aadsadadsadfasdff9f07997a44d358411d504793e915d9",
+  "retainer_names":["my retainer","my other retainer","my other other retainer"],
   "server":"Famfrit"
 }
 
