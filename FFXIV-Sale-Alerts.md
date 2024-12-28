@@ -1,6 +1,10 @@
+# Description
+
 Our sale alerts monitor universalis for the items you are selling and will send an alert when an item has sold!
 
 <img width="540" alt="image" src="https://user-images.githubusercontent.com/17516896/233164800-96bc86fa-fe26-4d72-aacf-442d1332506b.png">
+
+# Setup
 
 There are 2 ways to get sale alert data:
 
