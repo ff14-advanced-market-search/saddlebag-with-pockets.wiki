@@ -47,6 +47,7 @@
 
 ### FFXIV Alert Guides
 - [🔗 Note on Universalis price data](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-update-ffxiv-price-data-on-universalis)
+- [🔗 FFXIV Sale Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Alerts)
 - [🔗 FFXIV Discord Undercut Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version)
 - [🔗 Changes to old Undercut and Sale alerts due to `seller_id` values](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Changes-to-%60seller_id%60-impacting-sale-and-undercut-alerts)
 - [🔗 FFXIV Discord Price Sniper and Price Spike Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Price-Sniper-and-Item-Price-Alerts)
@@ -54,7 +55,6 @@
 - [🔗 FFXIV Advanced Undercut Alert Options](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Advanced-Undercut-Alert-Options)
 - [🔗 FFXIV Experimental Discount Price Sniper](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Experimental-Discount-Price-Sniper)
 - [🔗 Allagan Tools and Sale Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis)
-- [🔗 FFXIV Sale Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Alerts)
 
 ### 📘 FFXIV General Guides
 - [🔗 How to travel to any datacenter in your region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-any-datacenter-in-your-region)
