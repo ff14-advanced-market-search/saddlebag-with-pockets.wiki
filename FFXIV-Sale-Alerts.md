@@ -2,7 +2,12 @@ Our sale alerts monitor universalis for the items you are selling and will send 
 
 <img width="540" alt="image" src="https://user-images.githubusercontent.com/17516896/233164800-96bc86fa-fe26-4d72-aacf-442d1332506b.png">
 
-[Dalamund Plugins and the plugin Allagan Tools is required to run this.](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis#sale-and-undercut-alert-json-data) When using our Allagan Tools search we will generate the sale alert data similar to the following:
+There are 2 ways to get sale alert data:
+
+1. You can get this data using [Dalamund Plugins and the plugin Allagan Tools.](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis#sale-and-undercut-alert-json-data) 
+2. [The undercuts alert page also generates sale alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Undercut-Alerts---Alpha-version#setup)
+
+When using either search we will generate the sale alert data similar to the following:
 
 ```
 {
