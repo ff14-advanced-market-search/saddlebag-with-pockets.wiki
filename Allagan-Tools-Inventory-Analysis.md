@@ -30,6 +30,9 @@ Make sure source, location, quantity and type are enabled
 
 ![FINAL FANTASY XIV 4_19_2023 12_04_06 PM (2)](https://user-images.githubusercontent.com/17516896/233134552-651fea3d-c343-4e1f-8d84-f6ba162ca07f.png)
 
+![image](https://github.com/user-attachments/assets/476deec1-ab2d-4d84-b367-7b09a313a9d3)
+
+
 3. Make sure your server is set in the website settings, go to https://saddlebagexchange.com/allagan-data, then paste in the json data from Allagan Tools and hit search:
 
 ![image](https://user-images.githubusercontent.com/17516896/233134974-3bbe02e9-2135-4063-a0e4-e1ada8350121.png)
