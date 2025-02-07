@@ -47,14 +47,7 @@ Once you have the `Patreon Supporter` or `Team` rank in Discord, you are ready t
 
 2. **Generate your Undercut JSON Data:** Go to our [undercut alert info generator](https://saddlebagexchange.com/undercut) and generate your undercut JSON data.
 
-![Undercut Data Generator](https://user-images.githubusercontent.com/17516896/205529339-b6112ef7-6fa1-4ec2-888b-8153f0dd0f81.png)
-
-Input the name of your retainer and the item they are selling:
-
-![Retainer Input](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/504a4f61-acd6-4d2b-815a-e3a67c2f51fa)
-![Item Input](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/assets/17516896/64f1d013-09ce-4997-ba70-ab4e4cbd2217)
-
-Then the form will make your undercut data. Be sure to add your other retainers as well with the `Add all Retainers` button:
+Then the form will make your undercut data. Be sure to add all your retainers into the name list with the `Add Retainers` button:
 
 ![Undercut Data Example](https://github.com/user-attachments/assets/11c68f94-13cf-439e-9cf1-eb651587a755)
 
