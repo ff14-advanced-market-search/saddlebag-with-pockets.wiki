@@ -16,6 +16,8 @@
 - [🔗 Do not copy and paste commands. Click the sticky!](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Do-not-copy-and-paste-commands.-Click-the-sticky!)
 - [🔗 TLDR; How to make gold cross realm trading](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading)
 - [🔗 AAA wiki](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki)
+- [🔗 100'S OF GOLD MAKING QUERIES TO BOOST PROFITS - SADDLEBAG EXCHANGE - Gold Capped.pdf](https://github.com/user-attachments/files/19454056/100.S.OF.GOLD.MAKING.QUERIES.TO.BOOST.PROFITS.-.SADDLEBAG.EXCHANGE.-.Gold.Capped.pdf)
+
 
 ### 🎥 FFXIV Videos
 - [📺 Eaving Tidemoore's Craftsim and Shopping List Guide](https://www.youtube.com/watch?v=6wyHmxMr6Y8)
