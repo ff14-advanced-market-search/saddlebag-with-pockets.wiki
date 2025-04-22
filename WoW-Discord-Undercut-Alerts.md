@@ -6,7 +6,7 @@ To use our undercut alerts you either need to ask us for access in [our discord]
 
 Our WoW Addon will generate json data for undercut alerts! You will then go to [our discord](https://discord.gg/836C8wDVNq) and run `/wow undercut-register` to give this to our discord bot. 
 
-You can also run this yourself at any time by trying the alpha version of our web page
+This works even better on our webpage https://saddlebagexchange.com/wow/region-undercut
 
 
 Web Page:
