@@ -31,12 +31,14 @@ Search for good deals on those items using the [Azeroth Auction Assassin](https:
 - 🛠️ [AAATransformer Sniper Addon](https://www.curseforge.com/wow/addons/aaatransformer)
 - 🔔 [Discord Bot Price-Alert](https://saddlebagexchange.com/wow/price-alert)
 - 🛍️ [Shopping List](https://saddlebagexchange.com/wow/shopping-list)
+- 🛍️ [BOE Ilvl Shopping List](https://saddlebagexchange.com/wow/ilvl-shopping-list)
 
 ### 3. 📈 **Sell High**
 
 Use the export search to find the best realm with the highest population to sell any items you buy or craft.
 
 - 🌐 [Export Search](https://saddlebagexchange.com/wow/export-search)
+- 🌐 [BOE Ilvl Export Search](https://saddlebagexchange.com/wow/ilvl-export-search)
 
 ### 4. 🔄 **Check for Sales and Undercuts**
 
