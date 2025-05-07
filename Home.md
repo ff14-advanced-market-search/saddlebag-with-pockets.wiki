@@ -92,6 +92,8 @@
 
 ### 🛠️ Dev Stuff
 - [Total Repo Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Repo-Architecture)
+- [FE dev docs](https://deepwiki.com/ff14-advanced-market-search/saddlebag-with-pockets)
+- [AAA dev docs](https://deepwiki.com/ff14-advanced-market-search/AzerothAuctionAssassin)
 - [🔗 Public Postman](https://www.postman.com/restless-zodiac-865092/workspace/saddlebag-exchange-public-api)
 - [🔗 FFXIV API Docs](https://docs.saddlebagexchange.com/redoc#operation/ffxiv_bestdeals_api_bestdeals_post)
 - [🔗 WoW API Docs](https://docs.saddlebagexchange.com/redoc#operation/wow_bestdeals_api_wow_bestdeals_post)
