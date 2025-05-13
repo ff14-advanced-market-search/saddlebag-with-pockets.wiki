@@ -37,7 +37,8 @@ note that toys are scrapped from wowhead and a custom category, that we change m
         "Bandage": 6,
         "Other": 7,
         "Other 2": 8,
-        "Vantus Rune": 9
+        "Vantus Rune": 9,
+        "Toys": 199
     },
     "Container": {
         "Bag": 0,
