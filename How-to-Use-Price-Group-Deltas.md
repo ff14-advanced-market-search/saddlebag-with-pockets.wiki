@@ -179,12 +179,15 @@ Using the `Filter Items by Price Change %` option you can automatically filter m
 
 <img width="1042" alt="image" src="https://github.com/user-attachments/assets/a6f779d8-4edd-4345-8a3a-4f60c909ce55" />
 
-Using the `Exclude Outside` you can remove extreme prices that go above or below a Delta Δ percent at any point in your dataset.
+Using the `Exclude Outside` filter you can remove extreme prices that go above or below a Delta Δ percent at any point in your dataset.
 
 | Excludes items that go outside the range at any point. EX: Min to -50% and max to 150% will only show items that stay inbetween those values.
 
 <img width="1035" alt="image" src="https://github.com/user-attachments/assets/6b84cec9-d897-48b8-a81b-1d1675e54229" />
 
+Using the `Include Inside` filter you can search specifically for extremes to find items that went above or below a Delta Δ percent at any point in your dataset.
+
+<img width="1039" alt="image" src="https://github.com/user-attachments/assets/c52af3cf-3d63-4744-a179-a5319a4a94b3" />
 
 
 
