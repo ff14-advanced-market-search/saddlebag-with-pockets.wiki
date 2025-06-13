@@ -20,3 +20,8 @@ We support both WoW and FFXIV:
 📊 **WoW Data Availability:** All stackable commodities from August 2024 onward. Dragonflight stackable commodities from January 2023 onward.  This only covers stackable commodities on the NA/EU regions.  It does not cover server specific non stackable items (aka gear, pets, transmog, mounts, etc)
 
 📊 **FFXIV Data Availability:** All items from Jan 2023 Onwards for EU, North-America, Japan and Oceania.
+
+## WoW Premade Searches
+
+<img width="634" alt="image" src="https://github.com/user-attachments/assets/0d53a1d2-838e-4b95-a292-57c9d3a3a4d4" />
+
