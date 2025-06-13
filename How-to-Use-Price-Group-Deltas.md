@@ -235,6 +235,3 @@ The table itself has several columns, all of which can be sorted by clicking on 
 - `TSM Avg Price` and `TSM Sales` are the current average price and sales per day of that item on tsm (note this is not the TSM data of the week in question, we dont have that data).
 - `Marketshare` = (`TSM Avg Price`) * (`TSM Sales`), AKA the average gold the item earns each day in revenue.
 
-
-<br class="Apple-interchange-newline">
-
