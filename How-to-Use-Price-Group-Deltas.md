@@ -13,17 +13,17 @@ We support both WoW and FFXIV:
 📺 [Wow Tutorial Video](https://www.youtube.com/watch?v=3wbwoDQ8Flk&feature=youtu.be)
 
 
-#### Data Availability
+### Data Availability
 
 📊 **WoW Data Availability:** All stackable commodities from August 2024 onward. Dragonflight stackable commodities from January 2023 onward.  This only covers stackable commodities on the NA/EU regions.  It does not cover server specific non stackable items (aka gear, pets, transmog, mounts, etc)
 
 📊 **FFXIV Data Availability:** All items from Jan 2023 Onwards for EU, North-America, Japan and Oceania.
 
-#### WoW Example
+### WoW Example
 
 ![image](https://github.com/user-attachments/assets/ca8d18e0-fae7-4509-b2a5-d786a4006b90)
 
-#### FFXIV Example
+### FFXIV Example
 
 <img width="1088" alt="image" src="https://github.com/user-attachments/assets/6603dd62-a4ba-439e-96cd-93ec1986d9cc" />
 
@@ -34,7 +34,7 @@ We support both WoW and FFXIV:
 
 <img width="618" alt="image" src="https://github.com/user-attachments/assets/3ee5fa82-8f80-4bf6-9cd3-79f679cf6ce8" />
 
-#### Date selection
+### Date selection
 
 To Create your own search begin by selecting a range of dates you wish to search from.  For example if you want to observe patch 11.1 (mid march 2025) you might want to search from january until may to see the full cycle:
 
@@ -42,7 +42,7 @@ To Create your own search begin by selecting a range of dates you wish to search
 
 📊 **WoW Data Availability:** All stackable commodities from August 2024 onward. Dragonflight stackable commodities from January 2023 onward.  This only covers stackable commodities on the NA/EU regions.  It does not cover server specific non stackable items (aka gear, pets, transmog, mounts, etc)
 
-#### Creating Price Groups
+### Creating Price Groups
 
 Once you know the range now its time to select which items to search for!  You can do this 2 ways:
 
@@ -68,7 +68,7 @@ Alternatively you can add an entire category of items by clicking the `Add Categ
 <img width="607" alt="image" src="https://github.com/user-attachments/assets/208cb0ec-32fa-4f1d-bdde-be0cc08dc292" />
 
 
-#### Importing and Copying Presets
+### Importing and Copying Presets
 
 Each price group search you create is reusable so you can share your searches with others and easily recreate searches you have used before.
 
