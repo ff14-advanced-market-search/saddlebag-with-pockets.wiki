@@ -144,7 +144,24 @@ We also have some very specialized searches including:
 
 The results section is packed with data! This is separated into 3 sections
 
-1. The charts which visualize the changing price data.
-2. The tables which show the raw data and let you download this data in JSON or CSV format
-3. The `Request Data` section at the bottom that lets you copy the data needed for [Importing and Copying Presets](#importing-and-copying-presets)
+1. [**Charts**](#charts): which visualize the changing price data.
+2. [**Tables**](#tables): which show the raw data and let you download this data in JSON or CSV format
+3. **Request Data**: section at the bottom that lets you copy the data needed for [Importing and Copying Presets](#importing-and-copying-presets)
+
+#### Charts 
+
+<img width="1109" alt="image" src="https://github.com/user-attachments/assets/30f7b117-af51-4615-8069-68c5de77e2ee" />
+
+<img width="1106" alt="image" src="https://github.com/user-attachments/assets/5df91308-45c1-4381-8600-39faa86e28a9" />
+
+These charts show:
+* The percentage change of the price from the starting date price (aka the Delta Δ) vs time for each week.
+* An overall `All Groups` view which shows you all price group average changes compared to each other.
+* An individual view for each price group containing all items in the group compared to each other.
+* Many, many different view and filtering options.
+
+
+
+
+
 
