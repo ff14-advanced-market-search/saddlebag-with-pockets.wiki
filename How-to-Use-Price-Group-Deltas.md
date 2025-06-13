@@ -44,12 +44,16 @@ To Create your own search begin by selecting a range of dates you wish to search
 
 ### Creating Price Groups
 
+A price group is how the data is organized.  You might want to group some items together if they are part of the same market, like Ores in one group, Food in a different group, Cloth in a 3rd, etc.
+
+Begin by giving your group a name:
+
+<img width="624" alt="image" src="https://github.com/user-attachments/assets/70b6ec9e-40a1-4338-b562-1cdac64cfe17" />
+
 Once you know the range now its time to select which items to search for!  You can do this 2 ways:
 
 * By specific item name.
 * By search category.
-
-<img width="624" alt="image" src="https://github.com/user-attachments/assets/70b6ec9e-40a1-4338-b562-1cdac64cfe17" />
 
 To add an item by its name simply type in the name of the item an it will appear on the list in your group.  You can add add many items as you want to each group.
 
