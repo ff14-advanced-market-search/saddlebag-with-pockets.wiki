@@ -80,6 +80,7 @@
 - [🔗 How to use WoW features for FFXIV players and a quick cross realm trading overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-cross%E2%80%90realm-trade-with-Saddlebag-Exchange-(for-FFXIV-players))
 - [🔗 How to travel to Russian realms on EU region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-russian-realms-on-EU-region)
 - [🔗 How to use our Out of Stock Search](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-wow-Out-of-Stock-search)
+- [🔗 How to Use Price Group Deltas](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-Use-Price-Group-Deltas)
 
 ### 🎮 WoW Alert Guides
 - [🔗 Azeroth Auction Assassin a standalone blizzard API discount sniper](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin)
