@@ -76,6 +76,16 @@ Alternatively you can add an entire category of items by clicking the `Add Categ
 
 Each price group search you create is reusable so you can share your searches with others and easily recreate searches you have used before.
 
+As you create groups in the search you will see a section appear at the bottom with some data inside.  Hit the copy button to copy this data to your clipboard. This data will also appear at the bottom of the page after you hit search:
+
+<img width="624" alt="image" src="https://github.com/user-attachments/assets/1efefb99-9fc3-42b7-891e-e0dd8b4712d4" />
+
+You can then reuse this data when you start a new search.
+
+Hit the `Import Configuration` button, which opens a popup box.  Paste your search data in and then after hitting `Import` it will restore all the items and categories from your past search.
+
+<img width="686" alt="image" src="https://github.com/user-attachments/assets/1fb54e58-c645-45f3-94b3-d0b7d9b45291" />
+
 
 ## WoW Premade Searches
 
