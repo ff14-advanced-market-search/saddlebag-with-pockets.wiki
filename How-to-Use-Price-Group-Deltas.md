@@ -205,4 +205,10 @@ Apply a tiny range like `1/2` for `Exclude Outside` to de-select all items at on
 
 You can also change your view of the chart to zoom in or out.
 
+The start and end dates let you zoom in or out of the X-Axis (left to right).
 
+<img width="746" alt="image" src="https://github.com/user-attachments/assets/d40adddf-80cb-4877-9a51-cbd02c1e36ad" />
+
+The `Zoom in Y-Axis Range` lets you zoom in or out of the Y-Axis (top to bottom).
+
+<img width="242" alt="image" src="https://github.com/user-attachments/assets/09223ea0-a93e-4107-a52a-dc8b011ebe6b" />
