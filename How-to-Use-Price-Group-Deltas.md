@@ -87,7 +87,24 @@ Hit the `Import Configuration` button, which opens a popup box.  Paste your sear
 <img width="686" alt="image" src="https://github.com/user-attachments/assets/1fb54e58-c645-45f3-94b3-d0b7d9b45291" />
 
 
-## WoW Premade Searches
+### WoW Premade Searches
+
+Our team has also created several pre-made searches that show major price shifts in items over various patch cycles and major expansion events including:
+
+* **TWW Trade Goods 11.1**
+* **TWW Consumables 11.1**
+* **TWW Trade Goods 11.0**
+* **TWW Consumables 11.0**
+* **Dragonflight Tier 10.2 Trade Goods**
+* **Dragonflight Tier 10.2 Consumables**
+* **Dragonflight Tier 10.0.7 and 10.1 Trade Goods**
+* **Dragonflight Tier 10.0.7 and 10.1 Consumables**
+
+We also have some very specialized searches including:
+
+* **TWW Eng Mount Ore and Parts**: looks at how prices of old materials skyrocketed after the release of the new engineering mount. Causing items that were worthless before the change to become incredibly valuable afterwords such as the [Solid Stone](https://undermine.exchange/#us-area-52/7912) (which jumped from almost being worthless at 0.01G to over 10g!!! at a 5000%+ increase). 
+* **Whooraas Midnight Expanse Furnishing Components**: We expect similar performance across a much larger section of the legacy economy when more info is released on player housing items so we have a list we will also be updating over time to showcase these changes as well.  The list was made by Wooraah himself (well known goblin) and we added it as well.  It will be interesting to see how this progresses over time.
+
 
 <img width="634" alt="image" src="https://github.com/user-attachments/assets/0d53a1d2-838e-4b95-a292-57c9d3a3a4d4" />
 
