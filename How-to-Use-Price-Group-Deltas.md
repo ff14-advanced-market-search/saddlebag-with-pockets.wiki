@@ -146,7 +146,7 @@ The results section is packed with data! This is separated into 3 sections
 
 1. [**Charts**](#charts): which visualize the changing price data.
 2. [**Tables**](#table): which show the raw data and let you download this data in JSON or CSV format
-3. **Request Data**: section at the bottom that lets you copy the data needed for [Importing and Copying Presets](#importing-and-copying-presets)
+3. [**Request Data**](#results-request-data): section at the bottom that lets you copy the data needed for [Importing and Copying Presets](#importing-and-copying-presets)
 
 ### Charts 
 
@@ -195,11 +195,9 @@ Apply `Any/Any` for the `Include Inside` filter to select all items at once.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/c04f1b41-a904-40dc-8f21-74dcfca30adc" />
 
-
 Apply a tiny range like `1/2` for `Exclude Outside` to de-select all items at once.
 
 <img width="311" alt="image" src="https://github.com/user-attachments/assets/8eff5588-857f-408b-a87f-d05077f3a602" />
-
 
 #### Chart View Options
 
@@ -228,10 +226,25 @@ At the top of the table you have the options to:
 The table itself has several columns, all of which can be sorted by clicking on them:
 - `Show in Chart` is the same checkbox used in the chart
 - `Item Name` is the item name and rank/quality if the item has a rank/quality 
-- `Price (YEAR-MONTH-DAY)` is the median minimum price of the item across all hours of the week of that day.
+- `Price (YEAR-MONTH-DAY)` is the median minimum price of the item across all hours of the week of that contains the day listed in the data.
 - `Delta % (YEAR-MONTH-DAY)` is the change of that price vs the original price at the start of the chart.
 - `Price V Quantity` is a button that shows a popup chart with the median price and average market quantity for that item at any hour of that week.
 - `Links` contain a saddlebag, undermine and wowhead link
 - `TSM Avg Price` and `TSM Sales` are the current average price and sales per day of that item on tsm (note this is not the TSM data of the week in question, we dont have that data).
 - `Marketshare` = (`TSM Avg Price`) * (`TSM Sales`), AKA the average gold the item earns each day in revenue.
+
+
+### Results Request Data
+
+At the very bottom of the page is the `Request Data` section, this contains the same data mentioned in [Importing and Copying Presets](#importing-and-copying-presets) which lets you copy and reuse your search. Its worth noting the data here will not contain categories and will only have raw lists of item ids.  This makes it easy to remove specific items when refining the search for reuse.
+
+<img width="1091" alt="image" src="https://github.com/user-attachments/assets/ad5d5c34-cf91-43a3-9f4a-a2f7ce77c137" />
+
+# Conclusion
+
+This is an incredibly powerful research tool in the right hands that lets you validate past trends to find markets where you can easily invest millions to billions of gold/gil.  However navigating these trends, researching the data and picking items is not for beginners.
+
+Thats why you should join our [Premium Discord Membership](https://discord.com/servers/saddlebag-exchange-973380473281724476) where we do all the hard research work for you using this tool to create a clear guide on the top 10 items guaranteed to go up in price during any patch so you know exactly what to buy and sell.
+
+
 
