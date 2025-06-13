@@ -1,0 +1,15 @@
+# How to Use Price Group Deltas
+
+The `Price Group Deltas` all about observing the Delta Δ (aka the changes) in item prices over long periods of time, making it the ulimate long term investment tool! This lets you observe long term trends on markets with multiple items to find what jumps up in price around patch cycles.  
+
+The idea is find which items have increased in price around a major patch, new pvp season, raid release or any major update or event. This means it will be an easy way to earn gold/gil by stocking up right before a patch when demand is low and then selling after the patch at much higher prices! 
+
+🔗 [WoW Price Group Deltas](https://saddlebagexchange.com/wow/weekly-price-group-delta-recommended) Webpage.
+
+🔗 [WoW Price Group Deltas](https://saddlebagexchange.com/wow/weekly-price-group-delta-recommended) Webpage.
+
+#### Data Availability
+
+📊 **WoW Data Availability:** All stackable commodities from August 2024 onward. Dragonflight stackable commodities from January 2023 onward.  This only covers stackable commodities on the NA/EU regions.  It does not cover server specific non stackable items (aka gear, pets, transmog, mounts, etc)
+
+📊 **FFXIV Data Availability:** All items from Jan 2023 Onwards for EU, North-America, Japan and Oceania.
