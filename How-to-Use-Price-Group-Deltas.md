@@ -212,3 +212,10 @@ The start and end dates let you zoom in or out of the X-Axis (left to right).
 The `Zoom in Y-Axis Range` lets you zoom in or out of the Y-Axis (top to bottom).
 
 <img width="242" alt="image" src="https://github.com/user-attachments/assets/09223ea0-a93e-4107-a52a-dc8b011ebe6b" />
+
+### Tables
+
+Below the chart is a table that displays data from all 
+
+<img width="1088" alt="image" src="https://github.com/user-attachments/assets/a45d05d8-1bb3-41c6-b9d8-c58222993aba" />
+
