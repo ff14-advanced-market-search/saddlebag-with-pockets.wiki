@@ -16,7 +16,9 @@ We support both WoW and FFXIV:
 - [What is the Price Group Deltas Tool?](#what-is-the-price-group-deltas-tool)
   - [Data Availability](#data-availability)
   - [WoW Example](#wow-example)
-  - [FFXIV Example](#ffxiv-example)
+  - [Data Chart Example](#data-chart-example)
+  - [Price vs Quantity Chart Example](#price-vs-quantity-chart-example)
+  -
 - [WoW Instructions](#wow-instructions)
   - [How to Create WoW Searches](#how-to-create-wow-searches)
     - [Date selection](#date-selection)
@@ -39,6 +41,16 @@ We support both WoW and FFXIV:
 ### FFXIV Example
 
 <img width="1088" alt="image" src="https://github.com/user-attachments/assets/6603dd62-a4ba-439e-96cd-93ec1986d9cc" />
+
+
+### Data Chart Example
+
+<img width="1113" alt="image" src="https://github.com/user-attachments/assets/023846ab-657a-430f-ad0c-4ffc3d926ee9" />
+
+### Price vs Quantity Chart Example
+
+<img width="905" alt="image" src="https://github.com/user-attachments/assets/dd2136c7-99fc-4205-bbb5-121fba247576" />
+
 
 
 # WoW Instructions
