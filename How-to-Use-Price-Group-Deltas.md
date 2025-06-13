@@ -154,6 +154,9 @@ The results section is packed with data! This is separated into 3 sections
 
 <img width="1106" alt="image" src="https://github.com/user-attachments/assets/5df91308-45c1-4381-8600-39faa86e28a9" />
 
+<img width="1120" alt="image" src="https://github.com/user-attachments/assets/85511267-318f-49a1-98ab-4e2f698f199a" />
+
+
 These charts show:
 * The percentage change of the price from the starting date price (aka the Delta Δ) vs time for each week.
 * An overall `All Groups` view which shows you all price group average changes compared to each other.
