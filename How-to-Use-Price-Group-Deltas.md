@@ -4,6 +4,8 @@ The `Price Group Deltas` all about observing the Delta Δ (aka the changes) in i
 
 The idea is find which items have increased in price around a major patch, new pvp season, raid release or any major update or event. This means it will be an easy way to earn gold/gil by stocking up right before a patch when demand is low and then selling after the patch at much higher prices! 
 
+Each data point represents one week of information (aka the weekly part).  Depending on the data and game this could compare, prices, market quantity, sales quantity or total gold/gil earned by an item for any specific week.
+
 We support both WoW and FFXIV:
 
 🔗 [WoW Price Group Deltas](https://saddlebagexchange.com/wow/weekly-price-group-delta-recommended) Webpage.
@@ -26,13 +28,6 @@ We support both WoW and FFXIV:
   - [WoW Premade Searches](#wow-premade-searches)
   - [How to use the results and charts](#how-to-use-the-results-and-charts)
 
-
-### Data Availability
-
-📊 **WoW Data Availability:** All stackable commodities from August 2024 onward. Dragonflight stackable commodities from January 2023 onward.  This only covers stackable commodities on the NA/EU regions.  It does not cover server specific non stackable items (aka gear, pets, transmog, mounts, etc)
-
-📊 **FFXIV Data Availability:** All items from Jan 2023 Onwards for EU, North-America, Japan and Oceania.
-
 ### WoW Example
 
 ![image](https://github.com/user-attachments/assets/ca8d18e0-fae7-4509-b2a5-d786a4006b90)
@@ -40,7 +35,6 @@ We support both WoW and FFXIV:
 ### FFXIV Example
 
 <img width="1088" alt="image" src="https://github.com/user-attachments/assets/6603dd62-a4ba-439e-96cd-93ec1986d9cc" />
-
 
 ### Data Chart Example
 
@@ -50,7 +44,21 @@ We support both WoW and FFXIV:
 
 <img width="905" alt="image" src="https://github.com/user-attachments/assets/dd2136c7-99fc-4205-bbb5-121fba247576" />
 
+### Data Availability
 
+📊 **WoW Data Availability:** 
+- All stackable commodities from August 2024 onward. Dragonflight stackable commodities from January 2023 onward.  This only covers stackable commodities on the NA/EU regions.  
+- All data is sourced directly from the blizzard AH api.
+- For those who live under a rock all stackable commodities exist in one region wide auction house shared by all other realms in your region.  This tools does not cover realm specific non stackable items (aka gear, pets, transmog, mounts, etc)
+- The Price Value is the **MEDIAN** minimum price observed across the whole week of the date mentioned.  This represents the most realistic price the item could have sold for that week.  This also means that opportunities did exist in any week to sell at prices even higher than what is listed in the data, such as times right before and after raid nights!
+- The quantity Value is the **AVERAGE** quantity of the item over the week.  Quantity cannot be as easily manipulated as price and we want to incorporate both highs and lows in quantity for research purposes.
+- The TSM data is from the current week and does not represent the exact sale rates or averages prices that occurred at past points in time.
+
+📊 **FFXIV Data Availability:** 
+- All items from Jan 2023 Onwards for EU, North-America, Japan and Oceania.
+- All data is sourced from [Universalis](https://universalis.app/) sales history API.
+- The sales data used to create prices are determined from of all sales across all servers in your region. Prices may be higher or lower on your own server.
+- We pull up to 2000 individual sales per week across the whole region.  Actual sales might have been higher!
 
 # WoW Instructions
 
