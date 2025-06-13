@@ -21,19 +21,13 @@ We support both WoW and FFXIV:
 
 📊 **FFXIV Data Availability:** All items from Jan 2023 Onwards for EU, North-America, Japan and Oceania.
 
-# How to Create Searches
+# WoW Instructions
+
+## How to Create WoW Searches
 
 WoW Search UI
 
 <img width="618" alt="image" src="https://github.com/user-attachments/assets/3ee5fa82-8f80-4bf6-9cd3-79f679cf6ce8" />
-
-FFXIV Search UI
-
-<img width="627" alt="image" src="https://github.com/user-attachments/assets/f5a8d639-bb7f-4461-ab27-0846e3825126" />
-
-
-
-
 
 ## WoW Premade Searches
 
