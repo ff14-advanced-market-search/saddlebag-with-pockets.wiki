@@ -34,7 +34,7 @@ We support both WoW and FFXIV:
     - [Tables](#tables)
     - [Results Request Data](#results-request-data)
 - [Conclusion](#conclusion)
-
+    - [FFXIV Guide](#ffxiv-guide)
 ### WoW Example
 
 ![image](https://github.com/user-attachments/assets/ca8d18e0-fae7-4509-b2a5-d786a4006b90)
