@@ -163,6 +163,27 @@ These charts show:
 * An individual view for each price group containing all items in the group compared to each other.
 * Many, many different view and filtering options.
 
+#### Chart Filtering Options
+
+All items can be shown or hidden from the chart by clicking on the checkbox next to its name.  By default up to 50 items will be shown in the chart.  If more than 50 items are in any price group then all lines are unselected except for the overall average Delta Δ for the whole group.
+
+This is controlled from the `Show/Hide Items` panel on the bottom right of the chart:
+
+<img width="310" alt="image" src="https://github.com/user-attachments/assets/9fe94f7a-0fc8-455e-a4c2-1b76f61722d4" />
+
+You can search for any item by name to limit your view.
+
+<img width="332" alt="image" src="https://github.com/user-attachments/assets/48e30637-37a9-4dce-b2d7-8e38444baf25" />
+
+Using the `Filter Items by Price Change %` option you can automatically filter multiple items at once.
+
+<img width="1042" alt="image" src="https://github.com/user-attachments/assets/a6f779d8-4edd-4345-8a3a-4f60c909ce55" />
+
+Using the `Exclude Outside` you can remove extreme prices that go above or below a Delta Δ percent at any point in your dataset.
+
+| Excludes items that go outside the range at any point. EX: Min to -50% and max to 150% will only show items that stay inbetween those values.
+
+<img width="1035" alt="image" src="https://github.com/user-attachments/assets/6b84cec9-d897-48b8-a81b-1d1675e54229" />
 
 
 
