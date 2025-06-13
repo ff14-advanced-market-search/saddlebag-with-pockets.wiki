@@ -18,7 +18,6 @@ We support both WoW and FFXIV:
   - [WoW Example](#wow-example)
   - [Data Chart Example](#data-chart-example)
   - [Price vs Quantity Chart Example](#price-vs-quantity-chart-example)
-  -
 - [WoW Instructions](#wow-instructions)
   - [How to Create WoW Searches](#how-to-create-wow-searches)
     - [Date selection](#date-selection)
