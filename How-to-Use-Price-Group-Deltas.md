@@ -12,6 +12,19 @@ We support both WoW and FFXIV:
 
 📺 [Wow Tutorial Video](https://www.youtube.com/watch?v=3wbwoDQ8Flk&feature=youtu.be)
 
+## Table of Contents
+- [What is the Price Group Deltas Tool?](#what-is-the-price-group-deltas-tool)
+  - [Data Availability](#data-availability)
+  - [WoW Example](#wow-example)
+  - [FFXIV Example](#ffxiv-example)
+- [WoW Instructions](#wow-instructions)
+  - [How to Create WoW Searches](#how-to-create-wow-searches)
+    - [Date selection](#date-selection)
+    - [Creating Price Groups](#creating-price-groups)
+    - [Importing and Copying Presets](#importing-and-copying-presets)
+  - [WoW Premade Searches](#wow-premade-searches)
+  - [How to use the results and charts](#how-to-use-the-results-and-charts)
+
 
 ### Data Availability
 
