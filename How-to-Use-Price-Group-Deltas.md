@@ -12,8 +12,6 @@ We support both WoW and FFXIV:
 
 📺 [Wow Tutorial Video](https://www.youtube.com/watch?v=3wbwoDQ8Flk&feature=youtu.be)
 
-![image](https://github.com/user-attachments/assets/ca8d18e0-fae7-4509-b2a5-d786a4006b90)
-
 
 #### Data Availability
 
@@ -21,13 +19,59 @@ We support both WoW and FFXIV:
 
 📊 **FFXIV Data Availability:** All items from Jan 2023 Onwards for EU, North-America, Japan and Oceania.
 
+#### WoW Example
+
+![image](https://github.com/user-attachments/assets/ca8d18e0-fae7-4509-b2a5-d786a4006b90)
+
+#### FFXIV Example
+
+<img width="1088" alt="image" src="https://github.com/user-attachments/assets/6603dd62-a4ba-439e-96cd-93ec1986d9cc" />
+
+
 # WoW Instructions
 
 ## How to Create WoW Searches
 
-WoW Search UI
-
 <img width="618" alt="image" src="https://github.com/user-attachments/assets/3ee5fa82-8f80-4bf6-9cd3-79f679cf6ce8" />
+
+#### Date selection
+
+To Create your own search begin by selecting a range of dates you wish to search from.  For example if you want to observe patch 11.1 (mid march 2025) you might want to search from january until may to see the full cycle:
+
+<img width="582" alt="image" src="https://github.com/user-attachments/assets/3c85c227-9393-4d5e-8a91-17a93b3a32d6" />
+
+📊 **WoW Data Availability:** All stackable commodities from August 2024 onward. Dragonflight stackable commodities from January 2023 onward.  This only covers stackable commodities on the NA/EU regions.  It does not cover server specific non stackable items (aka gear, pets, transmog, mounts, etc)
+
+#### Creating Price Groups
+
+Once you know the range now its time to select which items to search for!  You can do this 2 ways:
+
+* By specific item name.
+* By search category.
+
+<img width="624" alt="image" src="https://github.com/user-attachments/assets/70b6ec9e-40a1-4338-b562-1cdac64cfe17" />
+
+To add an item by its name simply type in the name of the item an it will appear on the list in your group.  You can add add many items as you want to each group.
+
+<img width="615" alt="image" src="https://github.com/user-attachments/assets/462b8186-8a94-4b58-a748-573fbfaa371b" />
+<img width="649" alt="image" src="https://github.com/user-attachments/assets/54365b0c-dab2-4212-bf42-485af4bc1c17" />
+
+Alternatively you can add an entire category of items by clicking the `Add Category` button.  You can also add as many categories as you want an filter by:
+
+* Expansion
+* Quality / Rank
+* Main Category
+* Sub Category
+
+<img width="626" alt="image" src="https://github.com/user-attachments/assets/61be8ae5-22a3-41a1-b8e6-16369951fa31" />
+
+<img width="607" alt="image" src="https://github.com/user-attachments/assets/208cb0ec-32fa-4f1d-bdde-be0cc08dc292" />
+
+
+#### Importing and Copying Presets
+
+Each price group search you create is reusable so you can share your searches with others and easily recreate searches you have used before.
+
 
 ## WoW Premade Searches
 
