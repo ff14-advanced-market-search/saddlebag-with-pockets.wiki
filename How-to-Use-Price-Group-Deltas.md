@@ -255,5 +255,5 @@ Thats why you should join our [Premium Discord Membership](https://discord.com/s
 
 ## FFXIV Guide
 
-The FFXIV version of this is very similar.  We will create a separate guide so stay tuned.
+The FFXIV version of this is very similar with some minor differences.  We will create a separate guide so stay tuned.
 
