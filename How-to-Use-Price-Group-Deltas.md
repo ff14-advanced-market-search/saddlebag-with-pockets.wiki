@@ -17,6 +17,7 @@ We support both WoW and FFXIV:
 ## Table of Contents
 - [What is the Price Group Deltas Tool?](#what-is-the-price-group-deltas-tool)
   - [WoW Example](#wow-example)
+  - [FFXIV Example](#ffxiv-example)
   - [Data Chart Example](#data-chart-example)
   - [Price vs Quantity Chart Example](#price-vs-quantity-chart-example)
   - [Data Availability](#data-availability)
@@ -27,6 +28,12 @@ We support both WoW and FFXIV:
     - [Importing and Copying Presets](#importing-and-copying-presets)
   - [WoW Premade Searches](#wow-premade-searches)
   - [How to use the results and charts](#how-to-use-the-results-and-charts)
+    - [Charts](#charts)
+      - [Chart Filtering Options](#chart-filtering-options)
+      - [Chart View Options](#chart-view-options)
+    - [Tables](#tables)
+    - [Results Request Data](#results-request-data)
+- [Conclusion](#conclusion)
 
 ### WoW Example
 
