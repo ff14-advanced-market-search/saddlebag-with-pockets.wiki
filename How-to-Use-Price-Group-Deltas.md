@@ -8,6 +8,8 @@ The idea is find which items have increased in price around a major patch, new p
 
 🔗 [WoW Price Group Deltas](https://saddlebagexchange.com/wow/weekly-price-group-delta-recommended) Webpage.
 
+📺 [Wow Tutorial Video](https://www.youtube.com/watch?v=3wbwoDQ8Flk&feature=youtu.be)
+
 #### Data Availability
 
 📊 **WoW Data Availability:** All stackable commodities from August 2024 onward. Dragonflight stackable commodities from January 2023 onward.  This only covers stackable commodities on the NA/EU regions.  It does not cover server specific non stackable items (aka gear, pets, transmog, mounts, etc)
