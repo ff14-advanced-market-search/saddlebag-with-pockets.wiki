@@ -108,3 +108,11 @@ We also have some very specialized searches including:
 
 <img width="634" alt="image" src="https://github.com/user-attachments/assets/0d53a1d2-838e-4b95-a292-57c9d3a3a4d4" />
 
+## How to use the results and charts
+
+The results section is packed with data! This is separated into 3 sections
+
+1. The charts which visualize the changing price data.
+2. The tables which show the raw data and let you download this data in JSON or CSV format
+3. The `Request Data` section that can be used for ### Importing and Copying Presets
+
