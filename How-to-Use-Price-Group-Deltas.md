@@ -253,5 +253,7 @@ This is an incredibly powerful research tool in the right hands that lets you va
 
 Thats why you should join our [Premium Discord Membership](https://discord.com/servers/saddlebag-exchange-973380473281724476) where we do all the hard research work for you using this tool to create a clear guide on the top 10 items guaranteed to go up in price during any patch so you know exactly what to buy and sell.
 
+## FFXIV Guide
 
+The FFXIV version of this is very similar.  We will create a separate guide so stay tuned.
 
