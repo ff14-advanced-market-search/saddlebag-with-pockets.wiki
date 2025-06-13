@@ -8,7 +8,7 @@ We support both WoW and FFXIV:
 
 🔗 [WoW Price Group Deltas](https://saddlebagexchange.com/wow/weekly-price-group-delta-recommended) Webpage.
 
-🔗 [WoW Price Group Deltas](https://saddlebagexchange.com/wow/weekly-price-group-delta-recommended) Webpage.
+🔗 [WoW Price Group Deltas](https://saddlebagexchange.com/ffxiv/weekly-price-group-delta) Webpage.
 
 📺 [Wow Tutorial Video](https://www.youtube.com/watch?v=3wbwoDQ8Flk&feature=youtu.be)
 
