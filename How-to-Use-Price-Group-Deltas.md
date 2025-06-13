@@ -145,10 +145,10 @@ We also have some very specialized searches including:
 The results section is packed with data! This is separated into 3 sections
 
 1. [**Charts**](#charts): which visualize the changing price data.
-2. [**Tables**](#tables): which show the raw data and let you download this data in JSON or CSV format
+2. [**Tables**](#table): which show the raw data and let you download this data in JSON or CSV format
 3. **Request Data**: section at the bottom that lets you copy the data needed for [Importing and Copying Presets](#importing-and-copying-presets)
 
-#### Charts 
+### Charts 
 
 <img width="1109" alt="image" src="https://github.com/user-attachments/assets/30f7b117-af51-4615-8069-68c5de77e2ee" />
 
@@ -175,7 +175,7 @@ You can search for any item by name to limit your view.
 
 <img width="332" alt="image" src="https://github.com/user-attachments/assets/48e30637-37a9-4dce-b2d7-8e38444baf25" />
 
-Using the `Filter Items by Price Change %` option you can automatically filter multiple items at once.
+Using the `Filter Items by Price Change %` option you can automatically filter multiple items at once by selecting ranges and hitting apply.
 
 <img width="1042" alt="image" src="https://github.com/user-attachments/assets/a6f779d8-4edd-4345-8a3a-4f60c909ce55" />
 
@@ -189,6 +189,20 @@ Using the `Include Inside` filter you can search specifically for extremes to fi
 
 <img width="1039" alt="image" src="https://github.com/user-attachments/assets/c52af3cf-3d63-4744-a179-a5319a4a94b3" />
 
+Pro tip: 
 
+Apply `Any/Any` for the `Include Inside` filter to select all items at once.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c04f1b41-a904-40dc-8f21-74dcfca30adc" />
+
+
+Apply a tiny range like `1/2` for `Exclude Outside` to de-select all items at once.
+
+<img width="311" alt="image" src="https://github.com/user-attachments/assets/8eff5588-857f-408b-a87f-d05077f3a602" />
+
+
+#### Chart View Options
+
+You can also change your view of the chart to zoom in or out.
 
 
