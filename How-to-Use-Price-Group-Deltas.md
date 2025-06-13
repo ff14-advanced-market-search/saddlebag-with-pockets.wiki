@@ -55,7 +55,7 @@ Then its time to pick which items go into your groups. You can do this 2 ways:
 * By specific item name.
 * By search category.
 
-To add an item by its name simply type in the name of the item an it will appear on the list in your group.  You can add add many items as you want to each group.
+To add an item by its name simply type in the name of the item an it will appear on the list in your group.  You can add add many items as you want to each group.  Either type in the full exact item name or select it from the dropdown and click it.
 
 <img width="615" alt="image" src="https://github.com/user-attachments/assets/462b8186-8a94-4b58-a748-573fbfaa371b" />
 <img width="649" alt="image" src="https://github.com/user-attachments/assets/54365b0c-dab2-4212-bf42-485af4bc1c17" />
