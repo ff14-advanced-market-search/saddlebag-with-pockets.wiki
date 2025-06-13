@@ -215,7 +215,26 @@ The `Zoom in Y-Axis Range` lets you zoom in or out of the Y-Axis (top to bottom)
 
 ### Tables
 
-Below the chart is a table that displays data from all 
+Below the chart is a table that displays data from all the data on items across all dates.  You can change the date with the right option to show data from any specific date across the dataset.
 
 <img width="1088" alt="image" src="https://github.com/user-attachments/assets/a45d05d8-1bb3-41c6-b9d8-c58222993aba" />
+
+At the top of the table you have the options to:
+- Download the chart with the date you are viewing in CSV form.  
+- Download data for all charts in a single JSON file.
+- Searching for items by name (like in the chart)
+- Changing the date to look at data in on other points in time.
+
+The table itself has several columns, all of which can be sorted by clicking on them:
+- `Show in Chart` is the same checkbox used in the chart
+- `Item Name` is the item name and rank/quality if the item has a rank/quality 
+- `Price (YEAR-MONTH-DAY)` is the median minimum price of the item across all hours of the week of that day.
+- `Delta % (YEAR-MONTH-DAY)` is the change of that price vs the original price at the start of the chart.
+- `Price V Quantity` is a button that shows a popup chart with the median price and average market quantity for that item at any hour of that week.
+- `Links` contain a saddlebag, undermine and wowhead link
+- `TSM Avg Price` and `TSM Sales` are the current average price and sales per day of that item on tsm (note this is not the TSM data of the week in question, we dont have that data).
+- `Marketshare` = (`TSM Avg Price`) * (`TSM Sales`), AKA the average gold the item earns each day in revenue.
+
+
+<br class="Apple-interchange-newline">
 
