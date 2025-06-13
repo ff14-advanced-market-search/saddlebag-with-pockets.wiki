@@ -16,10 +16,10 @@ We support both WoW and FFXIV:
 
 ## Table of Contents
 - [What is the Price Group Deltas Tool?](#what-is-the-price-group-deltas-tool)
-  - [Data Availability](#data-availability)
   - [WoW Example](#wow-example)
   - [Data Chart Example](#data-chart-example)
   - [Price vs Quantity Chart Example](#price-vs-quantity-chart-example)
+  - [Data Availability](#data-availability)
 - [WoW Instructions](#wow-instructions)
   - [How to Create WoW Searches](#how-to-create-wow-searches)
     - [Date selection](#date-selection)
