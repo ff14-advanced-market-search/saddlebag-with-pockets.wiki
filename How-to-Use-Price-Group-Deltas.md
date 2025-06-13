@@ -127,5 +127,5 @@ The results section is packed with data! This is separated into 3 sections
 
 1. The charts which visualize the changing price data.
 2. The tables which show the raw data and let you download this data in JSON or CSV format
-3. The `Request Data` section that can be used for ### Importing and Copying Presets
+3. The `Request Data` section at the bottom that lets you copy the data needed for [Importing and Copying Presets](#importing-and-copying-presets)
 
