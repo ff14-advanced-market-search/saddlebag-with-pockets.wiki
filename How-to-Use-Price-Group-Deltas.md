@@ -17,9 +17,9 @@ We support both WoW and FFXIV:
 
 ## Table of Contents
 - [What is the Price Group Deltas Tool?](#what-is-the-price-group-deltas-tool)
-  - [WoW Example](#wow-example)
-  - [FFXIV Example](#ffxiv-example)
-  - [Data Chart Example](#data-chart-example)
+  - [WoW Chart Example](#wow-chart-example)
+  - [FFXIV Chart Example](#ffxiv-chart-example)
+  - [Data Table Example](#data-chart-example)
   - [Price vs Quantity Chart Example](#price-vs-quantity-chart-example)
   - [Data Availability](#data-availability)
 - [WoW Instructions](#wow-instructions)
@@ -39,13 +39,13 @@ We support both WoW and FFXIV:
 
 ---
 
-### WoW Example
+### WoW Chart Example
 ![image](https://github.com/user-attachments/assets/ca8d18e0-fae7-4509-b2a5-d786a4006b90)
 
-### FFXIV Example
+### FFXIV Chart Example
 <img width="1088" alt="image" src="https://github.com/user-attachments/assets/6603dd62-a4ba-439e-96cd-93ec1986d9cc" />
 
-### Data Chart Example
+### Data Table Example
 <img width="1113" alt="image" src="https://github.com/user-attachments/assets/023846ab-657a-430f-ad0c-4ffc3d926ee9" />
 
 ### Price vs Quantity Chart Example
