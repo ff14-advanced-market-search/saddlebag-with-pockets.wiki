@@ -30,7 +30,7 @@ Upon FFXIV World Selection the two options highlighted: Data Center & World
 ![Screenshot 2023-02-06 232553](https://user-images.githubusercontent.com/124644331/217148163-993cb9c4-0fc7-4991-83b3-fa673afcc679.png)
 
 
-4. Click save under Site Configuration.
+4. **NOTE: This is depreciated and now it saves automatically when you make changes.**  In the past you would Click save under Site Configuration.
 
 ![Screenshot 2023-02-06 232631](https://user-images.githubusercontent.com/124644331/217148296-1197f72c-1197-45ae-a43b-869d2f375bc0.png)
 
