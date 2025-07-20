@@ -39,7 +39,8 @@ We've introduced a **Discord login system** that will restrict access to most pa
 
 ### **Premium Only Tools:**
 - [Best deals search](https://saddlebagexchange.com/ffxiv/best-deals/recommended) - Find the best discounts
-- [Craftsim and shopping list](https://saddlebagexchange.com/ffxiv/craftsim/queries) - Find profitable crafts
+- [Craftsim](https://saddlebagexchange.com/ffxiv/craftsim/queries) - Find profitable crafts
+- [Bulk shopping list](https://saddlebagexchange.com/ffxiv/shopping-list) - Find profitable crafts
 - [Allagan tools](https://saddlebagexchange.com/allagan-data) - Inventory management and analysis
 - [Scrip value](https://saddlebagexchange.com/ffxiv/scrip-exchange) - Calculate scrip exchange values
 - [Self purchase](https://saddlebagexchange.com/ffxiv/self-purchase) - Track your own purchases
