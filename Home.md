@@ -27,7 +27,7 @@
 - [▶️ Bubbin's shoutout](https://youtu.be/1i2d15o6h18?t=278)
 
 ### 🎥 WoW Videos
-- [▶️ Canadia_tv stream](https://www.twitch.tv/videos/2130046947?t=02h07m26s)
+- [▶️ MMORPG Game Economies, Interview w/ the Creator of Saddlebag Exchange stream](https://www.youtube.com/watch?v=D-08aFem33I)
 - [▶️ Studen's realm transfer guide](https://youtu.be/85gAo9B_q7g?t=70)
 - [▶️ Scuffed WoW MEGA ALERTS Sniping Guide with Discord Bot (Saddlebag Exchange)](https://www.youtube.com/watch?v=wDx5LRcc6Bc)
 - [▶️ Modest millions interview](https://www.youtube.com/watch?v=nsMQ5aaihRY)
