@@ -28,8 +28,6 @@ Make sure source, location, quantity and type are enabled
 
 2. Open the allagan tools inventory tab with the command `/allagantools` and then click the `Copy JSON to clipboard` button
 
-![FINAL FANTASY XIV 4_19_2023 12_04_06 PM (2)](https://user-images.githubusercontent.com/17516896/233134552-651fea3d-c343-4e1f-8d84-f6ba162ca07f.png)
-
 ![image](https://github.com/user-attachments/assets/476deec1-ab2d-4d84-b367-7b09a313a9d3)
 
 
