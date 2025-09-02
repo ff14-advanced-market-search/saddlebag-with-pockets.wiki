@@ -26,7 +26,7 @@ Make sure source, location, quantity and type are enabled
 ![image](https://user-images.githubusercontent.com/17516896/235263844-cb4916c5-335e-466e-84bd-04bf112f6bac.png)
 
 
-2. Open the allagan tools inventory tab with the command `/allagantools` and then click the `Copy JSON to clipboard` button
+2. On the top left menu click > Edit > Copy List Contents > JSON Format
 
 ![image](https://github.com/user-attachments/assets/476deec1-ab2d-4d84-b367-7b09a313a9d3)
 
