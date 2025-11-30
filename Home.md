@@ -59,7 +59,6 @@
 
 ### 📘 FFXIV General Guides
 - [🔗 How to travel to any datacenter in your region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-any-datacenter-in-your-region)
-- [🔗 How to use the crafting profit simulator (craftsim)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-use-the-FFXIV-crafting-profit-simulator-(craftsim))
 - [🔗 Simple Beginners Regiment for making Gil with Saddlebag Exchange](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Simple-Beginners-Regiment-for-making-Gil-with-Saddlebag-Exchange)
 - [🔗 General guide on how to Import, Trade and Flip items on the FFXIV Marketboard](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-general-guide-on-how-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard)
 - [🔗 How to Import, Trade and Flip items on the FFXIV Marketboard using Saddlebag Exchange Import Searches](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard-using-Saddlebag-Exchange-Import-Searches)
