@@ -17,7 +17,8 @@ info is found here https://wowpedia.fandom.com/wiki/ItemType
     "Miscellaneous": 15,
     "Glyph": 16,
     "Battle Pet": 17,
-    "Profession": 19
+    "Profession": 19,
+    "Housing": 20
 }
 ```
 
@@ -203,6 +204,9 @@ note that toys are scrapped from wowhead and a custom category, that we change m
         "Jewelcrafting": 11,
         "Inscription": 12,
         "Archaeology": 13
+    },
+    "Housing": {
+        "Decor": 0
     }
 }
 ```
