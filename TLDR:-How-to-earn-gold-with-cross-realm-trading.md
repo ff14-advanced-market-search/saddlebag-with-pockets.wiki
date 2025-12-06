@@ -1,5 +1,7 @@
 # 💰 How to Earn Gold with Cross Realm Trading 🚀
 
+Simple buy low in one realm, deposit an item in your warband bank, move it to another realm and sell high!
+
 [📺 Watch this tutorial](https://youtu.be/s2ag1eQf0SQ?feature=shared) if you're new to cross realm trading. It covers how to move items from one realm to another for trading.
 
 [📺 Gaming Hero Trading video](https://www.youtube.com/watch?v=TGZRfhJtomc)
