@@ -10,41 +10,40 @@ Here are some of the top ways to use Saddlebag for FFXIV, made simple for new us
 
 ### 1. 📚 **Learn What to Sell and How Much to Sell It For** 🔍
 
-Use the marketshare searches or best deals to find good items to sell or craft (if you have professions) and determine the average historic price you can sell them for:
+Use the reselling, marketshare, best deals or craftsim searches to find good items to sell or craft (if youre an omnicrafter) and determine the average price you can sell them for:
 
-- 🔥 [Best Deals](https://saddlebagexchange.com/wow/best-deals/recommended)
-- 📊 [Marketshare](https://saddlebagexchange.com/wow/marketshare?desiredAvgPrice=10000)
-- 💡 [Marketshare Recommendations](https://saddlebagexchange.com/wow/marketshare/recommended)
-- 🕰️ [Legacy Marketshare](https://saddlebagexchange.com/wow/legacy-marketshare)
-- 🐾 [Pet Marketshare](https://saddlebagexchange.com/wow/pet-marketshare)
-- 📈 [Raw Stats](https://temp.saddlebagexchange.com/megaitemnames)
-- 🔎 [Out of Stock](https://saddlebagexchange.com/wow/out-of-stock)
+- 🔎 [Reselling Trade Search](https://saddlebagexchange.com/queries/recommended)
+- 🔥 [Best Deals](https://saddlebagexchange.com/ffxiv/best-deals/recommended)
+- 📊 [Marketshare](https://saddlebagexchange.com/ffxiv/marketshare/queries)
+- 🛠️ [Craftsim Search](https://saddlebagexchange.com/ffxiv/craftsim/queries)
+- 🪙 [Currency Conversion Search](https://saddlebagexchange.com/ffxiv/scrip-exchange)
+- 🤫 [Secret Sale Leads](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Sale-Leads)
 
 ### 2. 🛒 **Buy Low**
 
-Search for good deals on those items using the [Azeroth Auction Assassin](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading), shopping list, or best deals, then buy them if not crafting. If you are crafting, use the [Discord bot price-alert](https://saddlebagexchange.com/wow/price-alert) to know when there are deals on your raw materials:
+Search for good deals on those items using the [Experimental Discount Sniper](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Experimental-Discount-Price-Sniper), reselling search, shopping list, or best deals, then buy them if not crafting. If you are crafting, use the [Discord bot price-alert](https://saddlebagexchange.com/price-sniper) to know when there are deals on your raw materials:
 
-- 🔥 [Best Deals](https://saddlebagexchange.com/wow/best-deals/recommended)
-- 🛠️ [Azeroth Auction Assassin](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/blob/main/README.md)
-- 🛠️ [AAATransformer Sniper Addon](https://www.curseforge.com/wow/addons/aaatransformer)
+- 🔎 [Reselling Trade Search](https://saddlebagexchange.com/queries/recommended)
+- 🔥 [Best Deals](https://saddlebagexchange.com/ffxiv/best-deals/recommended)
 - 🔔 [Discord Bot Price-Alert](https://saddlebagexchange.com/wow/price-alert)
-- 🛍️ [Shopping List](https://saddlebagexchange.com/wow/shopping-list)
-- 🛍️ [BOE Ilvl Shopping List](https://saddlebagexchange.com/wow/ilvl-shopping-list)
+- 🔫 [Experimental Discount Sniper](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/FFXIV-Experimental-Discount-Price-Sniper)
+- 🛍️ [Bulk Crafting Shopping List](https://saddlebagexchange.com/wow/shopping-list)
 
 ### 3. 📈 **Sell High**
 
-Use the export search to find the best realm with the highest population to sell any items you buy or craft.
+In FFXIV you don't really need to make many alts and sell on different servers, our tools are geared towards selling on your own home server.
 
-- 🌐 [Export Search](https://saddlebagexchange.com/wow/export-search)
-- 🌐 [BOE Ilvl Export Search](https://saddlebagexchange.com/wow/ilvl-export-search)
+If you have many alts and 2 accounts to move items between them, then you can sell anywhere! Use the export search to find the best realm with the highest population to sell any items you buy or craft.
+
+- 🌐 [Export Search](https://saddlebagexchange.com/queries/world-comparison)
 
 ### 4. 🔄 **Check for Sales and Undercuts**
 
-Use the undercut addon/webpage to check on the items you have listed and track them on the AH (usually wait after you log back in or 1 hour after posting items so the API data from Blizzard updates):
+Use our alerts or allagan tool integration to help monitor your active listings and alert you when you should relist your items or when sales are made:
 
-- 💾 [The addon saves your auction data as you post](https://www.curseforge.com/wow/addons/saddlebag-exchange)
-- 🖥️ [Then you paste the data in the webpage to see your undercuts and sales, without needing to log in everywhere!](https://saddlebagexchange.com/wow/region-undercut)
-
+- 💾 [Allagan Tools Search](https://saddlebagexchange.com/allagan-data)
+- 🔔 [Discord Bot Undercut and Sale Alerts](https://saddlebagexchange.com/undercut)
+- 🛍️ [Self Purchase History Search](https://saddlebagexchange.com/ffxiv/self-purchase)
 ___
 
 ```mermaid 
