@@ -50,38 +50,40 @@ ___
 flowchart LR
     Start((Start)) --> Step1[📚 Learn What to Sell and How Much to Sell It For 🔍]
     
-    subgraph Step 1 Details
-        Step1 --> S1A[Use marketshare searches or best deals]
-        S1A --> S1B[Find good items to sell or craft]
-        S1B --> S1C[Determine average historic price]
+    subgraph Step 1 Research
+        Step1 --> S1A[Open Reselling, Marketshare, Best Deals, Craftsim, or Scrip Exchange]
+        S1A --> S1B[Find profitable items to sell or craft]
+        S1B --> S1C[Note average sale price and demand]
+        S1C --> S1D[Optionally check Secret Sale Leads for niche ideas]
     end
     
     Step1 --> Step2[🛒 Buy Low]
     
-    subgraph Step 2 Details
-        Step2 --> S2A[Search for good deals on items]
-        S2A --> S2B[Use tools like Azeroth Auction Assassin, shopping list, best deals]
-        S2B --> S2C{Are you crafting?}
-        S2C -- Yes --> S2D[Use Discord bot price-alert for raw materials]
-        S2C -- No --> S2E[Buy items directly]
+    subgraph Step 2 Snipe Deals
+        Step2 --> S2A[Search for underpriced listings]
+        S2A --> S2B[Use Experimental Discount Sniper, Best Deals, or Shopping List]
+        S2B --> S2C{Are you crafting items?}
+        S2C -- Yes --> S2D[Use Discord bot price-alert for cheap raw materials]
+        S2C -- No --> S2E[Buy finished items directly for resale]
     end
     
     Step2 --> Step3[📈 Sell High]
     
-    subgraph Step 3 Details
-        Step3 --> S3A[Use export search]
-        S3A --> S3B[Find best realm with highest population]
-        S3B --> S3C[Sell your items]
+    subgraph Step 3 List Items
+        Step3 --> S3A[Use Export Search]
+        S3A --> S3B[Find the best world/DC or confirm your home server]
+        S3B --> S3C[List items on retainers at target prices]
     end
     
     Step3 --> Step4[🔄 Check for Sales and Undercuts]
     
-    subgraph Step 4 Details
-        Step4 --> S4A[Use undercut addon/webpage]
-        S4A --> S4B[Check items listed and track them on AH]
-        S4B --> S4C[Wait after logging back in or 1 hour after posting]
-        S4C --> S4D[Blizzard API data updates]
+    subgraph Step 4 Monitor & Adjust
+        Step4 --> S4A[Use Allagan Tools data and Discord undercut/sale alerts]
+        S4A --> S4B[Check active listings for undercuts]
+        S4B --> S4C[Relist items or adjust prices when needed]
+        S4C --> S4D[Review Self Purchase History to see what actually sells]
     end
     
-    Step4 --> End((End))
+    Step4 --> End((Profit & Repeat))
+
 ```
