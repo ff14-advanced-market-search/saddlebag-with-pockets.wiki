@@ -58,6 +58,7 @@
 - [🔗 Allagan Tools and Sale Alerts](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Allagan-Tools-Inventory-Analysis)
 
 ### 📘 FFXIV General Guides
+- [🔗 TLDR; How to make gil with cross server trading](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gil-with-cross-server-trading)
 - [🔗 How to travel to any datacenter in your region](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-travel-to-any-datacenter-in-your-region)
 - [🔗 Simple Beginners Regiment for making Gil with Saddlebag Exchange](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Simple-Beginners-Regiment-for-making-Gil-with-Saddlebag-Exchange)
 - [🔗 General guide on how to Import, Trade and Flip items on the FFXIV Marketboard](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/A-general-guide-on-how-to-Import,-Trade-and-Flip-items-on-the-FFXIV-Marketboard)
