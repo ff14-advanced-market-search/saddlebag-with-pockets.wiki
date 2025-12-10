@@ -90,3 +90,15 @@ flowchart LR
     
     Step4 --> End((End))
 ```
+
+# Bonus Tips: Setting up alts
+
+Best way to setup alts is have an [allied horde race like Mag'har Orc unlocked](https://www.wowhead.com/guide/allied-race/maghar-orc) when you make one of these they just spawn in org.
+
+Then go the "Valley of Wisdom" this is the best place for an AH alt as theres a bank, ah, guild bank, inn, mailbox and vendor all in one spot and you can mount up between them.
+
+<img width="819" height="634" alt="image" src="https://github.com/user-attachments/assets/7f3e1677-b8b7-4552-93d8-e49b4bd98672" />
+
+If you dont have a horde allied race unlocked, just make a fresh orc or troll.  Run to the nearest flightmaster and take the free flight to org. Then use your [Chauffeured Chopper](https://www.wowhead.com/item=122703/chauffeured-chopper) to get around.
+
+<img width="597" height="605" alt="image" src="https://github.com/user-attachments/assets/fcd1069e-d15a-43e3-843f-144a34983fde" />
