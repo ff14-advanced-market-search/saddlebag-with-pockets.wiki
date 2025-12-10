@@ -95,7 +95,7 @@ flowchart LR
 
 Best way to setup alts is have an [allied horde race like Mag'har Orc unlocked](https://www.wowhead.com/guide/allied-race/maghar-orc) when you make one of these they just spawn in org.
 
-Then go the "Valley of Wisdom" this is the best place for an AH alt as theres a bank, ah, guild bank, inn, mailbox and vendor all in one spot and you can mount up between them.
+Then go the "Valley of Wisdom" this is the best place for an AH alt as theres a bank, ah, guild bank, inn, mailbox and vendor all in one spot and you can mount up between them.  You can do this with any allied race or ah, however you can make an alt and get to the "Valley of Wisdom" in under a minute.  Other good AH locations like shrine or booty bay take a few min to run your alts out there.  In org you just spawn there instantly. 
 
 <img width="819" height="634" alt="image" src="https://github.com/user-attachments/assets/7f3e1677-b8b7-4552-93d8-e49b4bd98672" />
 
