@@ -92,13 +92,14 @@
 ## 🛠️ Other Wiki's and Dev Stuff
 
 ### 🛠️ Dev Stuff
-- [Total Repo Overview](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Repo-Architecture)
-- [FE dev docs](https://deepwiki.com/ff14-advanced-market-search/saddlebag-with-pockets)
-- [AAA dev docs](https://deepwiki.com/ff14-advanced-market-search/AzerothAuctionAssassin)
-- [🔗 Public Postman](https://www.postman.com/restless-zodiac-865092/workspace/saddlebag-exchange-public-api)
+- [FE dev docs (Deepwiki)](https://deepwiki.com/ff14-advanced-market-search/saddlebag-with-pockets)
+- [AAA dev docs (Deepwiki)](https://deepwiki.com/ff14-advanced-market-search/AzerothAuctionAssassin)
 - [🔗 FFXIV API Docs](https://docs.saddlebagexchange.com/redoc#operation/ffxiv_bestdeals_api_bestdeals_post)
 - [🔗 WoW API Docs](https://docs.saddlebagexchange.com/redoc#operation/wow_bestdeals_api_wow_bestdeals_post)
+- [🔗 Public Postman](https://www.postman.com/restless-zodiac-865092/workspace/saddlebag-exchange-public-api)
 - [🔗 Example of adding a new page in](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/pull/288/files)
+- [Old Total Repo Overview (Coderabbit)](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Repo-Architecture)
+
 
 ### 🛠️ FFXIV
 - [🔗 FFXIV Item categories IDs and list](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/Item-categories-ids-and-list)
