@@ -67,7 +67,7 @@ note that toys are scrapped from wowhead and a custom category, that we change m
         "Warglaives": 9,
         "Staves": 10,
         "Bear Claws": 11,
-        "CatClaws": 12,
+        "Cat Claws": 12,
         "Fist Weapons": 13,
         "Miscellaneous": 14,
         "Daggers": 15,
