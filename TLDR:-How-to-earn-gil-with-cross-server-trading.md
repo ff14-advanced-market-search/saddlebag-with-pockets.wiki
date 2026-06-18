@@ -35,7 +35,7 @@ Search for good deals on those items using the [Experimental Discount Sniper](ht
 
 In FFXIV you don't really need to make many alts and sell on different servers, our tools are geared towards selling on your own home server. Unlike WoW where you can make a fresh alt and start selling in 10 seconds, FFXIV requires you level to 20 and that can take time to make alts on each server.  Its not really needed unless you really want to hardcore gil grind.
 
-However if you have many alts and 2 accounts to move items between them, then you can sell anywhere! Use the export search to find the best realm with the highest population to sell any items you buy or craft.
+However if you have many alts and 2 accounts to move items between them, then you can sell anywhere! Use the export search to easily compare prices side by side of multiple servers for multiple items in the same window.
 
 - 🌐 [Export Search](https://saddlebagexchange.com/queries/world-comparison)
 
