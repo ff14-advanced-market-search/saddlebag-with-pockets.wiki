@@ -1,6 +1,6 @@
-# 💰 How to Earn Gold with Cross Realm Trading 🚀
+# 💰 How to Earn Gil with Cross Realm Trading 🚀
 
-Simple buy low in one realm, deposit an item in your warband bank, move it to another realm and sell high!
+Simple buy low from a different server in your region, then resell for a higher price on your home server!
 
 [📺 Watch this tutorial to learn how to travel to other servers or datacenters](https://www.youtube.com/watch?v=jVMxw5xRlQQ)
 
