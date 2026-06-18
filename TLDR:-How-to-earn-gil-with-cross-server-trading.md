@@ -1,10 +1,10 @@
-# 💰 How to Earn Gil with Cross Realm Trading 🚀
+# 💰 How to Earn Gil with Cross Serve Trading 🚀
 
 Simple buy low from a different server in your region, then resell for a higher price on your home server!
 
 [📺 Watch this tutorial to learn how to travel to other servers or datacenters](https://www.youtube.com/watch?v=jVMxw5xRlQQ)
 
-[📺 Watch this tutorial](https://youtu.be/31ey9tEPyTQ?t=160) if you're new to cross realm trading. It covers how to move items from one realm to another for trading.
+[📺 Watch this tutorial](https://youtu.be/31ey9tEPyTQ?t=160) if you're new to cross server trading. It covers how to move items from one realm to another for trading.
 
 ## 📝 TL;DR: How to Make Gil with a 4-Step Process
 
