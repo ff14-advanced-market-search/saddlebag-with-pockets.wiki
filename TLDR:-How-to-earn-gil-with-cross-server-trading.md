@@ -1,4 +1,4 @@
-# 💰 How to Earn Gil with Cross Serve Trading 🚀
+# 💰 How to Earn Gil with Cross Server Trading 🚀
 
 Simple buy low from a different server in your region, then resell for a higher price on your home server!
 
